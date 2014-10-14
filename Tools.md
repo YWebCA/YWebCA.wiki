@@ -34,12 +34,12 @@ Because there is no good free option (this may change pending GitHub's student p
 * Mozilla Developer Network
 * Code School
 * Treehouse
-* CSS Tricks
 * Daring Fireball's [Markdown Syntax Cheat Sheet](http://daringfireball.net/projects/markdown/syntax)
 * Bootstrap
 * Can I use...?
 
 ### CSS
+* CSS Tricks
 * CSS Zen Garden
 
 ### JavaScript
