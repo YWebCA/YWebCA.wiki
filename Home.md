@@ -10,4 +10,4 @@ This is our portal to everything there is to know about our class!
 * [Class goals](https://github.com/adorableio/YWebCA/wiki/Class-Goals)
 * [Team list and contact information](https://github.com/adorableio/YWebCA/wiki/Roster)
 * [Curriculum](https://github.com/adorableio/YWebCA/wiki/Curriculum) (and instructor notes)
-* Virtual classroom and self-study tools
+* [Virtual classroom and self-study tools](https://github.com/adorableio/YWebCA/wiki/Tools)
