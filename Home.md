@@ -9,5 +9,5 @@ This is our portal to everything there is to know about our class!
 * [Code of conduct](https://github.com/adorableio/YWebCA/wiki/Code-of-Conduct)
 * [Class goals](https://github.com/adorableio/YWebCA/wiki/Class-Goals)
 * [Team list and contact information](https://github.com/adorableio/YWebCA/wiki/Roster)
-* Curriculum (and instructor notes)
+* [Curriculum](https://github.com/adorableio/YWebCA/wiki/Curriculum) (and instructor notes)
 * Virtual classroom and self-study tools
