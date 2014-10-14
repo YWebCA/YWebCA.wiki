@@ -6,7 +6,7 @@ This is our portal to everything there is to know about our class!
 
 ## The Etewaffle - [Everything That Ever Was Available Forever](http://www.wired.com/2010/12/ff_angrynerd_geekculture/all/)...Waffle
 
-* Code of conduct
+* [Code of conduct](https://github.com/adorableio/YWebCA/wiki/Code-of-Conduct)
 * Class goals
 * Team list and contact information
 * Curriculum (and instructor notes)
