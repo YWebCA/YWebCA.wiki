@@ -3,6 +3,7 @@
 * Be a good human.
     * Social justice starts with us.
     * Say, "Yes, and..."
+    * Take responsibility. Be accountable. Manage expectations. Set boundaries. Follow through.
 
 * Be a life-long learner.
     * Be addicted to learning.
