@@ -1,4 +1,4 @@
-## Curriculum
+# Curriculum
 
 ## Career Preparedness
 
