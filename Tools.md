@@ -35,10 +35,15 @@ Because there is no good free option (this may change pending GitHub's student p
 * Code School
 * Treehouse
 * CSS Tricks
-* JavaScript Koans
-* JSFiddle
 * Daring Fireball's [Markdown Syntax Cheat Sheet](http://daringfireball.net/projects/markdown/syntax)
-* JQuery documentation
 * Bootstrap
 * Can I use...?
+
+### CSS
 * CSS Zen Garden
+
+### JavaScript
+* JavaScript Koans
+* JSFiddle
+* CoffeeScript
+* JQuery documentation
