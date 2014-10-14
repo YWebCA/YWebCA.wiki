@@ -12,11 +12,16 @@
 
 ### Learn
 
-* Preamble: How the Internet Works
+*   Preamble: How the Internet Works
+*   Code School - Front-End Foundations - Level 1
 
 ### Project
 
 * My First Semantic HTML Page
+
+### Bonus
+
+* Treehouse
 
 ## CSS
 
