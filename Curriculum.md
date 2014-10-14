@@ -13,7 +13,7 @@
 ### Learn
 
 *   Preamble: How the Internet Works
-*   Code School - Front-End Foundations - Level 1
+*   [Code School - Front-End Foundations - Level 1](https://github.com/adorableio/YWebCA/wiki/Instructor-Notes---Code-School#level-1---html)
 
 ### Project
 
