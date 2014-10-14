@@ -32,6 +32,7 @@
 * CSS Transitions
 * SASS
 * CSS Your Way out of a (Bootstrap) Paper Bag
+* Complex responsiveness with media queries
 
 ## JavaScript
 
@@ -59,3 +60,8 @@
 * Servers
 
 ### Project
+
+### Bonus
+
+* Jasmine Node
+* Sockets
