@@ -18,27 +18,19 @@ This course uses a "flipped classroom," which means that you can (and should) wo
 
 Class time will also be used for developing "soft" people and career skills, interfacing with industry mentors, and discovering how you best fit into the tech world. Whether your like project management or being in the trenches, working on the front-end or the back-end, designing things or implementing them, each of these tracks is valid and there is a career to be made of it. Your team has been designed to incorporate a mix these talents into a complementary whole.
 
+## The Tools
+
+We will be using two main curricula: Code School and the Mozilla Developer Network, and one support curriculum: Treehouse. Code School and Treehouse both offer comprehensive, multi-track programs that utilize video lectures and code challenges that can be completed in their browser-based applications. We prefer Code School for its speed and foundational approach, but Treehouse takes a deeper, hands-on route that some students may prefer. The Mozilla Developer Network is an extensive resource for programmers of all stripes, offering documentation and usage guides on many standards and languages. In addition to many in-depth articles, they have tutorials for beginners that include challenges you can complete on your own.
+
+To use these resources you will need administrative privileges on a personal computer, a modern web browser, an Internet connection, and a text editor. YWebCA will provide these.
+
+To get the most out of the lab you should have a private email address (for signing up for accounts and services) and an active Facebook account. You may also want a Google/G+ account in the event of the necessity to attend class remotely.
+
 -----
 
-## Career Preparedness
+## Modules
 
-This module is an ongoing project that we will be tackling in bits and pieces throughout the bootcamp. The first half of every Thursday lab will be devoted to these "soft skills."
-
-### Project
-
-* Teach the Class Something
-* Portfolio site
-* Career blog
-
-### Deliverables
-
-* Self-promotion site
-    * Resume
-    * Contact info
-    * Tech portfolio
-    * Blog
-* Industry mentor
-* Internship
+[Career Preparedness](https://github.com/adorableio/YWebCA/wiki/Module---Career-Preparedness)
 
 -----
 
