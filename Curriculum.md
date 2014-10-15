@@ -2,6 +2,10 @@
 
 This is a living document that will grow according to the needs of the class. In-class talks will be refined and posted here only after they are given and embroidered by the class.
 
+This is "flipped classroom," which means that you can (and should) work on your own, at your own pace, and use lab time to ask questions, work with your teammates, and use our human resources. There will be no grades, but there are required projects, and it will be apparent who is and isn't doing the work.
+
+Class time will also be used for developing "soft" people and career skills, interfacing with industry mentors, and discovering how you best fit into the tech world. Whether your like project management or being in the trenches, working on the front-end or the back-end, designing things or implementing them, each of these tracks is valid and there is a career to be made of it. Your team has been designed to incorporate a mix these talents into a complementary whole.
+
 -----
 
 ## Career Preparedness
