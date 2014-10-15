@@ -20,11 +20,15 @@ This is our real-time co-working workflow solution. What does that mean? In a wo
 
 Because there is no good free option (this may change pending GitHub's student pack) for onboarding the entire class, we do not have a dedicated solution for those who want to do remote screen sharing or face-to-face communication. Both can be done over Google Hangouts if you have a Google/G+ account. Feel free to use it, but we will not require it.
 
+-----
+
 ## Software
 
 * Google Chrome
 * Sublime Text 2
 * GitHub for desktop
+
+-----
 
 ## Online Tools
 
@@ -37,6 +41,8 @@ Because there is no good free option (this may change pending GitHub's student p
 * Daring Fireball's [Markdown Syntax Cheat Sheet](http://daringfireball.net/projects/markdown/syntax)
 * Bootstrap
 * Can I use...?
+* Meetup
+* Google Hangouts
 
 ### CSS
 * CSS Tricks
@@ -47,3 +53,10 @@ Because there is no good free option (this may change pending GitHub's student p
 * JSFiddle
 * CoffeeScript
 * JQuery documentation
+
+-----
+
+## Supplemental Media
+
+* *Delivering Happiness*
+* *Lean Startup*
