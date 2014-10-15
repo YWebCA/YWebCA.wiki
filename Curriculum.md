@@ -1,6 +1,12 @@
 # Curriculum
 
+This is a living document that will grow according to the needs of the class. In-class talks will be refined and posted here only after they are given and embroidered by the class.
+
+-----
+
 ## Career Preparedness
+
+This module is an ongoing project that we will be tackling in bits and pieces throughout the bootcamp. The first half of every Thursday lab will be devoted to these "soft skills."
 
 ### Project
 
@@ -18,17 +24,21 @@
 * Industry mentor
 * Internship
 
+-----
+
 ## HTML
 
 ### Learn
 
-* Preamble: How the Internet Works
+* How the Internet Works
 * [Code School - Front-End Foundations - Level 1](https://github.com/adorableio/YWebCA/wiki/Instructor-Notes---Code-School#level-1---html)
 * [MDN - Sections and Outlines of an HTML5 Document](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Sections_and_Outlines_of_an_HTML5_document)
 
 ### Project
 
 * My First Semantic HTML Page
+
+-----
 
 ## CSS
 
@@ -75,26 +85,44 @@
 * CSS Your Way out of a (Bootstrap) Paper Bag
 * Complex responsiveness with media queries
 
+-----
+
 ## JavaScript
 
 ### Learn
 
 * Computer Science 101
+* Code School - JavaScript Roadtrip
 * JQuery
-* Git and GitHub
-* Lean/Agile development
-* Pair programming
-* UI/UX
 
 ### Project
 
 * Publish a JQuery plug-in
-* Project-managed Group Project (with Lean development, user testing, pair programming, and UI/UX design)
 
 ### Bonus
 
 * JavaScript Koans
 * CoffeeScript
+
+----
+
+## Bridge
+
+This module takes a break from hard skills to focus on softer, tech-specific concepts routinely encountered in the field and vital to functioning on a team and in a company.
+
+### Learn
+
+* Code Review
+* Git and GitHub
+* Lean/Agile Development and User Testing
+* UI/UX and Behavior-Driven Development
+* Pair Programming
+
+### Project
+
+* Managed Group Project
+
+-----
 
 ## Node.js
 
@@ -105,6 +133,8 @@
 * Servers
 
 ### Project
+
+* Dueling Projects
 
 ### Bonus
 
