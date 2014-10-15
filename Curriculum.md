@@ -1,6 +1,14 @@
 # Curriculum
 
+## What is YWeb Career Academy?
+
+Yams!
+
+## This Document
+
 This is a living document that will grow according to the needs of the class. In-class talks will be refined and posted here only after they are given and embroidered by the class.
+
+## The Lab
 
 This is "flipped classroom," which means that you can (and should) work on your own, at your own pace, and use lab time to ask questions, work with your teammates, and use our human resources. There will be no grades, but there are required projects, and it will be apparent who is and isn't doing the work.
 
