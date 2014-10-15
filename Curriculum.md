@@ -2,11 +2,21 @@
 
 ## Career Preparedness
 
-### Learn
-
 ### Project
 
 * Teach the Class Something
+* Portfolio site
+* Career blog
+
+### Deliverables
+
+* Self-promotion site
+    * Resume
+    * Contact info
+    * Tech portfolio
+    * Blog
+* Industry mentor
+* Internship
 
 ## HTML
 
