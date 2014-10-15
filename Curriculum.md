@@ -72,7 +72,7 @@ This module is an ongoing project that we will be tackling in bits and pieces th
 ### Project
 
 * Selective Selectors
-* Make it Pretty (and Responsive) with CSS
+* Make it Pretty (and Responsive) with CSS Zen Garden
 
 ### Tools
 
