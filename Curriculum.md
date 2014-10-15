@@ -75,7 +75,7 @@
 ### Project
 
 * Publish a JQuery plug-in
-* Project-managed Group Project
+* Project-managed Group Project (with Lean development, user testing, pair programming, and UI/UX design)
 
 ### Bonus
 
