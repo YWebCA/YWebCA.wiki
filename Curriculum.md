@@ -71,6 +71,10 @@
 
 * Computer Science 101
 * JQuery
+* Git and GitHub
+* Lean/Agile development
+* Pair programming
+* UI/UX
 
 ### Project
 
