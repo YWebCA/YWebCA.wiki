@@ -2,15 +2,19 @@
 
 ## What is YWeb Career Academy?
 
-Yams!
+This course is a non-residential bootcamp that gives you, a self-starting, passionate, computer-literate person, the opportunity to begin a career in front-end web development. We will provide tools, resources, and instruction necessary to build technical skill, career readiness, and comfort with the industry's common conventions; you bring yourself, your time, your willingness to learn, and your dedication to the program. At course completion, you will have an industry mentor, a front-end web development portfolio, and an internship with a local company.
 
-## This Document
+## The Material
 
-This is a living document that will grow according to the needs of the class. In-class talks will be refined and posted here only after they are given and embroidered by the class.
+This is a living document that will grow according to the needs of the class.
+
+The curriculum on this page should enumerate everything you need to teach yourself the technical skills involved in being an entry-level front-end web developer.
+
+At this point, however, in-class talks and other material presented during lab time is not yet populated. These things will be refined and posted here only after they are given and embroidered by the class. Thus, it is absolutely essential that you come to lab, stay the entire time, and use that time well.
 
 ## The Lab
 
-This is "flipped classroom," which means that you can (and should) work on your own, at your own pace, and use lab time to ask questions, work with your teammates, and use our human resources. There will be no grades, but there are required projects, and it will be apparent who is and isn't doing the work.
+This course uses a "flipped classroom," which means that you can (and should) work on your own, at your own pace, and use lab time to ask questions, work with your teammates, and use our human resources. There will be no grades, but there are required projects, and it will be apparent who is and isn't doing the work.
 
 Class time will also be used for developing "soft" people and career skills, interfacing with industry mentors, and discovering how you best fit into the tech world. Whether your like project management or being in the trenches, working on the front-end or the back-end, designing things or implementing them, each of these tracks is valid and there is a career to be made of it. Your team has been designed to incorporate a mix these talents into a complementary whole.
 
