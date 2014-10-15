@@ -7,6 +7,7 @@
 
 * Respect other people's flow by not interrupting sprints. IM first.
 * There will be soft music provided by Pandora. Who gets to choose the Pandora seed is decided by lottery. If it's your turn, you may choose to not have music. You are welcome to wear headphones and play your own music during sprints.
+* Do bring a snack. You're welcome (but not required) to provide snacks to the whole class.
 * Someone in the class is allergic to the following things. Please do not bring them to class.
     * Pet dander.
 * Someone in the class cannot eat the following things. Please do not include them in snacks provided to the whole class.
