@@ -29,7 +29,7 @@ We will discuss how the DOM works in class. This is vital stuff! Please understa
 Important vocabulary: this is a "rule":
 
     selector:pseudo-selector {
-        property: value;  // This line is called a "declaration"
+        property: value;    /* This line is called a "declaration" */
     }
 
 #### 2.3 - Hexadecimal Color
