@@ -22,7 +22,7 @@
 
 ### Bonus
 
-* Treehouse
+N/A
 
 ## CSS
 
@@ -35,6 +35,7 @@
 
 ### Bonus
 
+* Treehouse - Front End Web Development (track) - How to Make a Website (course)
 * CSS Transitions
 * SASS
 * CSS Your Way out of a (Bootstrap) Paper Bag
