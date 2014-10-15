@@ -97,3 +97,17 @@ Curious about what an "em" is? It comes from typography, a little bit of which w
 
 ##### Resize Text
 Some knowledge of typography basics will help this feel less like magic hand-waving.
+
+#### Style Web Pages and Navigation
+
+##### Style the Portfolio
+
+I have a suspicion that the margin math in this video is incorrect. With your knowledge of the box model and margin collapsing, what do you think? Can you quickly write a page to confirm either way?
+
+This tutorial also makes the cardinal sin of putting page-specific rules in the general CSS file that is linked on every page. Don't do that. Put page-specific rules in their own file and link it only to that page.
+
+##### Style the Image Captions
+
+I don't like how the instructor is making decisions for the "desktop version" of the page without explaining why, depriving you of the opportunity to see it when it's relevant. I can clarify these points for you if you'd like.
+
+##### Polish the Navigation and Footer
