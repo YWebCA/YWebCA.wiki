@@ -19,3 +19,21 @@ Then you could link to it with the relative path
 from somewhere else in `index.html`. The relative path from a different page is
 
     <a href="index.html#anchorID">No, click ME!</a>
+
+### Level 2 CSS
+
+#### 2.1 - CSS Selectors
+
+We will discuss how the DOM works in class. This is vital stuff! Please understand it before digging in. It's okay if selectors are super confusing (we all have to look them up from time to time). MDN covers it really well and we will be doing an exercise to cement it.
+
+Important vocabulary: this is a "rule":
+
+    selector:pseudo-selector {
+        property: value;  // This line is called a "declaration"
+    }
+
+#### 2.3 - Hexadecimal Color
+Great, but needs some color theory. Also binary. Doesn't handle shorthand hex.
+
+#### 2.7 - The Box Model
+Doesn't handle margin/padding/border shorthand. Ought to cover block/inline/inline-block (inline-block elements are inline but keep width and height).
