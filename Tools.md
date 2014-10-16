@@ -41,8 +41,12 @@ Because there is no good free option (this may change pending GitHub's student p
 * Daring Fireball's [Markdown Syntax Cheat Sheet](http://daringfireball.net/projects/markdown/syntax)
 * Bootstrap
 * Can I use...?
-* Meetup
 * Google Hangouts
+
+### Networking and Success
+
+* Meetup
+* All Japanese All the Time
 
 ### CSS
 * CSS Tricks
