@@ -60,3 +60,4 @@ Because there is no good free option (this may change pending GitHub's student p
 
 * *Delivering Happiness*
 * *Lean Startup*
+* [All Japanese All the Time &ndash; Mediocre Excellence](http://www.alljapaneseallthetime.com/blog/mediocre-excellence)
