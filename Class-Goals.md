@@ -7,6 +7,7 @@
 
 * Be a life-long learner.
     * Be addicted to learning.
+    * Be autonomous.
     * Learn every day.
     * Say, "I don't know."
     * We don't have to know all the answers. We DO have to know how to figure it out. Know what we don't know.
