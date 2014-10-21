@@ -5,7 +5,7 @@
 
 ## What is computer science?
 
-In short: computer science is the invention and application of algorithms (where an algorithm is the procedure of math and logic that makes computers solve a problem). Computer engineering is making the computers that run that math. Software engineering uses the problems solved by computer science and the machines made by computer engineering to make real things for real people: software that runs on hardware.
+In short: computer science is the invention and application of algorithms, where an algorithm is the procedure of math and logic that makes computers solve a problem. Computer engineering is making the computers that run that math. Software engineering uses the problems solved by computer science and the machines made by computer engineering to make real things for real people: software that runs on hardware.
 
 ## Computer Architecture
 
@@ -22,11 +22,14 @@ Extra reading: http://en.wikipedia.org/wiki/Boolean_algebra
 Believe it or not, these simple functions, strung together by thousands and thousands of teensy logic gates, can create all the logic necessary to build the components of a computer.
 
 ### Block Diagram
+
 ![Computer System Block Diagram](https://github.com/adorableio/YWebCA/blob/master/wiki/computer-system-diagram.jpg)
+
+Discuss.
 
 ## Speaking Electron
 
-So how do you talk to a thing that's made of a big pile of logic gates? With ones and zeroes: big strings of them that are grouped into instructions called machine language. But while computers can read machine language almost inconceivably quickly and very well, humans are horrible at it. So we invented assembly, a way of writing in machine language that is much more readable.
+So how do you talk to a thing that's made of a big pile of logic gates? With ones and zeroes&mdash;big strings of them that are grouped into instructions called machine language. But while computers can read machine language almost inconceivably quickly and very well, humans are horrible at it. So we invented assembly, a way of writing in machine language that is much more readable.
 
     DayOfWeekL  PROTO year:DWORD, month:DWORD, day:DWORD
     .data
@@ -79,21 +82,21 @@ But still not readable enough. When you write assembly, you have to use a compil
     }
 [An example of C code that calculates the day of the week for a given date.](http://www.madwizard.org/programming/snippets?id=64)
 
-So now we can write in a language that looks like human math and human logic and still get machine language. But we have another problem. When we compile that code, it only works on the computer we compiled it for. And on top of that, the compiler *itself* has to be written for a particular computer's machine language.
+So now we can write in a language that looks like human math and human logic and still get to machine language. But we have another problem. When we compile that code, it only works on the computer we compiled it for. And on top of that, the compiler *itself* has to be written for a particular computer's machine language (and compilers are pretty complicated projects).
 
 ### Enter the Operating System
 
-The purpose of an operating system is to act as an interface between the computer's hardware and whatever programs we want to run. So, instead of programming for a particular computer, we program for an operating system and the OS takes care of delegating instructions to the hardware for us. But how does an operating system know how to talk to every single piece of hardware on the planet?
+The purpose of an operating system is to act as an interface between the computer's hardware and whatever programs we want to run. So, instead of programming for a particular computer, we program for an operating system and the OS takes care of delegating instructions to the hardware for us. But how does an operating system know how to talk to every single piece of hardware on the planet? It doesn't.
 
-Firmware is *another* interface, this time, between the hardware and the operating system. It's called "firm" because it's "softer" than hardware but "harder" than software. It lives on the hardware components and speaks a more universal language than the hardware's native language. On the softer side, drivers are bits of software that help operating systems talk to firmware in the most efficient and universal way possible. So now our stack looks like this:
+Firmware is *another* interface, this time, between the hardware and the operating system. It's called "firm" because it's "softer" than hardware but "harder" than software. It lives in the hardware components and speaks a more universal language than the hardware's native language. On the softer side, drivers are bits of software that help operating systems talk to firmware in the most efficient and universal way possible. So now our stack looks like this:
 
     hardware  <->  firmware  <->  drivers  <->  operating system  <->  applications
 
-### Compiled languages versus interpreted languages
+### Compiled Languages Versus Interpreted Languages
 
 We have another translation problem: what if you want to write a program that works on lots of operating systems? Then you need a piece of software that can translate your code into something the operating systems want to hear.
 
-A virtual machine is an application that *simulates* computer hardware (so you can compile code for it), but it will always be identical "hardware" no matter which computer you run it on, so your code never has to change or be recompiled.
+A virtual machine is an application that *simulates* computer hardware (so you can compile code for it), but it will always be identical "hardware" no matter which computer you run it on, so your code never has to change or be recompiled. (It's up to the VM programmers to make it compatible with all the OSes.)
 
 An interpreter doesn't have to compile code at all, but instead runs it in real-time, line by line. Interpreters can only read a special group of languages called scripting languages.
 
