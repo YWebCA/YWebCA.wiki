@@ -23,14 +23,20 @@
 * [MDN - Getting Started with CSS - Media](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Media)
 * Design point: Wireframing
 
+---
+
 ### Project
 
 * Selective Selectors
 * Make it Pretty (and Responsive) with CSS Zen Garden
 
+---
+
 ### Tools
 
 * [CSS-Tricks' nth-child tester](http://css-tricks.com/examples/nth-child-tester/)
+
+---
 
 ### Bonus
 
