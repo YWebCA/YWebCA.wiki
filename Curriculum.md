@@ -31,21 +31,7 @@ To get the most out of the lab you should have a private email address (for sign
 ## Modules
 
 [Career Preparedness](https://github.com/adorableio/YWebCA/wiki/Module---Career-Preparedness)
-
------
-
-## HTML
-
-### Learn
-
-* How the Internet Works
-* [MDN - HTML Developer Guide - Introduction to HTML](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Introduction)
-* [Code School - Front-End Foundations - Level 1](https://github.com/adorableio/YWebCA/wiki/Instructor-Notes---Code-School#level-1---html)
-* [MDN - Sections and Outlines of an HTML5 Document](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Sections_and_Outlines_of_an_HTML5_document)
-
-### Project
-
-* My First Semantic HTML Page
+[HTML](https://github.com/adorableio/YWebCA/wiki/Module---HTML)
 
 -----
 
