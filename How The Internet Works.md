@@ -38,10 +38,11 @@ The internet is made up of these kinds of interactions:
 2. Someone else (the server) acknowledges that request, and responds with the resource
 3. The client receives the requested resource.
 
-There are many kinds of transactions, and these are the streets, plumbing, and electric wires we mentioned earlier. [LINK](http://en.wikipedia.org/wiki/Internet_protocol_suite)
+There are many kinds of transactions, and these are the streets, plumbing, and electric wires we mentioned earlier.
+Advanced: [list of protocols with descriptions](http://en.wikibooks.org/wiki/A-level_Computing/AQA/Computer_Components,_The_Stored_Program_Concept_and_the_Internet/Structure_of_the_Internet/Protocols)
 
-The Hypertext Transfer Protocol, or [HTTP](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) (roads), is the main form of transaction between a web browser and a web server.
-This makes sense, as web pages are ultimately just text!
+The Hypertext Transfer Protocol, or HTTP (roads), is the main form of transaction between a web browser and a web server.
+This makes sense: web pages are ultimately just text!
 
 #### Advanced: Request/Response Cycle
 TODO: Explain how the server uses the request to build a response.
