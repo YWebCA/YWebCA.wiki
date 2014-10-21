@@ -107,7 +107,7 @@ HTML defines the structure of the web content, CSS defines how it looks, and Jav
 
 ## The Moral of the Story
 
-As you can see, a lot of terribly clever people have done a lot of work over decades in order to help you and me and scientists and artists and your grandma to make computers do math to solve human problems. Because of this, many of the problems we will look to solve in web development are actually already solved. Our job as developers is not to reinvent the wheel but to combine known solutions to create web applications and content.
+As you can see, a lot of terribly clever people have done a lot of work over decades in order to help you and me and scientists and artists and your grandma to make computers do math to solve human problems. Because of this, many of the problems we will look to solve in web development are actually already solved. Our job as developers is not to reinvent the wheel but to combine known solutions to create web applications and content. Better yet, *improve* the wheel, and then make your improvement open source and available for others to use.
 
 This means that we have a lot of resources available to help us find and use solutions. The job of this class is to equip you with the knowledge of these resources and how to use them effectively. You don't have to have all the answers, you just have to know how to figure them out. And you have to be able to tell a good solution from a bad one.
 
