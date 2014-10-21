@@ -91,7 +91,11 @@ Firmware is *another* interface, this time, between the hardware and the operati
 
 ### Compiled languages versus interpreted languages
 
-We have another translation problem: what if you want to write a program that works on lots of operating systems? Then you need a piece of software that can translate your code into something the operating systems want to hear. A virtual machine is an application that *simulates* computer hardware (so you can compile code for it), but it will always identical "hardware" no matter which computer you run it on, so your code never has to change or be recompiled. An interpreter doesn't have to compile code at all, but instead runs it in real-time, line by line. Interpreters can only read a special group of languages called scripting languages.
+We have another translation problem: what if you want to write a program that works on lots of operating systems? Then you need a piece of software that can translate your code into something the operating systems want to hear.
+
+A virtual machine is an application that *simulates* computer hardware (so you can compile code for it), but it will always be identical "hardware" no matter which computer you run it on, so your code never has to change or be recompiled.
+
+An interpreter doesn't have to compile code at all, but instead runs it in real-time, line by line. Interpreters can only read a special group of languages called scripting languages.
 
 ## What does this have to do with the Web?
 
