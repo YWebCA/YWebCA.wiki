@@ -1,6 +1,4 @@
-# How the Internet Works
-
-The internet is a complicated thing, but its concepts are pretty simple. 
+The internet is a complicated thing, but its concepts are pretty simple.
 
 The goal of this document is to provide an overview of how the pieces fit together, along with supplementary resources should you want to dig deeper.
 
