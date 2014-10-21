@@ -30,6 +30,10 @@ To get the most out of the lab you should have a private email address (for sign
 
 ## Modules
 
+### [Onboarding](https://github.com/adorableio/YWebCA/wiki/Install-Fest)
+
+Install all the things!
+
 ### [HTML](https://github.com/adorableio/YWebCA/wiki/Module---HTML)
 
 This section covers everything you need to grow from a computer-literate person into a competent HTML developer. Rather than just knowing how to code, you will gain a foundation in computer science basics and how the Internet and web browsers work.
