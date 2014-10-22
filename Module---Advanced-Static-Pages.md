@@ -16,3 +16,4 @@
     * [Sending forms through JavaScript](https://developer.mozilla.org/en-US/docs/HTML/Forms/Sending_forms_through_JavaScript)
         * [Using the FormData object](https://developer.mozilla.org/en-US/docs/DOM/XMLHttpRequest/FormData/Using_FormData_Objects)
     * [HTML forms in legacy browsers](https://developer.mozilla.org/en-US/docs/HTML/Forms/HTML_forms_in_legacy_browsers)
+* [MDN - Tips for Authoring Fast-Loading HTML Pages](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Tips_for_authoring_fast-loading_HTML_pages)
