@@ -5,6 +5,7 @@
 * Computer Science 101
 * Code School - JavaScript Roadtrip
 * JQuery
+* [MDN - Using Data Attributes](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_data_attributes)
 
 ---
 
