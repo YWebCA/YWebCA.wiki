@@ -42,6 +42,8 @@ This section covers everything you need to grow from a computer-literate person 
 
 Additional topics covered: design basics, typography, color theory, accessibility, responsive web design
 
+### [Advanced Static Pages](https://github.com/adorableio/YWebCA/wiki/Module---Advanced-Static-Pages)
+
 ### [JavaScript](https://github.com/adorableio/YWebCA/wiki/Module---JavaScript)
 
 Additional topics covered: JQuery
