@@ -25,3 +25,8 @@ If you can, take some time (out of class) to become acquainted with Sublime via 
 * Heroku
 * [Flowdoc]
 * Google Plus (optional)
+
+## Foundation Learning
+
+* [Programming Languages are for People](https://github.com/adorableio/YWebCA/wiki/Programming-Languages-are-for-People)
+* [How the Internet Works (WIP)](https://github.com/adorableio/YWebCA/wiki/How-The-Internet-Works)
