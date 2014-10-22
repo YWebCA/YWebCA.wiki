@@ -1,5 +1,6 @@
 ## Class Rules
 
+* Don't be a jerk.
 * Sorry, flow, but break time is mandatory. Between breaks, please do get up and move for a few minutes every hour.
 * Don't come to class sick. Stay home and remote in if you can.
 
@@ -15,18 +16,3 @@
 * Eat at your computer at your own risk.
 * Never touch someone else's screen with your fingers.
 * Desk toys are encouraged.
-
-## Daily Schedule
-
-* 1700-1715 &ndash; Social time
-* 1715-1730 &ndash; Standup
-* 1730 &ndash; Special activity (if there is one)
-    * Lecture
-    * Guest speaker
-    * Soft skill workshop
-* Sprint (take at least one break)
-* 1900-1915 &ndash; Yoga and snack break
-* 1915 &ndash; Discussion
-* Demo (if there is one)
-* Sprint (take at least one break)
-* 2045 &ndash; Wrap
