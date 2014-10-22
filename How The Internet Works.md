@@ -7,31 +7,39 @@ At its simplest, the internet is a group of computers talking to each other (i.e
 
 If computers were buildings, the internet would include them and all of the infrastructure connecting them: streets, plumbing, electrical wires, etc.
 
-The "web" is a subset of the internet: it's like the streets and highways, and all the buildings you can drive to.
+The "web" is a subset of the internet: it's like the streets, highways, and all the buildings you can _drive_ to.
 
-Q: What would a car be, in this analogy? A: A car.
+__Q__: Can you guess what a web browser would be, in this analogy?
+__A__: A car.
 
 ## What happens when you type a web address into your browser?
-Keeping with the previous analogy, imagine that you're picking up a pie from a new bakery.
+Keeping with the previous analogy, imagine that you're going to pick up a pie from a new bakery.
 
 ### Step 1: Getting There
 Typing "google.com" into your web browser is a lot like typing the bakery's address into your vehicle's GPS.
-You know where you need to go, but may not know how to get there, so you rely on the GPS to direct you.
-
+You know where you need to go, but you may not know how to get there. So you rely on the GPS to direct you.
 Similarly, your computer doesn't actually know how to get to google.com!
 Instead, it relies on special computers (called [DNS Servers](http://computer.howstuffworks.com/dns.htm)) to direct it to google.com.
 
 Just as two buildings can't have the same address, neither can two computers.
-A computer's unique address is called an IP address, and DNS servers essentially translate google.com into an IP address that your computer can talk to.
+A computer's unique address is called an IP address.
+DNS servers essentially translate google.com into an IP address that your computer can talk to directly.
 
 #### Aside
-This system has two benefits:
-1. Google can change the IP address of google.com (e.g. if they get new equipment or move physical locations), and simply tell DNS about the new translation
-2. "google.com" is a lot easier to remember than an IP address (i.e. 173.194.116.7)
+In this `browser -> DNS -> server` pattern, DNS is what's called an _abstraction layer_.
+These layers are extremely useful and thus ubiquitous in computer architecture and programming.
 
-### Step 2: Transaction
-Once you've arrived at the bakery, you need to make your transaction!
-You ask the baker for a pie, and he gives you one.
+When you have two things that directly interact, changing one means changing the other:
+if you were talking directly to Google's server (via an IP address) and they then changed their IP address, you'd be lost!
+You would have to track down their new IP address, and update your browser accordingly.
+
+You can solve this problem by introducing an abstraction layer, which defines _how_ things interact.
+Think of it as a contract: if you promise to talk to "google.com" and Google promises to respond from there, Google is free to change its server's IP without you having to know or care.
+As an added bonus, "google.com" is a lot easier to remember than an IP address (i.e. 173.194.116.7).
+
+### Step 2: Obtaining Pie
+Once you've arrived at the bakery, you need to get your pie!
+You ask the baker for a pie. In response, he reaches into the display case and fetches your delicious treat.
 
 The internet is made up of these kinds of interactions:
 1. Someone (the client) requests a thing (resource)
