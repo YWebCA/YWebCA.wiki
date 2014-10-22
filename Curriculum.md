@@ -30,7 +30,7 @@ To get the most out of the lab you should have a private email address (for sign
 
 ## Modules
 
-### [Onboarding](https://github.com/adorableio/YWebCA/wiki/Install-Fest)
+### [Onboarding](https://github.com/adorableio/YWebCA/wiki/Module---Onboarding)
 
 Install all the things!
 
