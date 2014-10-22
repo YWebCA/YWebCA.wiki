@@ -48,6 +48,8 @@ This makes sense: web pages are ultimately just text!
 TODO: Explain how the server uses the request to build a response.
 This might also be an opportunity to talk about sessions and cookies and how they provide the server context (state) for the request.
 
+TODO: CRUD stuff
+
 # Putting It All Together: The Pieces Of A Web Address
 
 `http://en.wikipedia.org/wiki/YWCA`
