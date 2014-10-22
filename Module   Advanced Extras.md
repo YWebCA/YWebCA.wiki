@@ -1,4 +1,6 @@
-## Advanced Static Pages
+## Advanced Extras
+
+These are tools that use the synergy of HTML, CSS, and JavaScript to do advanced things on web pages.
 
 ### Learn
 
@@ -17,3 +19,5 @@
         * [Using the FormData object](https://developer.mozilla.org/en-US/docs/DOM/XMLHttpRequest/FormData/Using_FormData_Objects)
     * [HTML forms in legacy browsers](https://developer.mozilla.org/en-US/docs/HTML/Forms/HTML_forms_in_legacy_browsers)
 * [MDN - Tips for Authoring Fast-Loading HTML Pages](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Tips_for_authoring_fast-loading_HTML_pages)
+* [MDN - Using Data Attributes](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_data_attributes)
+* [MDN - Canvas Tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial)
