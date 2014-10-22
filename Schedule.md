@@ -12,3 +12,89 @@
 * Demo (if there is one)
 * Sprint (take at least one break)
 * 2045 &ndash; Wrap
+
+## Lab Diary
+
+### October
+
+<table>
+  <thead>
+    <tr>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednesday</th>
+      <th>Thursday</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <strong>27</strong>
+        <p>N/A</p>
+      </td>
+      <td>
+        <strong>28</strong>
+        <p>N/A</p>
+      </td>
+      <td>
+        <strong>29</strong>
+        <p>N/A</p>
+      </td>
+      <td>
+        <strong>30</strong>
+        <p>N/A</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+### November 
+
+<table>
+  <thead>
+    <tr>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednesday</th>
+      <th>Thursday</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <strong>3</strong>
+        <p>N/A</p>
+      </td>
+      <td>
+        <strong>4</strong>
+        <p>N/A</p>
+      </td>
+      <td>
+        <strong>5</strong>
+        <p>N/A</p>
+      </td>
+      <td>
+        <strong>6</strong>
+        <p>N/A</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <strong>10</strong>
+        <p>N/A</p>
+      </td>
+      <td>
+        <strong>11</strong>
+        <p>N/A</p>
+      </td>
+      <td>
+        <strong>12</strong>
+        <p>N/A</p>
+      </td>
+      <td>
+        <strong>13</strong>
+        <p>N/A</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
