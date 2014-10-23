@@ -23,7 +23,7 @@ Believe it or not, these simple functions, strung together by thousands and thou
 
 ### Block Diagram
 
-![Computer System Block Diagram](https://github.com/adorableio/YWebCA/blob/master/wiki/computer-system-diagram.jpg)
+![Computer System Block Diagram](https://github.com/adorableio/YWebCA/wiki/images/computer-system-diagram.jpg)
 
 Discuss.
 
