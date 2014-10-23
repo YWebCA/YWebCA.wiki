@@ -1,3 +1,16 @@
+## Introduction
+
+* Meet the Instructors
+* YWCA business
+	* Paperwork
+	* Attendance policy
+* Team Up!
+* Student introductions
+* Code of Conduct, Class Goals, and Lab Rules
+	* Proposal
+	* Team discussion
+	* Amendments
+
 ## Software
 
 ### [Google Chrome](http://www.google.com/chrome/)
