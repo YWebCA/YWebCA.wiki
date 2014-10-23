@@ -1,17 +1,19 @@
-## What to expect
+## What to expect.
 
-This is a "flipped classroom" which means that the students are working at their own pace on online content and the instructors and mentors are available to provide foundation, answer questions, provide additional content, and generally steer the class.
+YWeb Career Academy (YWebCA) targets women and people of color, who are underrepresented in technology, to increase opportunities to attain family-sustaining jobs while also meeting a labor market gap. The YWebCA will provide instruction in website development skills through an intensive training institute.  The class will provide 400 hours of instruction to 20-25 individuals per class in HTML5/CSS, JavaScript, Node.js, user experience design and project management. 
 
-We begin each lab day with a standup during which the students have the opportunity to identify blockers and make co-working plans for the day. We then have two "sprints" of uninterrupted work time separated by an office yoga and snack break. We end with another standup to mention what we learned and to acknowledge each other.
+Instruction for the course will take a "flipped classroom" where students work in conjunction with classroom instructors and industry experts as they work at their own pace through online coursework. Instructors and mentors are available to provide instructional materials and background information, answer questions, provide additional content, and generally direct the class.
 
-## How you fit in the classroom
+Each lab day will begin with a "standup" discussion in which students identify challenges they’ve experienced during the class and make co-learning plans for the day with their work groups. We then have two "sprints" of uninterrupted work time broken up by office yoga and a snack break. The class will end with another standup to discuss what was learned in the class that day.
 
-We have two opportunities for mentors to have the floor: after standup and after break. We'd love for you to introduce yourself and give some background on your career, how you got to where you are, and why. How does your career fit into the larger tech industry? What do you love? What do you not love so much? What do you wish you knew when you were starting out?
+## Mentors: How you fit in the classroom
 
-If you have more to say, we'd love to hear it. Prepared talks on anything tech-related are welcome. As a goal of the class is to give the students a very broad, general, and comfortable understanding of the whole gamut of computer science, architecture, software design, and tech industry culture, you have an opportunity to take a little deeper dive into your domain of expertise. We welcome hard talks, too, but please be aware of how far the class is into the curriculum.
+There are two opportunities each day for mentors to participate in the class: after the initial challenges discussions and after the break. These times will offer you the opportunity to introduce yourself, give some background on your career, how you got to where you are, and why you were interested in the tech field. Topics you might cover during your remarks include: How does your career fit into the larger tech industry? What do you love about the tech industry? What do challenges do you face in your career? What do you wish you knew when you were starting out?
 
-During sprints, we'd like you to be available to answer questions the students raise as they work through their projects. You don't have to stay the whole time. Conversely, you are welcome to come to lab any day you like, even demo days or days when another mentor is coming. [See our schedule](http://github.com/adorableio/YWebCA/wiki/Schedule) and email annalise@adorable.io to sign up for a day.
+If you have more to say, we'd love to hear it. Prepared presentations on anything tech-related are welcome as a goal of the class is to give the students a very broad, general, and comfortable understanding of the whole gamut of computer science, architecture, software design, and tech industry culture. You can provide a deeper dive into your domain of expertise. We welcome soft and hard talks.
 
-## Outside of class
+During “sprints,” we'd like you to be available to answer questions when they arise as students work through their projects.
 
-Ideally, we would like to have enough mentors to pair each with two students from the current cohort. Your relationship with your mentees is up to you to determine, but students are likely to expect to be able to email you with questions, meet with you, and receive networking opportunities.
+## Time Commitment
+
+Classes are held October 27 to May 14, Monday through Thursday, from 5 to 9 p.m. at the YWCA Empowerment Center (3101 Latham Drive).  Guest presentations will occur on Thursday evenings and 2-3 mentors are welcome at all class.  You don't have to stay the whole time. In addition to the class room work, ideally, we will have enough mentors to pair each mentor with two students from the class. Your relationship with your mentees is up to you to determine, but students are likely to expect to be able to email you with questions, meet with you, and attend networking events with you. You are welcome to come to class any day you would like. See [our schedule](https://github.com/adorableio/YWebCA/wiki/Schedule) and email annalise@adorable.io to sign up for a day.
