@@ -52,12 +52,6 @@ Advanced: [list of protocols with descriptions](http://en.wikibooks.org/wiki/A-l
 The Hypertext Transfer Protocol, or HTTP (roads), is the main form of transaction between a web browser and a web server.
 This makes sense: web pages are ultimately just text!
 
-#### Advanced: Request/Response Cycle
-TODO: Explain how the server uses the request to build a response.
-This might also be an opportunity to talk about sessions and cookies and how they provide the server context (state) for the request.
-
-TODO: CRUD stuff
-
 # Putting It All Together: The Pieces Of A Web Address
 
 `http://en.wikipedia.org/wiki/YWCA`
@@ -65,3 +59,49 @@ TODO: CRUD stuff
 * `http://` is the __protocol__. As mentioned earlier, it is _how_ you are interacting with the server.
 * `en.wikipedia.org` is the __server name__. It is _where_ you are requesting from.
 * `/wiki/YWCA` is the __resource name__. It is _what_ you are requesting.
+
+#### Advanced: HTTP and REST
+Now that we've got a basic idea of what HTTP is, let's dive a little deeper into how it's used in web development.
+
+We've seen that HTTP focuses on the concept of a resource (a pie, for example).
+In fact, URL stands for Universal Resource Locator; it describes the resource you are requesting.
+As we saw, typing a URL into your browser sends that request to the server.
+
+In the simplest case, that resource is a static web page, one that doesn't change.
+In the early days of the web, this was the norm.
+
+Nowadays, though, things aren't so simple. We interact with web sites in much more complex ways.
+We sign up for and log in to accounts. We create and curate lists. We upload and view files.
+
+In computer science, these interactions are generalized into four functions known lovingly as [CRUD](http://en.wikipedia.org/wiki/Create,_read,_update_and_delete).
+Using pie as an example, here are the CRUD functions:
+
+* __Create__: baking a pie
+* __Read__: getting the pie out of the fridge
+* __Update__: taking a slice of pie
+* __Delete__: throwing the pie away
+
+HTTP defines several [methods](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) for talking to a server.
+Here are the main HTTP methods and their CRUD analogues:
+
+* __GET__: Read
+* __POST__: Create
+* __PUT__: Update
+* __DELETE__: Delete
+
+The simplest case, typing a URL into your browser, is always a GET.
+This makes sense: you're _get_ting a web page.
+Another example is filling out your billing info and hitting the "Buy Now" button.
+This is usually a POST method: you're sending your information to the server, and asking it to _create_ an order.
+
+[REST](http://en.wikipedia.org/wiki/Representational_state_transfer) formalizes CRUD for the web.
+Unlike HTTP, REST is not an official standard; it is an architectural style meant to standardize our web interactions.
+It defines what the combination of an HTTP method and a URL _means_.
+
+Here's a nice table from Wikipedia:
+
+![RESTful HTTP Methods]()
+
+A web service that conforms to this style is said to be "RESTful."
+
+For a more in-depth explanation of HTTP and REST, see [this page](http://code.tutsplus.com/tutorials/a-beginners-guide-to-http-and-rest--net-16340)
