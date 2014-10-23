@@ -1,4 +1,4 @@
-## What to expect.
+## What to Expect
 
 YWeb Career Academy (YWebCA) targets women and people of color, who are underrepresented in technology, to increase opportunities to attain family-sustaining jobs while also meeting a labor market gap. The YWebCA will provide instruction in website development skills through an intensive training institute.  The class will provide 400 hours of instruction to 20-25 individuals per class in HTML5/CSS, JavaScript, Node.js, user experience design and project management. 
 
