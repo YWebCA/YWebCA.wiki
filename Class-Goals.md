@@ -1,6 +1,7 @@
 ## Class Philosophy and Goals
 
 * Be a good human.
+    * Don't be a jerk.
     * Social justice starts with us.
     * Say, "Yes, and..."
     * Take responsibility. Be accountable. Manage expectations. Set boundaries. Follow through.
