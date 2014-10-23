@@ -18,4 +18,3 @@ This is our portal to everything there is to know about our class!
 * [Schedule](https://github.com/adorableio/YWebCA/wiki/Schedule)
 * [Virtual classroom and self-study tools](https://github.com/adorableio/YWebCA/wiki/Tools)
 * [Guide for Mentors](https://github.com/adorableio/YWebCA/wiki/Mentor-Guide)
-* [TODO](https://github.com/adorableio/YWebCA/wiki/TODO)
