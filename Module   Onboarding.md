@@ -4,6 +4,7 @@
 * YWCA business
 	* Paperwork
 	* Attendance policy
+	* [Circle Process](https://github.com/adorableio/YWebCA/wiki/resources/CircleProcesses.pdf)
 * Team Up!
 * Student introductions
 * [Code of Conduct](https://github.com/adorableio/YWebCA/wiki/Code-of-Conduct), [Class Goals](https://github.com/adorableio/YWebCA/wiki/Class-Goals), and [Lab Rules](https://github.com/adorableio/YWebCA/wiki/Lab-Information)
