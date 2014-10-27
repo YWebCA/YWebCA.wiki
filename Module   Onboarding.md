@@ -11,6 +11,12 @@
 	* Team discussion
 	* Amendments
 
+## Hardware
+
+* The care and feeding of your laptop
+* Getting used to OS X
+* Wi-fi setup
+
 ## Software
 
 ### [Google Chrome](http://www.google.com/chrome/)
