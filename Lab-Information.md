@@ -16,3 +16,4 @@
 * Eat at your computer at your own risk.
 * Never touch someone else's screen with your fingers.
 * Desk toys are encouraged.
+* Engaging in minor intermittent distractions is normal and acceptable, but try not to get sucked into social media and news during class.
