@@ -36,6 +36,7 @@ If you can, take some time (out of class) to become acquainted with Sublime via 
 ## Accounts
 
 * Email
+* Flowdock
 * Facebook
 * Google Plus (optional)
 
