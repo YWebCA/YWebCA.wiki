@@ -42,7 +42,7 @@
       </td>
       <td>
         <strong>30</strong>
-        <p>N/A</p>
+        <p>Jim Remsik - Adorable.io</p>
       </td>
     </tr>
   </tbody>
