@@ -1,8 +1,3 @@
-## Things to Read on Wikipedia
-
-* [computer programming](http://en.wikipedia.org/wiki/Computer_programming)
-* [computer engineering](http://en.wikipedia.org/wiki/Computer_engineering)
-
 ## What is computer science?
 
 In short: computer science is the invention and application of algorithms, where an algorithm is the procedure of math and logic that makes computers solve a problem. Computer engineering is making the computers that run that math. Software engineering uses the problems solved by computer science and the machines made by computer engineering to make real things for real people: software that runs on hardware.
@@ -117,3 +112,8 @@ This means that we have a lot of resources available to help us find and use sol
 This is why we say that programming languages are not for computers, they're for people. They're not for computers to read, they're for *you* to read. They're for your coworkers and friends and the netizens to read. So you should always try to make your code *readable*.
 
 Computer scientists and engineers can make a big fuss about optimizing speed and resource efficiency (and they should&mdash;that's their job), but for the average front-end developer, computer cycles and chunks of memory are cheap. So use them. Use them to make your code easy to read and understand. As you gain experience, you will learn how to make your code pretty for the computer, too.
+
+## Extra Things to Read on Wikipedia
+
+* [computer programming](http://en.wikipedia.org/wiki/Computer_programming)
+* [computer engineering](http://en.wikipedia.org/wiki/Computer_engineering)
