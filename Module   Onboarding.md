@@ -39,7 +39,6 @@ If you can, take some time (out of class) to become acquainted with Sublime via 
 * Email
 * Flowdock
 * Code School
-* Treehouse
 * Facebook
 * Google Plus (optional)
 
