@@ -25,4 +25,4 @@ To use these resources you will need administrative privileges on a personal com
 To get the most out of the lab you should have a private email address (for signing up for accounts and services) and an active Facebook account. You may also want a Google/G+ account in the event of the necessity to attend class remotely.
 
 We will be using a number of tools to aid in group work and cultivating our virtual classroom environment. Currently we are using:
-* Flowdock
+* [Flowdock](http://flowdock.com/)
