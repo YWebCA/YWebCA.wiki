@@ -33,7 +33,9 @@ Important vocabulary: this is a "rule":
     }
 
 #### 2.3 - Hexadecimal Color
-Great, but needs some color theory. Also binary. Doesn't handle shorthand hex.
+
+TODO: Great, but needs some color theory. Also binary. Doesn't handle shorthand hex.
 
 #### 2.7 - The Box Model
-Doesn't handle margin/padding/border shorthand. Ought to cover block/inline/inline-block (inline-block elements are inline but keep width and height).
+
+TODO: Doesn't handle margin/padding/border shorthand. Ought to cover block/inline/inline-block (inline-block elements are inline but keep width and height).
