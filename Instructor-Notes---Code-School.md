@@ -1,5 +1,7 @@
 # Code School
+
 ## Front-End Foundations
+
 ### Level 1 - HTML
 
 Please note that this course covers HTML4 content, not HTML5 standards.
@@ -20,11 +22,15 @@ from somewhere else in `index.html`. The relative path from a different page is
 
     <a href="index.html#anchorID">No, click ME!</a>
 
-### Level 2 CSS
+-----
+
+### Level 2 - CSS
 
 #### 2.1 - CSS Selectors
 
-We will discuss how the DOM works in class. This is vital stuff! Please understand it before digging in. It's okay if selectors are super confusing (we all have to look them up from time to time). MDN covers it really well and we will be doing an exercise to cement it.
+We will discuss how the DOM works in class. This is vital stuff! Please understand it before digging in.
+
+*Don't panic* if selectors are super confusing (we all have to look them up from time to time). MDN covers it really well and we will be doing an exercise to cement it.
 
 Important vocabulary: this is a "rule":
 
@@ -39,3 +45,23 @@ TODO: Great, but needs some color theory. Also binary. Doesn't handle shorthand 
 #### 2.7 - The Box Model
 
 TODO: Doesn't handle margin/padding/border shorthand. Ought to cover block/inline/inline-block (inline-block elements are inline but keep width and height).
+
+-----
+
+### Level 3 - Classes and Layout
+
+#### 3.1 - CSS Selectors
+
+TODO
+
+#### 3.5 - divs and Layout
+
+TODO
+
+-----
+
+### Level 4 - Images
+
+#### 4.1 - Content Images
+
+TODO
