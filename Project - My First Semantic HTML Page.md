@@ -16,7 +16,7 @@ The materials for this project can be found in the [YWebCA Github repo, in the H
 
 Now, *don't* open `semantic-solution.html`&mdash;that's the solution. Open `semantic.html` in Sublime Text 2.
 
-    __Tip:__ You can open a whole folder in Sublime by dragging that folder onto the Sublime icon or choosing `File > Open...` in Sublime.
+> __Tip:__ You can open a whole folder in Sublime by dragging that folder onto the Sublime icon or choosing `File > Open...` in Sublime.
 
 Look over the document. It looks like code already, doesn't it? But is it valid HTML? You should see that here's no structure, just some paragraph and anchor tags.
 
