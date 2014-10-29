@@ -26,6 +26,8 @@
         * [video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/3/video/1)
         * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Instructor-Notes---Code-School#27---the-box-model)
 * [MDN - Getting Started with CSS - Boxes](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Boxes)
+* [MDN - CSS Documentation - Box Model](https://developer.mozilla.org/en-US/docs/Web/CSS/box_model)
+* MDN - CSS Documentation - Shorthand declarations for [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding), [border](https://developer.mozilla.org/en-US/docs/Web/CSS/border), and [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin)
 * Code School &ndash; Front-End Foundations &ndash; Level 3: Classes and Layout
     * 3.1 CSS Selectors
         * [video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/1/video/1)
