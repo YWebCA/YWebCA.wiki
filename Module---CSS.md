@@ -29,10 +29,10 @@
 * Code School &ndash; Front-End Foundations &ndash; Level 3: Classes and Layout
     * 3.1 CSS Selectors
         * [video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/1/video/1)
-        * instructor notes
+        * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Instructor-Notes---Code-School#31---css-selectors)
     * 3.5 divs and Layout
         * [video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/2/video/1)
-        * instructor notes
+        * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Instructor-Notes---Code-School#35---divs-and-layout)
 * [MDN - Getting Started with CSS - Layout](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Layout)
 * Code School &ndash; Front-End Foundations &ndash; Level 4: Images
     * 4.1 Content Images
@@ -40,7 +40,7 @@
         * instructor notes
     * 4.10 Background Images
         * [video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/2/video/1)
-        * instructor notes
+        * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Instructor-Notes---Code-School#41---content-images)
 * [MDN - Getting Started with CSS - Tables](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Tables)
 * [MDN - Getting Started with CSS - Media](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Media)
 * Design point: Wireframing
