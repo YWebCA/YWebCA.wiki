@@ -17,4 +17,5 @@ This is our portal to everything there is to know about our class!
 * [Team list and contact information](https://github.com/adorableio/YWebCA/wiki/Roster)
 * [Schedule](https://github.com/adorableio/YWebCA/wiki/Schedule)
 * [Virtual classroom and self-study tools](https://github.com/adorableio/YWebCA/wiki/Tools)
+* [Instructor Corner](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner)
 * [Guide for Mentors](https://github.com/adorableio/YWebCA/wiki/Mentor-Guide)
