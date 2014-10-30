@@ -2,19 +2,28 @@
 
 This is our portal to everything there is to know about our class!
 
-## Today in Class (Wednesday 29 October 2014)
+## Today in Class (Thursday 30 October 2014)
 
-* Gather T-shirt sizes for Adorable shirts
-* Sprint objectives
-    * [Onboarding continued](https://github.com/adorableio/YWebCA/wiki/Module---Onboarding). Make sure you're all set up with the following:
-        * Google Chrome installed and your default browser. Optional: Chrome sync ("sign into Chrome")
-        * Code School invite accepted and new account created. Make sure you can see the team feed when you log in.
-        * Flowdock invite accepted and new account created. Make sure you're also added to your team's flow (ask Annalise to invite you if you're not).
-        * You've read and understand both articles in the [Foundation Learning]() section.
-    * [HTML Module](https://github.com/adorableio/YWebCA/wiki/Module---HTML)
-        * [My First Semantic HTML Page](https://github.com/adorableio/YWebCA/wiki/Project%20-%20My%20First%20Semantic%20HTML%20Page) Project
-    * [CSS Module](https://github.com/adorableio/YWebCA/wiki/Module---CSS)
-    * Have you written a [blog entry](https://github.com/adorableio/YWebCA/wiki/Project---Career-Blog) for this week yet?
+### Mentors
+
+Our mentor today is Jim Remsik of Adorable!
+
+### Sprint objectives
+1. You should be totally done with the [Onboarding Module](https://github.com/adorableio/YWebCA/wiki/Module---Onboarding). That means...
+    * Google Chrome is installed and a shortcut is in your dock.
+    * Sublime Text 2 is installed and a shortcut is in your dock.
+    * You have accepted your Flowdock invitation.
+        * You can see the YWebCA Winter 2014 flow.
+        * You can see the YWebCA flow for your team.
+    * You have accepted your Code School invitation. When you log into Code School, you can see our team dashboard.
+    * You have read both articles and understand them.
+        * [Programming Languages are for People](https://github.com/adorableio/YWebCA/wiki/Programming-Languages-are-for-People)
+        * [How the Internet Works](https://github.com/adorableio/YWebCA/wiki/How-The-Internet-Works)
+2. Acquire a thumbdrive with the Code School videos on it. Please give the thumbdrive back at the end of class so it can be loaded with new videos. (You should be able to stream the videos at home or at the library without the trouble we've had in class.)
+3. [HTML Module](https://github.com/adorableio/YWebCA/wiki/Module---HTML)
+    * [My First Semantic HTML Page](https://github.com/adorableio/YWebCA/wiki/Project%20-%20My%20First%20Semantic%20HTML%20Page) Project
+4. [CSS Module](https://github.com/adorableio/YWebCA/wiki/Module---CSS)
+5. Have you written a [blog entry](https://github.com/adorableio/YWebCA/wiki/Project---Career-Blog) for this week yet?
 
 ## The Etewaffle - [Everything That Ever Was Available Forever](http://www.wired.com/2010/12/ff_angrynerd_geekculture/all/)...Waffle
 

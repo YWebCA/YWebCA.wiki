@@ -38,7 +38,7 @@
       </td>
       <td>
         <strong>29</strong>
-        <p>N/A</p>
+        <p>Jen Remsik - <a href="src=http://www.adorable.io">Adorable IO</a></p>
       </td>
       <td>
         <strong>30</strong>
