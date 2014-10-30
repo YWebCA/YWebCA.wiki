@@ -42,17 +42,92 @@ This is a "rule":
 
 #### 2.3 - Hexadecimal Color
 
-##### Basic Color Theory
-
-TODO
-
 ##### Counting in Binary
 
-TODO
+The everyday number system we use is called "decimal," which means "base ten." This means that every digit can hold ten values: zero through ten. The decimal places should be familiar to you:
+
+    ... millions hundred-thousands ten-thousands thousands hundreds tens ones
+
+The tens place holds ten-multiples of ones. The hundreds place holds ten-multiples of tens. The thousands place holds ten-multiples of hundreds. Etcetera.
+
+The binary system is exactly the same, except "binary" means "base two." So the binary places look like this:
+
+    ... sixty-fours thirty-twos sixteens eights fours twos ones
+
+The twos place holds two-multiples of ones. The fours place holds two-multiples of twos. The eights place holds two-multiples of fours. Etcetera.
+
+In binary, we often use leading zeros to fill up empty places. There are a number of complicated, computer architecture related reasons for this, but a common reason is so it's clear we're using binary.
+
+    Binary  Decimal
+    0000    0
+    0001    1    1 in the ones place
+    0010    2    1 in the twos place
+    0011    3    1 two + 1 one -> 2 + 1 = 3
+    0100    4    1 in the fours place
+    0101    5    1 four + 1 one -> 4 + 1 = 5
+    0110    6    1 four + 1 two -> 4 + 2 = 6
+    0111    7    1 four + 1 two + 1 one -> 4 + 2 + 1 = 7
+    1000    8    1 in the eights place
+    1001    9    1 eight + 1 one -> 8 + 1 = 9
+    1010    10   1 eight + 1 two -> 8 + 2 = 10
+
+Hexadecimal, or base-sixteen, is the same idea. The "hex" places look like this:
+
+    ... 65,536s 4096s 256s sixteens ones
+
+Similar to how it takes a lot more digits to express a number with a small base, it takes way fewer digits to express a number with a large base.
+
+Because we don't have enough decimal numbers to describe 16 values with one digit, we use letters.
+
+    Hex    Decimal        Hex    Decimal
+    0      0              10     16
+    1      1              11     17
+    2      2              12     18
+    3      3              13     19
+    4      4              14     20
+    5      5              15     21
+    6      6              16     22
+    7      7              17     23
+    8      8              18     24
+    9      9              19     25
+    a      10             1a     26
+    b      11             1b     27
+    c      12             1c     28
+    d      13             1d     29
+    e      14             1e     30
+    f      15             1f     31
+
+Because hex numbers without letters in them look just like decimal numbers, we often prefix hex numbers with `0x`. So the decimal number 24 in hexadecimal is 0x18.
+
+In HTML and CSS, we only use hexadecimal for colors, and all colors begin with a hash (`#`).
+
+Using what you learned here, can you count in *octal*?
+
+##### Basic Color Theory
+
+You've been mixing colors your entire life. You know that the primary colors are red, yellow, and blue. You mix red and yellow to get orange, yellow and blue make green, and red and blue make purple. Using red, yellow, and blue, you can make any color, even black.
+
+Paint (and everything) looks the color it does because it traps certain colors of light and reflects other colors. Blue paint *reflects* blue light but *absorbs* other colors of light. Mixing pigment is called "subtractive color mixing" because you can add pigment to *subtract* the kinds of light that are reflected. If you mix all colors of paint together you get black paint, which doesn't reflect any light at all&mdash;it absorbs all colors.
+
+Mixing light is "additive color mixing." If you mix all colors of light together you get *white* light. So the primary colors of light are different: they're red, green, and blue. Red and green make yellow, green and blue make cyan, and red and blue make magenta. These are the colors you're mixing when you make colors for the web. Because monitors project light (rather than actually change color), we coloring with light.
+
+Actually, I lied earlier. The primary colors of pigment are *not* red, yellow, and blue. They're actually magenta, yellow, and cyan. You might recognize these colors from printer ink cartridges. You might also notice that these are the secondary colors you get when you mix the primary colors of light. That is not a mistake. Remember how I said that things have colors because they absorb other colors of light? Magenta ink is magenta because it *absorbs* one primary color of light (green) and *reflects* two primary colors of light (red and blue).
+
+I know it's confusing, so here are some pictures.
+
+![RGB and CMYK diagram](https://github.com/adorableio/YWebCA/wiki/images/color-diagram.png)
+
+![light reflection diagram](https://github.com/adorableio/YWebCA/wiki/images/reflection-diagram.png)
+
+You don't have to memorize this stuff to use colors in web design, but I hope it demystifies how RGB color space works as opposed to the color wheel you're probably more accustomed to.
 
 ##### Short Hex Colors
 
-TODO
+In other people's code you may come across colors that look like `#000` or `#fff`&mdash;three-digit hex colors instead of six-digit hex colors. These work the same way except with one digit per red, green, and blue channels instead of two. This means that you can only define 1/16th of the colors you could define with a six-digit hex code.
+
+To translate a three-digit hex color to a six-digit hex color, you "clone" the value for each channel. So `#34f` is the exact same color as `#3344ff`.
+
+Why do people do this? Probably for laziness. We don't recommend three-digit hex colors just for the fact that they don't work in all browsers.
 
 #### 2.7 - The Box Model
 
