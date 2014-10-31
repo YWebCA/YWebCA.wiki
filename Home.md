@@ -2,28 +2,20 @@
 
 This is our portal to everything there is to know about our class!
 
-## Today in Class (Thursday 30 October 2014)
+## Announcements and Reminders
 
-### Mentors
+You asked for it: an HTML tag directory can be found [on MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element). It will also always be liked from [Curriculum > HTML > Tools](https://github.com/adorableio/YWebCA/wiki/Module---HTML#tools) on the wiki.
 
-Our mentor today is Jim Remsik of Adorable!
+Headshot photo day is Thursday 6 November. Please wear something professional (business casual is fine) from the waist up.
+
+## Today in Class (Monday 3 November 2014)
 
 ### Sprint objectives
-1. You should be totally done with the [Onboarding Module](https://github.com/adorableio/YWebCA/wiki/Module---Onboarding). That means...
-    * Google Chrome is installed and a shortcut is in your dock.
-    * Sublime Text 2 is installed and a shortcut is in your dock.
-    * You have accepted your Flowdock invitation.
-        * You can see the YWebCA Winter 2014 flow.
-        * You can see the YWebCA flow for your team.
-    * You have accepted your Code School invitation. When you log into Code School, you can see our team dashboard.
-    * You have read both articles and understand them.
-        * [Programming Languages are for People](https://github.com/adorableio/YWebCA/wiki/Programming-Languages-are-for-People)
-        * [How the Internet Works](https://github.com/adorableio/YWebCA/wiki/How-The-Internet-Works)
-2. Acquire a thumbdrive with the Code School videos on it. Please give the thumbdrive back at the end of class so it can be loaded with new videos. (You should be able to stream the videos at home or at the library without the trouble we've had in class.)
-3. [HTML Module](https://github.com/adorableio/YWebCA/wiki/Module---HTML)
+1. Grab a thumb drive if you'd like to stock up on Code School videos. Please do give the thumbmdrives back at the end of class so they can be loaded with new videos. (You should be able to stream the videos at home or at the library without the trouble we've had in class.)
+2. [HTML Module](https://github.com/adorableio/YWebCA/wiki/Module---HTML)
     * [My First Semantic HTML Page](https://github.com/adorableio/YWebCA/wiki/Project%20-%20My%20First%20Semantic%20HTML%20Page) Project
-4. [CSS Module](https://github.com/adorableio/YWebCA/wiki/Module---CSS)
-5. Have you written a [blog entry](https://github.com/adorableio/YWebCA/wiki/Project---Career-Blog) for this week yet?
+3. [CSS Module](https://github.com/adorableio/YWebCA/wiki/Module---CSS)
+4. Annalise and Tonia would love to see your [blog entries](https://github.com/adorableio/YWebCA/wiki/Project---Career-Blog) from last week. Feel free to email them if you'd like to share.
 
 ## The Etewaffle - [Everything That Ever Was Available Forever](http://www.wired.com/2010/12/ff_angrynerd_geekculture/all/)...Waffle
 
