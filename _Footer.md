@@ -1,1 +1,1 @@
-YWebCA, a partnership between [YWCA Madison](http://www.ywcamadison.org/) and [Adorable IO](http://adorable.io/), is a web developer training program aimed to provide access to education and on-the-job education.
+YWebCA, a partnership between [YWCA Madison](http://www.ywcamadison.org/) and [Adorable IO](http://adorable.io/), is a web developer training program aimed to provide access to education and on-the-job experience.
