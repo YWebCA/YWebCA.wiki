@@ -156,3 +156,15 @@ TODO: Ack, not semantic! Explains the "auto" centering method. Fixed width warni
 #### 4.1 - Content Images
 
 TODO: Breaks SEO by removing the `<h1>` and replacing it with an image. Also, they are kind of wrong about centering inline blocks--you CAN center them with text-align (on the parent).
+
+-----
+
+## Front-End Formations
+
+### Level 1 - Overview & Updates
+
+#### 1.1
+
+The instructor pronounces "meta" strangely, so if you're confused about what this "meeta" thing is, he's just saying it weird.
+
+You will also see people disagree about how to pronounce "char" and "charset." Old school programmers are more likely to pronounce it "car" and "car-set" because they know that "char" is short for "character." I think it's more common nowadays to hear it pronounced like "char" as in to blacken or sear (I say "char"), but both ways are fine. Definitely do not try to correct anyone who says "car."
