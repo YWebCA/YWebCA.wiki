@@ -19,7 +19,6 @@
         * [video](http://frontend.codeschool.com/levels/2/challenges/1)
         * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Instructor-Notes---Code-School#21)
 * [MDN - Sections and Outlines of an HTML5 Document](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Sections_and_Outlines_of_an_HTML5_document)
-* [MDN - Defining Headings in HTML5](https://developer.mozilla.org/en-US/docs/Sections_and_Outlines_of_an_HTML5_document#Defining_Headings_in_HTML5)
 * [Semantic HTML tag flowchart](https://github.com/adorableio/YWebCA/wiki/images/sectioning-flowchart.png)
 
 ### Tools
