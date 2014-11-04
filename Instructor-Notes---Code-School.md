@@ -6,8 +6,6 @@
 
 Please note that this course covers HTML4 content, not HTML5 standards.
 
------
-
 #### The Anchor Tag
 
 Fun fact: the `<a>` tag can be used to link to elements within a page. For example, in `index.html` you could have
