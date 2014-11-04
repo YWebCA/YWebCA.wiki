@@ -8,7 +8,7 @@
     * [video 1.8 - HTML Links](http://campus.codeschool.com/courses/front-end-foundations/level/1/section/2/video/1)
     * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Instructor-Notes---Code-School#level-1---html)
 * [MDN - Sections and Outlines of an HTML5 Document](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Sections_and_Outlines_of_an_HTML5_document)
-* [Semantic HTML tag flowchart](http://html5doctor.com/downloads/h5d-sectioning-flowchart.png)
+* [Semantic HTML tag flowchart](https://github.com/adorableio/YWebCA/wiki/images/sectioning-flowchart.png)
 * [MDN - Block-level Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Block-level_elements)
 * [MDN - Inline Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Inline_elemente)
 * [MDN - The Importance of Correct HTML Commenting](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/The_Importance_of_Correct_HTML_Commenting)
