@@ -166,3 +166,25 @@ TODO: Breaks SEO by removing the `<h1>` and replacing it with an image. Also, th
 The instructor pronounces "meta" strangely, so if you're confused about what this "meeta" thing is, he's just saying it weird.
 
 You will also see people disagree about how to pronounce "char" and "charset." Old school programmers are more likely to pronounce it "car" and "car-set" because they know that "char" is short for "character." I think it's more common nowadays to hear it pronounced like "char" as in to blacken or sear (I say "char"), but both ways are fine. Definitely do not try to correct anyone who says "car."
+
+### Level 2 - HTML5 Elements
+
+#### 2.1
+
+"So, what's a class?" you may wonder, and rightly so, as we haven't covered it yet. `class` is an attribute that any HTML element can have which you can use to label that element in a meaningful way. You us it like this:
+
+    <tag class="myClassName"> ... </tag>
+
+FYI, lots of elements can have the same class, like this:
+
+    <tag class="apples"> ... </tag>
+    <ul class="apples">
+        <li class="fuji"> ... </li>
+        <li class="gala"> ... </li>
+    </ul>
+
+and an element can have more than one class at once, like this:
+
+    <tag class="class1 class2"> ... </tag>
+
+In older versions of HTML and CSS, this was primarily so you could easily select all the elements of a particular class to style them with CSS. Nowadays, people like to use descriptive, semantic class names to label elements, even if they aren't going to select them for any special CSS styling.
