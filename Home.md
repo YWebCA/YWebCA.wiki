@@ -26,5 +26,6 @@ Headshot photo day is Thursday 6 November. Please wear something professional (b
 * [Team list and contact information](https://github.com/adorableio/YWebCA/wiki/Roster)
 * [Schedule](https://github.com/adorableio/YWebCA/wiki/Schedule)
 * [Virtual classroom and self-study tools](https://github.com/adorableio/YWebCA/wiki/Tools)
+* [Team Leaderboard](https://github.com/adorableio/YWebCA/wiki/Leaderboard)
 * [Instructor Corner](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner)
 * [Guide for Mentors](https://github.com/adorableio/YWebCA/wiki/Mentor-Guide)
