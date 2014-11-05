@@ -209,13 +209,13 @@ Please remember that this course teaches HTML 4, not HTML5. All of this material
 
 ### Magic Numbers
 
-In computer science, a **magic number** is a "hard coded" number that you choose because it makes the difference between making your site work or breaking it. Consider the example CSS:
+In computer science, a **magic number** is a "hard coded" number that you choose because it makes the difference between making your code work or breaking it. Consider the example CSS:
 
     header img {
         width: 5000px;
     }
 
-That width is almost certainly larger than anyone's monitor, so it would break the page. We clearly don't want to do that. But what if I was to do this:
+That width is almost certainly larger than anyone's monitor, so it would break the page. We clearly don't want to do that. But what if we were to do this:
 
     header img {
         width: 1024px;
@@ -223,11 +223,13 @@ That width is almost certainly larger than anyone's monitor, so it would break t
 
 That seems pretty reasonable. We want our header image to take up most or all of the width of someone's screen. If we center it on the page, it should look great. But what if our user is looking at our page on their phone? The page will be too big and the phone's browser will shrink the view to fit everything on the screen and our copy will probably be too small to read (and good luck tapping any buttons).
 
-If we choose a width that will fit on phones, it's going to be too narrow for desktops. So, clearly, a fixed value for the width is unacceptable. We want a *dynamic* value. Here's a great idea:
+If we choose a width that will fit on phones, it's going to be too narrow for desktops. So, clearly, a fixed value for the width is unacceptable. We want a *dynamic* value. Dynamic means that it is calculated when we *run* our code, not when we write it. Dynamic means that the value can be determined by the state of things around it. Here's a great idea:
 
     header img {
         width: 100%;
     }
+
+In this example all imgs will take up 100% of the width of their header parents, whatever the width of the headers turn out to be.
 
 It's useful to know that dynamic values can still be magic numbers. Consider the following:
 
@@ -235,18 +237,20 @@ It's useful to know that dynamic values can still be magic numbers. Consider the
 
 What does that 28 mean? If we change it, will it ruin our calculations? So even though `magic` is dynamic, it's still a magic number because it has a magic number in its calculation.
 
-It's always good practice to avoid magic numbers as much as humanly possible. If you have to use a magic number, it's best to declare it separately and in a place that's easy to find, like at the top of your code, and document what it does.
+It's always good practice to avoid magic numbers as much as humanly possible. If you absolutely have to use a magic number, it's best to declare it separately and in a place that's easy to find, like at the top of your code, and document what it does.
 
     /* CONSTANTS */
-    pad = 28    /* accounts for universal padding */
+    paddingOffset = 28    /* accounts for universal padding */
 
     ...
 
-    magic = ( width * height ) - pad
+    magic = ( width * height ) - paddingOffset
+
+If you don't understand what the above code means yet, don't panic. We'll talk more about variables and operations when we get to JavaScript.
 
 -----
 
-TODO: Ack, not semantic! Explains the "auto" centering method. Fixed width warning. Apparently [ Journey into Mobile ] covers this.
+TODO: Apparently [ Journey into Mobile ] covers this.
 
 -----
 
