@@ -229,24 +229,25 @@ If we choose a width that will fit on phones, it's going to be too narrow for de
         width: 100%;
     }
 
-In this example all imgs will take up 100% of the width of their header parents, whatever the width of the headers turn out to be.
+In this example all `img`s will take up 100% of the width of their `header` parents, whatever width the headers turn out to be.
 
 It's useful to know that dynamic values can still be magic numbers. Consider the following:
 
     magic = ( width * height ) - 28
 
-What does that 28 mean? If we change it, will it ruin our calculations? So even though `magic` is dynamic, it's still a magic number because it has a magic number in its calculation.
+What does that 28 mean? If we change it, will it ruin our calculations? So even though the variable `magic` is dynamic (because it's calculated at runtime based on the values of `width` and `height`), it's still a magic number because it has a magic number in its calculation.
 
-It's always good practice to avoid magic numbers as much as humanly possible. If you absolutely have to use a magic number, it's best to declare it separately and in a place that's easy to find, like at the top of your code, and document what it does.
+It's always good practice to avoid magic numbers as much as humanly possible. If you absolutely have to use a magic number, it's best to declare it separately and in a place that's easy to find, like at the top of your code, and document what it does. This makes your constants easy to reuse and change.
 
-    /* CONSTANTS */
+    /********    CONSTANTS    ********/
+
     paddingOffset = 28    /* accounts for universal padding */
 
     ...
 
     magic = ( width * height ) - paddingOffset
 
-If you don't understand what the above code means yet, don't panic. We'll talk more about variables and operations when we get to JavaScript.
+If you don't understand what the above code means yet, don't panic. We'll talk in-depth about variables and operations when we get to JavaScript.
 
 -----
 
