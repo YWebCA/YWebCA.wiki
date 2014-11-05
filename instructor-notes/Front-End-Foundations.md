@@ -143,7 +143,59 @@ An inline-block element is a hybrid: it acts like an inline element, but it has 
 
 ## 3.1 - CSS Selectors
 
-TODO: Doesn't explain WHAT a class is. Doesn't differentiate it from IDs. Doesn't mention how the DOM sees these things (i.e. e#id and e.class).
+### IDs and Classes
+
+`id`s and `class`es are used to label elements. You can assign and `id` or `class` as attributes, like this:
+
+    <tag id="myIdName"> ... </tag>
+    <elem class="myClassName"> ... </elem>
+
+Any element can have an ID. [These elements can have classes assigned to them](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/class#Elements).
+
+The DOM can track and use IDs because IDs must be unique, which means that only one element on a page can have an ID of a particular name. So *don't* do this:
+
+    <tag id="notUnique"> ... </tag>
+    <elem id="notUnique"> ... </elem>
+
+Classes are more general labels. You can assign the same class to multiple elements, and you can assign multiple classes to elements. So this is all good:
+
+    <tag class="apples"> ... </tag>
+    <ul class="apples">
+        <li class="fuji"> ... </li>
+        <li class="gala"> ... </li>
+    </ul>
+    <elem class="oranges bananas"> ... </elem>
+
+In the above example, both the `tag` and `ul` elements have the class "apples". The `elem` element has two classes: "oranges" and "bananas".
+
+IDs and classes are useful because we can select them with CSS (and also JavaScript).
+
+    #idName    { ... }    /* selects an id */
+    .className { ... }    /* selects a class */
+
+These will be familiar if you look at the DOM tree in your developer tools.
+
+    <div id="test"> ... </div>
+
+is identified in the DOM tree as `div#test`.
+
+    <div class="example"> ... </div>
+
+is identified in the DOM tree as `div.example`.
+
+You can select things this way in CSS. If you refer back to the fruits example, consider the following CSS:
+
+    .apples    { ... }    /* selects all elements with class "apples" */
+    tag.apples { ... }    /* selects all tags with class "apples" */
+    ul.apples  { ... }    /* selects all uls with class "apples"
+
+Question: what would this selector do?
+
+    tag .apples { ... }
+
+Answer: all tag elements &rarr; all children &rarr; elements with the class "apples".
+
+![Venn Diagram of Answer](https://github.com/adorableio/YWebCA/wiki/images/class-selector-ex.jpg)
 
 -----
 
