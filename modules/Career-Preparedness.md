@@ -6,7 +6,7 @@ This module is an ongoing project that we will be tackling in bits and pieces th
 
 * Teach the Class Something
 * Portfolio site
-* [Career blog](https://github.com/adorableio/YWebCA/wiki/Project---Career-Blog)
+* [Career blog](https://github.com/adorableio/YWebCA/wiki/Career-Blog)
 
 ### Deliverables
 
