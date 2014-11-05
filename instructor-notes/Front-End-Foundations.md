@@ -145,7 +145,7 @@ An inline-block element is a hybrid: it acts like an inline element, but it has 
 
 ### IDs and Classes
 
-`id`s and `class`es are used to label elements. You can assign and `id` or `class` as attributes, like this:
+`id`s and `class`es are used to label elements. You can assign an `id` or `class` as attributes, like this:
 
     <tag id="myIdName"> ... </tag>
     <elem class="myClassName"> ... </elem>
