@@ -2,32 +2,38 @@
 
 ### Learn
 
-* [MDN - HTML Developer Guide - Introduction to HTML](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Introduction)
-* Code School - Front-End Foundations - Level 1
+#### Code School
+
+* Front-End Foundations - Level 1
     * [video 1.1 - HTML Tags](http://campus.codeschool.com/courses/front-end-foundations/level/1/section/1/video/1)
     * [video 1.8 - HTML Links](http://campus.codeschool.com/courses/front-end-foundations/level/1/section/2/video/1)
     * [instructor notes](hhttps://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#level-1---html)
+* Front-End Formations
+    * Level 1 - Overview & Updates
+        * [video 1.1](http://frontend.codeschool.com/levels/1/challenges/1)
+        * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#11)
+    * Level 2 - HTML5 Elements
+        * 2.1 - Part 1
+            * [video](http://frontend.codeschool.com/levels/2/challenges/1)
+            * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#21)
+        * 2.7 - Part 2
+            * [video](http://frontend.codeschool.com/levels/2/challenges/7)
+            * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#27)
+
+#### Mozilla Developers Network
+
+* [MDN - Sections and Outlines of an HTML5 Document](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Sections_and_Outlines_of_an_HTML5_document)
+* [MDN - HTML Developer Guide - Introduction to HTML](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Introduction)
 * [MDN - Block-level Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Block-level_elements)
 * [MDN - Inline Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Inline_elemente)
 * [MDN - The Importance of Correct HTML Commenting](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/The_Importance_of_Correct_HTML_Commenting)
 * [MDN - Email Links](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Email_links)
-* Code School - Front-End Formations
-    * Level 1.1 - Overview & Updates
-        * [video](http://frontend.codeschool.com/levels/1/challenges/1)
-        * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#11)
-    * Level 2.1 - HTML5 Elements - Part 1
-        * [video](http://frontend.codeschool.com/levels/2/challenges/1)
-        * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#21)
-    * Level 2.7 - HTML5 Elements - Part 2
-        * [video](http://frontend.codeschool.com/levels/2/challenges/7)
-        * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#27)
-* [MDN - Sections and Outlines of an HTML5 Document](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Sections_and_Outlines_of_an_HTML5_document)
-* [Semantic HTML tag flowchart](https://github.com/adorableio/YWebCA/wiki/images/sectioning-flowchart.png)
 
 ### Tools
 
 * [MDN - HTML Element Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
 * [MDN - HTML Attribute Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes)
+* [Semantic HTML tag flowchart](https://github.com/adorableio/YWebCA/wiki/images/sectioning-flowchart.png)
 
 ### Project
 
