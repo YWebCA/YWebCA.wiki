@@ -15,9 +15,12 @@
     * Level 1.1 - Overview & Updates
         * [video](http://frontend.codeschool.com/levels/1/challenges/1)
         * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#11)
-    * Level 2.1 - HTML5 Elements
+    * Level 2.1 - HTML5 Elements - Part 1
         * [video](http://frontend.codeschool.com/levels/2/challenges/1)
         * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#21)
+    * Level 2.7 - HTML5 Elements - Part 2
+        * [video](http://frontend.codeschool.com/levels/2/challenges/7)
+        * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#27)
 * [MDN - Sections and Outlines of an HTML5 Document](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Sections_and_Outlines_of_an_HTML5_document)
 * [Semantic HTML tag flowchart](https://github.com/adorableio/YWebCA/wiki/images/sectioning-flowchart.png)
 
