@@ -4,21 +4,16 @@
 
 #### Code School
 
-* Front-End Foundations - Level 1
-    * [video 1.1 - HTML Tags](http://campus.codeschool.com/courses/front-end-foundations/level/1/section/1/video/1)
-    * [video 1.8 - HTML Links](http://campus.codeschool.com/courses/front-end-foundations/level/1/section/2/video/1)
-    * [instructor notes](hhttps://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#level-1---html)
-* Front-End Formations
-    * Level 1 - Overview & Updates
-        * [video 1.1](http://frontend.codeschool.com/levels/1/challenges/1)
-        * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#11)
-    * Level 2 - HTML5 Elements
-        * 2.1 - Part 1
-            * [video](http://frontend.codeschool.com/levels/2/challenges/1)
-            * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#21)
-        * 2.7 - Part 2
-            * [video](http://frontend.codeschool.com/levels/2/challenges/7)
-            * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#27)
+##### Front-End Foundations - Level 1
+* [video 1.1 - HTML Tags](http://campus.codeschool.com/courses/front-end-foundations/level/1/section/1/video/1)
+* [video 1.8 - HTML Links](http://campus.codeschool.com/courses/front-end-foundations/level/1/section/2/video/1)
+* [instructor notes](hhttps://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#level-1---html)
+
+##### Front-End Formations
+* Level 1 - Overview & Updates&emsp;&bull;&emsp;[video 1.1](http://frontend.codeschool.com/levels/1/challenges/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#11)
+* Level 2 - HTML5 Elements
+    * 2.1 - Part 1&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/2/challenges/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#21)
+    * 2.7 - Part 2&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/2/challenges/7)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#27)
 
 #### Mozilla Developers Network
 
