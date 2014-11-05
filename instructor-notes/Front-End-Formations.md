@@ -2,9 +2,55 @@
 
 ## 1.1
 
+### Overview
+
 The instructor pronounces "meta" strangely, so if you're confused about what this "meeta" thing is, he's just saying it weird.
 
 You will also see people disagree about how to pronounce "char" and "charset." Old school programmers are more likely to pronounce it "car" and "car-set" because they know that "char" is short for "character." I think it's more common nowadays to hear it pronounced like "char" as in to blacken or sear (I say "char"), but both ways are fine. Definitely do not try to correct anyone who says "car."
+
+#### Doctype
+
+HTML 4.01 Strict
+
+    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/
+strict.dtd">
+
+HTML 4.01 Transitional
+
+    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://
+www.w3.org/TR/html4/loose.dtd">
+1
+
+HTML 4.01 Frameset
+
+    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Frameset//EN" "http://www.w3.org/
+TR/html4/frameset.dtd">
+
+HTML5
+
+	<!DOCTYPE html>
+
+This just means to use the latest version of HTML, which is now HTML5.
+
+#### Meta Declaration
+
+The meta declaration defines metadata for the page to be rendered. It doesn't have a closing version tag. Mostly we don't have to worry about what all these attributes mean because they're either obsolete or very rare.
+
+HTML 4
+
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+HTML5
+
+    <meta charset="UTF-8">
+
+The `charset` sets a <i>charset declaration</i>, which is the charset used for the serialized form of the webpage. Basically: what character set did we code the page in? All users are encouraged to use UTF-8, which is a very simplified character set and the reason why we have to use codes like `&trade;` (&trade;) and `&copy;` (&copy;) even though we can use these characters in other programs and they show up on web pages.
+
+UTF-8 stands for UTF-8 <i>Universal Character Set &ndash; Transformation Format &ndash; 8-bit</i>. It uses eight bits&mdash;eight binary places&mdash;to encode characters. That's only 256 characters!
+
+TODO: Script
+
+TODO: Link
 
 -----
 
