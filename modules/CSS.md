@@ -4,20 +4,21 @@
 
 #### Code School
 
-* Front-End Foundations
-    * Level 2: CSS
-        * 2.1 CSS Selectors&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#21---css-selectors)
-        * 2.3 Hexadecimal Color&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/2/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#23---hexadecimal-color)
-        * 2.7 The Box Model&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/3/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#27---the-box-model)
-    * Level 3: Classes and Layout
-        * 3.1 CSS Selectors&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#31---css-selectors)
-        * 3.5 divs and Layout&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/2/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#35---divs-and-layout)
-    * Level 4: Images
-        * 4.1 Content Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#41---content-images)
-        * 4.10 Background Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/2/video/1)&emsp;&bull;&emsp;instructor notes
-* Front-End Formations
-    * Level 3
-    * Level 4
+##### Front-End Foundations
+* Level 2: CSS
+    * 2.1 CSS Selectors&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#21---css-selectors)
+    * 2.3 Hexadecimal Color&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/2/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#23---hexadecimal-color)
+    * 2.7 The Box Model&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/3/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#27---the-box-model)
+* Level 3: Classes and Layout
+    * 3.1 CSS Selectors&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#31---css-selectors)
+    * 3.5 divs and Layout&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/2/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#35---divs-and-layout)
+* Level 4: Images
+    * 4.1 Content Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#41---content-images)
+    * 4.10 Background Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/2/video/1)&emsp;&bull;&emsp;instructor notes
+
+##### Front-End Formations
+* Level 3
+* Level 4
 
 #### Mozilla Developers Network
 
