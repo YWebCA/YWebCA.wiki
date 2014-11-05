@@ -1,12 +1,8 @@
-# Code School
-
-## Front-End Foundations
-
-### Level 1 - HTML
+# Level 1 - HTML
 
 Please note that this course covers HTML4 content, not HTML5 standards.
 
-#### The Anchor Tag
+## The Anchor Tag
 
 Fun fact: the `<a>` tag can be used to link to elements within a page. For example, in `index.html` you could have
 
@@ -22,9 +18,9 @@ from somewhere else in `index.html`. The relative path from a different page is
 
 -----
 
-### Level 2 - CSS
+# Level 2 - CSS
 
-#### 2.1 - CSS Selectors
+## 2.1 - CSS Selectors
 
 We will discuss how the DOM works in class. This is vital stuff! Please understand it before digging in.
 
@@ -38,9 +34,11 @@ This is a "rule":
         property: value;    /* This line is called a "declaration" */
     }
 
-#### 2.3 - Hexadecimal Color
+-----
 
-##### Counting in Binary
+## 2.3 - Hexadecimal Color
+
+### Counting in Binary
 
 The everyday number system we use is called "decimal," which means "base ten." This means that every digit can hold ten values: zero through ten. The decimal places should be familiar to you:
 
@@ -101,7 +99,9 @@ In HTML and CSS, we only use hexadecimal for colors, and all colors begin with a
 
 Using what you learned here, can you count in *octal*?
 
-##### Basic Color Theory
+-----
+
+### Basic Color Theory
 
 You've been mixing colors your entire life. You know that the primary colors are red, yellow, and blue. You mix red and yellow to get orange, yellow and blue make green, and red and blue make purple. Using red, yellow, and blue, you can make any color, even black.
 
@@ -127,9 +127,11 @@ To translate a three-digit hex color to a six-digit hex color, you "clone" the v
 
 Why do people do this? Probably for laziness. We don't recommend three-digit hex colors just for the fact that they don't work in all browsers.
 
-#### 2.7 - The Box Model
+-----
 
-##### Display: Block / Inline / Inline-block
+## 2.7 - The Box Model
+
+### Display: Block / Inline / Inline-block
 
 As you know, block elements automatically take up all the width they're given and push things down the page. Inline elements only take up the space they need and push things down the line.
 
@@ -137,68 +139,22 @@ An inline-block element is a hybrid: it acts like an inline element, but it has 
 
 -----
 
-### Level 3 - Classes and Layout
+# Level 3 - Classes and Layout
 
-#### 3.1 - CSS Selectors
+## 3.1 - CSS Selectors
 
 TODO: Doesn't explain WHAT a class is. Doesn't differentiate it from IDs. Doesn't mention how the DOM sees these things (i.e. e#id and e.class).
 
-#### 3.5 - divs and Layout
+-----
+
+## 3.5 - divs and Layout
 
 TODO: Ack, not semantic! Explains the "auto" centering method. Fixed width warning. Apparently [ Journey into Mobile ] covers this.
 
 -----
 
-### Level 4 - Images
+# Level 4 - Images
 
-#### 4.1 - Content Images
+## 4.1 - Content Images
 
 TODO: Breaks SEO by removing the `<h1>` and replacing it with an image. Also, they are kind of wrong about centering inline blocks--you CAN center them with text-align (on the parent).
-
------
-
-## Front-End Formations
-
-### Level 1 - Overview & Updates
-
-#### 1.1
-
-The instructor pronounces "meta" strangely, so if you're confused about what this "meeta" thing is, he's just saying it weird.
-
-You will also see people disagree about how to pronounce "char" and "charset." Old school programmers are more likely to pronounce it "car" and "car-set" because they know that "char" is short for "character." I think it's more common nowadays to hear it pronounced like "char" as in to blacken or sear (I say "char"), but both ways are fine. Definitely do not try to correct anyone who says "car."
-
-### Level 2 - HTML5 Elements
-
-#### 2.1
-
-##### Italic, Bold, Emphasis, & Strong
-
-While the italic and emphasis and the bold and strong tags may appear to have the same respective effects, there are important differences. The `<i>` and `<b>` tags represent changes to the *syntax* of your copy. `<em>` and `<strong>` tags represent changes to the *semantics* of your copy. Syntactical changes mean an actual change to the format of the copy. Semantic changes mean a change to the meaning of the copy.
-
-The HTML `<i>` Element represents a range of text that is set off from the normal text for some reason, for example, technical terms, foreign language phrases, or fictional character thoughts. It is typically displayed in italic type. [Read more...](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/i)
-
-The HTML `<b>` Element represents a span of text stylistically different from normal text, without conveying any special importance or relevance. It is typically used for keywords in a summary, product names in a review, or other spans of text whose typical presentation would be boldfaced. Another example of its use is to mark the lead sentence of each paragraph of an article. [Read more...](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/b)
-
-The HTML `<em>` element (or HTML Emphasis Element) marks text that has stress emphasis. [Read more...](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/em)
-
-The HTML Strong Element (`<strong>`) gives text strong importance. It has the same semantic effect as highlighting a word or phrase. [Read more...](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/strong)
-
-##### Classes
-
-"So, what's a class?" you may wonder, and rightly so, as we haven't covered it yet. `class` is an attribute that any HTML element can have which you can use to label that element in a meaningful way. You us it like this:
-
-    <tag class="myClassName"> ... </tag>
-
-FYI, lots of elements can have the same class, like this:
-
-    <tag class="apples"> ... </tag>
-    <ul class="apples">
-        <li class="fuji"> ... </li>
-        <li class="gala"> ... </li>
-    </ul>
-
-and an element can have more than one class at once, like this:
-
-    <tag class="class1 class2"> ... </tag>
-
-In older versions of HTML and CSS, this was primarily so you could easily select all the elements of a particular class to style them with CSS. Nowadays, people like to use descriptive, semantic class names to label elements, even if they aren't going to select them for any special CSS styling.
