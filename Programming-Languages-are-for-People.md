@@ -12,6 +12,60 @@ In Boolean algebra, there are only two values: true and false. Or one and zero. 
 
 The basic operations are AND, OR, and NOT. (Remember these, because you will see them again). AND takes two inputs, and if they're both true, the output is true. OR takes two inputs, and if at least one of them is true, the output is true. NOT takes one input and the output is its opposite.
 
+`&and;` means AND, so `A AND B` is `A&and;B`.
+
+`&or;` means OR, so `A OR B` is `A&or;B`.
+
+`&not;` means NOT, so `NOT A` is `&not;A`.
+
+![Basic Logic Gates](/images/logic-gates.gif)
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">INputs</th>
+            <th colspan="3">OUTputs</th>
+        </tr>
+        <tr>
+            <th>A</th>
+            <th>B</th>
+            <th>A&and;B</th>
+            <th>A&or;B</th>
+            <th>&not;A</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td>0</td>
+            <td>1</td>
+            <td>0</td>
+            <td>1</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>0</td>
+            <td>0</td>
+            <td>1</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>1</td>
+            <td>1</td>
+            <td>1</td>
+            <td></td>
+        </tr>
+    </tbody>
+</table>
+
 Extra reading: http://en.wikipedia.org/wiki/Boolean_algebra
 
 Believe it or not, these simple functions, strung together by thousands and thousands of teensy logic gates, can create all the logic necessary to build the components of a computer.
