@@ -12,13 +12,13 @@ In Boolean algebra, there are only two values: true and false. Or one and zero. 
 
 The basic operations are AND, OR, and NOT. (Remember these, because you will see them again). AND takes two inputs, and if they're both true, the output is true. OR takes two inputs, and if at least one of them is true, the output is true. NOT takes one input and the output is its opposite.
 
-`&and;` means AND, so `A AND B` is `A&and;B`.
+<code>&and;</code> means AND, so `A AND B` is <code>A&and;B</code>.
 
-`&or;` means OR, so `A OR B` is `A&or;B`.
+<code>&or;</code> means OR, so `A OR B` is <code>A&or;B</code>.
 
-`&not;` means NOT, so `NOT A` is `&not;A`.
+<code>&not;</code> means NOT, so `NOT A` is <code>&not;A</code>.
 
-![Basic Logic Gates](/images/logic-gates.gif)
+![Basic Logic Gates](https://github.com/adorableio/YWebCA/wiki/images/logic-gates.gif)
 
 <table>
     <thead>
