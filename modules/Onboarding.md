@@ -34,6 +34,10 @@ This is our text editor. We like it because it is extremely feature-rich (its pa
 
 If you can, take some time (out of class) to become acquainted with Sublime via their [documentation](http://www.sublimetext.com/docs/2/).
 
+### Anki
+
+TODO
+
 ## Accounts
 
 * Email

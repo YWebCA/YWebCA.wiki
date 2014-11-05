@@ -19,6 +19,9 @@
 ##### Front-End Formations
 * Level 3
 * Level 4
+* Level 5
+
+##### Journey into Mobile
 
 #### Mozilla Developers Network
 

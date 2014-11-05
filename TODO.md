@@ -13,8 +13,10 @@
 * Career Preparedness
     * Instructions
 * HTML
+    * My First Semantic HTML Page
+        * Add main
+        * Add figure/figcaption
 * CSS
     * Add Code School resources
-    * Break out Code School videos and instructor notes
-        * 2.3
-        * 2.7
+    * Journey into Mobile
+    * The designy one
