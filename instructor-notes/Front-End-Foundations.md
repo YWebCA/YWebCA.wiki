@@ -251,10 +251,6 @@ If you don't understand what the above code means yet, don't panic. We'll talk i
 
 -----
 
-TODO: Apparently [ Journey into Mobile ] covers this.
-
------
-
 # Level 4 - Images
 
 ## 4.1 - Content Images
