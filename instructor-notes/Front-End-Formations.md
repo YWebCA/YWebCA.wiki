@@ -44,13 +44,37 @@ HTML5
 
     <meta charset="UTF-8">
 
-The `charset` sets a <i>charset declaration</i>, which is the charset used for the serialized form of the webpage. Basically: what character set did we code the page in? All users are encouraged to use UTF-8, which is a very simplified character set and the reason why we have to use codes like `&trade;` (&trade;) and `&copy;` (&copy;) even though we can use these characters in other programs and they show up on web pages.
+The `charset` sets a <i>charset declaration</i>, which is the charset, or <i>character set</i>, used for the serialized form of the webpage. Basically: what character set did we code the page in? All users are encouraged to use UTF-8, which is a very simplified character set and the reason why we have to use codes like `&trade;` (&trade;) and `&copy;` (&copy;) even though we can use these characters in other programs and they show up on web pages.
 
-UTF-8 stands for UTF-8 <i>Universal Character Set &ndash; Transformation Format &ndash; 8-bit</i>. It uses eight bits&mdash;eight binary places&mdash;to encode characters. That's only 256 characters!
+UTF-8 stands for UTF-8 <i>Universal Character Set &ndash; Transformation Format &ndash; 8-bit</i>. It uses eight bits&mdash;eight binary places&mdash;to encode characters. That's only 256 characters! (And most of them are invisible characters and system commands.)
 
-TODO: Script
+#### Script Tag
 
-TODO: Link
+The HTML `<script>` element is used to embed or reference an executable script within an HTML or XHTML document.
+
+HTML 4
+
+    <script type="text/javascript" src="file.js"></script>
+
+The `type` attribute identifies the scripting language of code embedded within a `script` element or referenced via the element’s `src` attribute. This is specified as a MIME type (examples of supported MIME types include `text/javascript`, `text/ecmascript`, `application/javascript`, and `application/ecmascript`). If this attribute is absent, the script is treated as JavaScript. So if you're embedding JavaScript in an HTML5 page, you don't need a `type`. Thus...
+
+HTML5
+
+    <script src="file.js"></script>
+
+#### Link Tag
+
+The HTML Link Element (`<link>`) specifies relationships between the current document and an external resource. Possible uses for this element include defining a relational framework for navigation. This Element is most often used to link to style sheets.
+
+HTML 4
+
+    <link rel="stylesheet" type="text/css" href="file.css">
+
+The `type` attribute is used to define the type of the content linked to. The value of the attribute should be a MIME type such as `text/html`, `text/css`, and so on. The common use of this attribute is to define the type of style sheet linked and the most common current value is `text/css`, which indicates a Cascading Style Sheet format and is assumed if you leave `type` out. Hence...
+
+HTML5
+
+    <link rel="stylesheet" href="file.css">
 
 -----
 
