@@ -259,4 +259,73 @@ If you don't understand what the above code means yet, don't panic. We'll talk i
 
 ## 4.1 - Content Images
 
-TODO: Breaks SEO by removing the `<h1>` and replacing it with an image. Also, they are kind of wrong about centering inline blocks--you CAN center them with text-align (on the parent).
+### A Note on SEO
+
+Search Engine Optimization (or SEO) is something most developers don't want to think about&mdash;they'd rather concentrate on making the site run well. Most designers don't want to think about it either&mdash;they'd rather make the site beautiful. SEO is a marketing thing, right?
+
+Yes. *However*, both developers and designers need to be thinking about accessibility so that sites run well and are beautiful. Accessibility, of course, means making sites easy for humans to use. Accessibility *also* means making sites easy for the robots that help out us humans. This often means screen readers and other assistive technology, but it also means web-crawling bots like Google. Search engines. So we end up having to worry about SEO after all.
+
+We won't go into the weeds now, but put this idea in your head:
+
+So far we have been structuring our content semantically so that our DOM tree&mdash;the virtual structure of our page&mdash;matches a conceptual outline of our content. This is really useful to you and other humans that will look at your code. Bots also use this outline to try to figure out what our page is about so people can search for it.
+
+Imagine you're skimming a newspaper. Which words on the page are you actually reading? The big headlines, right? Similarly, bots prioritize the keywords in page headlines (`h1` through `h6`) in order to decide what a page is about. So it's vital that your most important headlines have some searchable keywords in them.
+
+In the video, the instructor actually removed the `h1` element and replaced it with an image. While that's great for users with eyeballs, it's not at all helpful to bots or the visually impaired. So what can you do?
+
+There are a number of strategies for combining good web design and good SEO on this particular issue, but this is my favorite:
+
+    <!-- HTML -->
+    <header>
+        <h1>Super awesome searchable title with keywords</h1>
+    </header>
+
+    /* CSS */
+    header { background-image: url(images/site-logo.png); }
+    h1 { 
+        position: absolute;
+        color: transparent;
+    }
+
+### Centering Inline Elements
+
+The video is a little misleading: you *can* center inline elements&#8230;by using the `text-align: center` property on the element's *parent*. Obviously, if its parent doesn't have the 'text-align' property, you can't do it. And, hopefully equally obviously, doing this will also center all of the siblings of the element you want to center.
+
+## 4.10 - Background Images
+
+TODO: Puts page-specific styles in general stylesheet. :(
+
+## 4.15 - Floating Images
+
+### inline versus inline-block
+
+Don't get me wrong: floating things is super important and you will be doing it a lot. However, the problem that the instructor poses has another solution.
+
+First he tries wrapping the image and the text in their own divs and setting those divs to `display: inline`. This doesn't work. But what he glosses over is the possibility of `display: inline-block'. Check this out:
+
+    <!doctype html>
+    <html>
+      <head>
+        <meta charset="UTF-8">
+        <style>
+          .inline-block {
+            display: inline-block;
+            vertical-align: middle;
+          }
+        </style>
+      </head>
+      <body>
+        <figure>
+          <img class="inline-block"
+               src="https://github.com/adorableio/YWebCA/wiki/images/bunneh.jpg"
+               width="200px"
+               />
+          <figcaption class="inline-block">
+            <h1>Hey!</h1>
+            <p>Here is an adorable bunny!</p>
+          </figcaption>
+        </figure>
+      </body>
+    </html>
+
+Some food for thought. Floats are annoying, so it's nice to have alternatives.
