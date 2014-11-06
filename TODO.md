@@ -17,6 +17,11 @@
         * Add main
         * Add figure/figcaption
 * CSS
+    * Explain how the parse tree turns into the DOM tree
     * Add Code School resources
     * Journey into Mobile
     * The designy one
+* Glossary
+    * syntax
+    * syntactical vs semantical
+    * token
