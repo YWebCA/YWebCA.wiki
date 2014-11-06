@@ -6,11 +6,17 @@ This module takes a break from hard skills to focus on softer, tech-specific con
 
 ### Learn
 
+#### Foundation
+
 * Code Review
-* Git and GitHub
+* GitHub
 * Lean/Agile Development and User Testing
 * UI/UX and Behavior-Driven Development
 * Pair Programming
+
+#### Code School
+
+##### Try Git
 
 ---
 
