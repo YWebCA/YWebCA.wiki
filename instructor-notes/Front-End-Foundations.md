@@ -275,12 +275,12 @@ In the video, the instructor actually removed the `h1` element and replaced it w
 
 There are a number of strategies for combining good web design and good SEO on this particular issue, but this is my favorite:
 
-    <!-- HTML -->
+#### HTML
     <header>
         <h1>Super awesome searchable title with keywords</h1>
     </header>
 
-    /* CSS */
+#### CSS
     header { background-image: url(images/site-logo.png); }
     h1 { 
         position: absolute;
@@ -297,11 +297,11 @@ TODO: Puts page-specific styles in general stylesheet. :(
 
 ## 4.15 - Floating Images
 
-### inline versus inline-block
+### Floats versus Inline Blocks
 
 Don't get me wrong: floating things is super important and you will be doing it a lot. However, the problem that the instructor poses has another solution.
 
-First he tries wrapping the image and the text in their own divs and setting those divs to `display: inline`. This doesn't work. But what he glosses over is the possibility of `display: inline-block'. Check this out:
+First he tries wrapping the image and the text in their own divs and setting those divs to `display: inline`. This doesn't work. But what he glosses over is the possibility of `display: inline-block`. Check this out:
 
     <!doctype html>
     <html>
