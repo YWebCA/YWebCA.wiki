@@ -20,6 +20,10 @@ from somewhere else in `index.html`. The relative path from a different page is
 
     <a href="index.html#anchorID">No, click ME!</a>
 
+![What Makes an Anchor a Link](https://github.com/adorableio/YWebCA/wiki/images/anchor-link1.jpg)
+
+![The Power of Anchors](https://github.com/adorableio/YWebCA/wiki/images/anchor-link2.jpg)
+
 -----
 
 # Level 2 - CSS
