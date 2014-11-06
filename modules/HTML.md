@@ -12,7 +12,7 @@
 ##### Front-End Foundations - Level 1
 * [video 1.1 - HTML Tags](http://campus.codeschool.com/courses/front-end-foundations/level/1/section/1/video/1)
 * [video 1.8 - HTML Links](http://campus.codeschool.com/courses/front-end-foundations/level/1/section/2/video/1)
-* [instructor notes](hhttps://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#level-1---html)
+* [instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#level-1---html)
 
 ##### Front-End Formations
 * Level 1 - Overview & Updates&emsp;&bull;&emsp;[video 1.1](http://frontend.codeschool.com/levels/1/challenges/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#11)
