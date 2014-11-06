@@ -20,8 +20,10 @@
     * 3.5 divs and Layout&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/2/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#35---divs-and-layout)
 * Level 4: Images
     * 4.1 Content Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#41---content-images)
-    * 4.10 Background Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/2/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#410---background-images)
+    * 4.10 Background Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/2/video/1)&emsp;&bull;&emsp;<del>instructor notes</del>
     * 4.15 Floating Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/3/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#415---floating-images)
+* Level 5: Fonts and Forms
+    * 5.1 Adjusting Font Styles&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/5/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#51---adjusting-font-styles)
 
 ##### Front-End Formations
 * Level 3
@@ -65,6 +67,7 @@
 ### Tools
 
 * [CSS-Tricks' nth-child tester](http://css-tricks.com/examples/nth-child-tester/)
+* [px to em](http://pxtoem.com/) &ndash; a web typography size conversion tool
 
 ---
 

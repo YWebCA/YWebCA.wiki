@@ -287,13 +287,11 @@ There are a number of strategies for combining good web design and good SEO on t
         color: transparent;
     }
 
+-----
+
 ### Centering Inline Elements
 
 The video is a little misleading: you *can* center inline elements&#8230;by using the `text-align: center` property on the element's *parent*. Obviously, if its parent doesn't have the 'text-align' property, you can't do it. And, hopefully equally obviously, doing this will also center all of the siblings of the element you want to center.
-
-## 4.10 - Background Images
-
-TODO: Puts page-specific styles in general stylesheet. :(
 
 ## 4.15 - Floating Images
 
@@ -329,3 +327,39 @@ First he tries wrapping the image and the text in their own divs and setting tho
     </html>
 
 Some food for thought. Floats are annoying, so it's nice to have alternatives.
+
+-----
+
+# Level 5: Fonts and Forms
+
+## 5.1 Adjusting Font Styles
+
+### Typography Preview
+
+#### What's an Em?
+
+We'll get more into typography later, but an **em** is a typographic term that specifies a unit of measure relative to the width a font's capital letter "M". So 1em is the width of the letter "M" in the font we're currently using. 0.5em is half of the width of a capital "M", which is also called an **en** (whether or not it is actually the width of a capital "N").
+
+Because ems are dependent on the font in use (and its size), it's a relative value (like percentages) rather than a fixed value (e.g. pixels and points). And also because ems are dependent on font, ems are great to use when styling copy (especially in deciding how much padding and margins need to happen to balance headlines and paragraphs). Alter the font or the font size and all your em-defined styles will scale appropriately.
+
+#### Line Height
+
+`line-height` is a CSS property that is equivalent to the typographic concept of **leading** (pronounced LED-ding), which gets its name from the days when small type was made out of lead. Physical leading is thin strips of lead that are used to add space between lines of type. If you don't use any leading in typesetting a paragraph, the type is said to be "set solid."
+
+You can set type solid in CSS by setting the `line-height` to the same value as the `font-size`.
+
+    body {
+        font-size: 12pt;
+        line-height: 12pt;
+    }
+
+Give your type more room by increasing `line-height`. Use "negative leading" (with metal type, you would actually have to shave the letters) by decreasing `line-height` below the value of `font-size`.
+
+A good rule of thumb for leading is to make sure your `line-height` is 120%-140% larger than your `font-size`.
+
+##### A Pedantic Designer's Blank Canvas
+
+    body {
+        font-size: 81.3%;    /* 10pt, relative to the browser's default size */
+        line-height: 1.2em;
+    }
