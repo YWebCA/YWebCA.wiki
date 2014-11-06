@@ -2,6 +2,11 @@
 
 ### Learn
 
+#### Foundation
+
+* [Programming Languages are for People](https://github.com/adorableio/YWebCA/wiki/Programming-Languages-are-for-People)
+* [How the Internet Works](https://github.com/adorableio/YWebCA/wiki/How-The-Internet-Works)
+
 #### Code School
 
 ##### Front-End Foundations - Level 1

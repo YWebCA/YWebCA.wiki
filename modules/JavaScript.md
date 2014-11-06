@@ -2,9 +2,21 @@
 
 ### Learn
 
-* Computer Science 101
-* Code School - JavaScript Roadtrip
-* JQuery
+#### Foundation
+
+##### Computer Science 101
+
+#### Code School
+
+##### JavaScript Roadtrip Part 1
+
+##### JavaScript Roadtrip Part 2
+
+##### JavaScript Roadtrip Part 3
+
+##### Try JQuery
+
+##### JQuery Return Flight
 
 ---
 

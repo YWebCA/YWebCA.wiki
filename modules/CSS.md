@@ -2,6 +2,12 @@
 
 ### Learn
 
+#### Foundation
+* [The DOM](http://en.wikipedia.org/wiki/Document_Object_Model)
+* Design point: Typography 101
+* Design point: Color theory
+* Design point: Wireframing
+
 #### Code School
 
 ##### Front-End Foundations
@@ -23,6 +29,10 @@
 
 ##### Journey into Mobile
 
+##### CSS Cross Country
+
+##### Fundamentals of Design
+
 #### Mozilla Developers Network
 
 * [MDN - Getting Started with CSS - What is CSS?](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/What_is_CSS)
@@ -42,12 +52,6 @@
 * [MDN - Getting Started with CSS - Tables](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Tables)
 * [MDN - Getting Started with CSS - Media](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Media)
 
-#### T-shaped Concepts
-
-* Design point: Typography 101
-* Design point: Color theory
-* Design point: Wireframing
-
 ---
 
 ### Project
@@ -66,7 +70,6 @@
 ### Bonus
 
 #### Extra Learning
-* [Treehouse - Front End Web Development (track) - How to Make a Website (course)](https://github.com/adorableio/YWebCA/wiki/Instructor-Notes---Treehouse#how-to-make-a-website)
 * CSS Transitions
 * SASS
 

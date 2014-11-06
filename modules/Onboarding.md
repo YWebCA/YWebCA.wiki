@@ -45,8 +45,3 @@ TODO
 * Code School
 * Facebook
 * Google Plus (optional)
-
-## Foundation Learning
-
-* [Programming Languages are for People](https://github.com/adorableio/YWebCA/wiki/Programming-Languages-are-for-People)
-* [How the Internet Works](https://github.com/adorableio/YWebCA/wiki/How-The-Internet-Works)
