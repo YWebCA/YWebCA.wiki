@@ -46,7 +46,7 @@ HTML5
 
 #### Link Tag
 
-The HTML Link Element (`<link>`) specifies relationships between the current document and an external resource. Possible uses for this element include defining a relational framework for navigation. This Element is most often used to link to style sheets.
+The HTML Link Element (`<link>`) specifies relationships between the current document and an external resource. Possible uses for this element include defining a relational framework for navigation. This element is most often used to link to style sheets.
 
 HTML 4
 
@@ -80,7 +80,7 @@ The HTML Strong Element (`<strong>`) gives text strong importance. It has the sa
 
 ### Classes
 
-"So, what's a class?" you may wonder, and rightly so, as we haven't covered it yet. `class` is an attribute that any HTML element can have which you can use to label that element in a meaningful way. You us it like this:
+"So, what's a class?" you may wonder, and rightly so, as we haven't covered it yet. `class` is an attribute (that almost any HTML element can have) which you can use to label an element in a meaningful way. You us it like this:
 
     <tag class="myClassName"> ... </tag>
 
