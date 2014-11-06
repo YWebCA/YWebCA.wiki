@@ -10,27 +10,9 @@ You will also see people disagree about how to pronounce "char" and "charset." O
 
 #### Doctype
 
-HTML 4.01 Strict
-
-    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/
-strict.dtd">
-
-HTML 4.01 Transitional
-
-    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://
-www.w3.org/TR/html4/loose.dtd">
-1
-
-HTML 4.01 Frameset
-
-    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Frameset//EN" "http://www.w3.org/
-TR/html4/frameset.dtd">
-
-HTML5
-
 	<!DOCTYPE html>
 
-This just means to use the latest version of HTML, which is now HTML5.
+This just means to use the latest version of HTML, which is now HTML5. You probably won't have to use an HTML 4 doctype. If you do, you can just copy it from somewhere (they're long and annoying).
 
 #### Meta Declaration
 
