@@ -97,3 +97,5 @@ and an element can have more than one class at once, like this:
     <tag class="class1 class2"> ... </tag>
 
 In older versions of HTML and CSS, this was primarily so you could easily select all the elements of a particular class to style them with CSS. Nowadays, people like to use descriptive, semantic class names to label elements, even if they aren't going to select them for any special CSS styling.
+
+*For more information see the [instructor notes for Front-End Foundations Level 3.1](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#ids-and-classes).*
