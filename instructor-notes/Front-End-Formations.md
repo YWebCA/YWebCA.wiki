@@ -26,9 +26,9 @@ HTML5
 
     <meta charset="UTF-8">
 
-The `charset` sets a <i>charset declaration</i>, which is the charset, or <i>character set</i>, used for the serialized form of the webpage. Basically: what character set did we code the page in? All users are encouraged to use UTF-8, which is a very simplified character set and the reason why we have to use codes like `&trade;` (&trade;) and `&copy;` (&copy;) even though we can use these characters in other programs and they show up on web pages.
+The `charset` sets a <i>charset declaration</i>, which is the charset (or <i>character set</i>) used for the serialized form of the webpage. Basically: what character set did we code the page in? All users are encouraged to use UTF-8, which is a very simplified character set and the reason why we have to use codes like `&trade;` (&trade;) and `&copy;` (&copy;) even though we can use these characters in other programs and they show up on web pages.
 
-UTF-8 stands for UTF-8 <i>Universal Character Set &ndash; Transformation Format &ndash; 8-bit</i>. It uses eight bits&mdash;eight binary places&mdash;to encode characters. That's only 256 characters! (And most of them are invisible characters and system commands.)
+UTF-8 stands for <i>Universal Character Set &ndash; Transformation Format &ndash; 8-bit</i>. It uses eight bits&mdash;eight binary places&mdash;to encode characters. That's only 256 characters! (And most of them are invisible characters and system commands.)
 
 #### Script Tag
 
