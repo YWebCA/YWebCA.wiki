@@ -36,7 +36,7 @@ from somewhere else in `index.html`. The relative path from a different page is
 
 This is a "rule":
 
-    selector:pseudo-selector {
+    selector:pseudo-selector[attribute=value] {
         property: value;    /* This line is called a "declaration" */
     }
 
@@ -373,3 +373,32 @@ A good rule of thumb for leading is to make sure your `line-height` is 120%-140%
         font-size: 81.3%;    /* 10pt, relative to the browser's default size */
         line-height: 1.2em;
     }
+### Attribute Selectors
+
+This video introduces a new tool to refine your selectors: attribute selectors.
+
+    element[attribute=value] { ... }
+
+ These allow you to narrow your selection based on the attributes and/or values your elements have. Let's look at the following example:
+
+    a { ... }
+
+selects all anchors.
+
+    a[href] { ... }
+
+selects all links (anchors that have href attributes).
+
+    a[href=example.com] { ... }
+
+selects all links to `example.com`. Note the *lack* of quotes surrounding the value. Remember, this is CSS&mdash;a completely different language from HTML.
+
+So we can get pretty complicated and specific with our selectors.
+
+    form label + input:nth-of-type(2n)[type=button] { ... }
+
+    all <form>s in the document
+        -> all descendents of <form>s
+            -> all <label>s
+                -> <input>s that are the next-door siblings
+                    -> every even numbered one

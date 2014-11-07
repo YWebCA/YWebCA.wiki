@@ -43,6 +43,7 @@
 * [MDN - Getting Started with CSS - How CSS Works](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_started/How_CSS_works)
 * [MDN - Getting Started with CSS - Cascading and Inheritance](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Cascading_and_inheritance)
 * [MDN - Getting Started with CSS - Selectors](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Selectors)
+* [MDN - CSS Documentation - Attribute Selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors)
 * [MDN - Getting Started with CSS - Readable CSS](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Readable_CSS)
 * [MDN - Getting Started with CSS - Text Styles](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Text_styles)
 * [MDN - Getting Started with CSS - Color](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Color)
