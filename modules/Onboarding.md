@@ -1,22 +1,16 @@
 ## Introduction
 
-* Meet the Instructors
-* YWCA business
-	* Paperwork
-	* Attendance policy
-	* [Circle Process](https://github.com/adorableio/YWebCA/wiki/resources/CircleProcesses.pdf)
-* Student introductions
-* [Code of Conduct](https://github.com/adorableio/YWebCA/wiki/Code-of-Conduct), [Class Goals](https://github.com/adorableio/YWebCA/wiki/Class-Goals), and [Lab Rules](https://github.com/adorableio/YWebCA/wiki/Lab-Information)
-	* Proposal
-	* Team discussion
-	* Amendments
-* Team Up!
+### General Information
+
+* Circle Process](https://github.com/adorableio/YWebCA/wiki/resources/CircleProcesses.pdf)
+* [Code of Conduct](https://github.com/adorableio/YWebCA/wiki/Code-of-Conduct)
+* [Class Goals](https://github.com/adorableio/YWebCA/wiki/Class-Goals)
+* [Lab Rules](https://github.com/adorableio/YWebCA/wiki/Lab-Information)
 
 ## Hardware
 
-* The care and feeding of your laptop
-* Getting used to OS X
-* Wi-fi setup
+* [Mac Multi-Touch Gestures](http://support.apple.com/en-us/HT4721)
+* [OSX Keyboard Shortcuts](http://support.apple.com/en-us/HT201247)
 
 ## Software
 
@@ -35,6 +29,10 @@ This is our text editor. We like it because it is extremely feature-rich (its pa
 If you can, take some time (out of class) to become acquainted with Sublime via their [documentation](http://www.sublimetext.com/docs/2/).
 
 ### Anki
+
+TODO
+
+### Gimp
 
 TODO
 
