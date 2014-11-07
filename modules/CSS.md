@@ -4,9 +4,9 @@
 
 #### Foundation
 * [The DOM](http://en.wikipedia.org/wiki/Document_Object_Model)
-* Design point: Typography 101
-* Design point: Color theory
-* Design point: Wireframing
+* <ins>Design point: Typography 101</ins>
+* <ins>Design point: Color theory</ins>
+* <ins>Design point: Wireframing</ins>
 
 #### Code School
 

@@ -30,17 +30,23 @@ from somewhere else in `index.html`. The relative path from a different page is
 
 ## 2.1 - CSS Selectors
 
-We will discuss how the DOM works in class. This is vital stuff! Please understand it before digging in.
+### Curious about what the DOM is and how it works? Check out [this sweet Wikipedia article](http://en.wikipedia.org/wiki/Document_Object_Model).
 
-*Don't panic* if selectors are super confusing (we all have to look them up from time to time). MDN covers it really well and we will be doing an exercise to cement it.
-
-##### Important vocabulary:
+### Important vocabulary:
 
 This is a "rule":
 
     selector:pseudo-selector {
         property: value;    /* This line is called a "declaration" */
     }
+
+### Pseudo-selectors
+
+**Pseudo-selectors**, or **pseudo-class selectors**, are sufixes you can add to selectors to specify particular states or sequences of the elements you're selecting. They use the syntax
+
+    selector:suffix { ... }
+
+### Please see [this MDN artcile](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Selectors) for a great explanation of everything to do with selectors.
 
 -----
 
