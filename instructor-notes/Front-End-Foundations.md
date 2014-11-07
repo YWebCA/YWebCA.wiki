@@ -303,6 +303,8 @@ There are a number of strategies for combining good web design and good SEO on t
 
 The video is a little misleading: you *can* center inline elements&#8230;by using the `text-align: center` property on the element's *parent*. Obviously, if its parent doesn't have the 'text-align' property, you can't do it. And, hopefully equally obviously, doing this will also center all of the siblings of the element you want to center.
 
+----
+
 ## 4.15 - Floating Images
 
 ### Floats versus Inline Blocks
@@ -354,9 +356,11 @@ Because ems are dependent on the font in use (and its size), it's a relative val
 
 #### Line Height
 
-`line-height` is a CSS property that is equivalent to the typographic concept of **leading** (pronounced LED-ding), which gets its name from the days when small type was made out of lead. Physical leading is thin strips of lead that are used to add space between lines of type. If you don't use any leading in typesetting a paragraph, the type is said to be "set solid."
+`line-height` is a CSS property that is equivalent to the typographic concept of **leading** (pronounced LED-ding), which gets its name from the days when small type was made out of lead. Physical leading is thin strips of lead that are used to add space between lines of type. Leading is measured by the distance from the baseline of one line of type to the baseline of the next, in picas (1/6th of an inch) and points (1/12th of a pica or 1/72th of an inch).
 
-You can set type solid in CSS by setting the `line-height` to the same value as the `font-size`.
+[Here's an article on picas and points.](http://www.fonts.com/content/learning/fontology/level-1/type-anatomy/points-and-picas)
+
+If you don't use any leading in typesetting a paragraph, the type is said to be "set solid." You can set type solid in CSS by setting the `line-height` to the same value as the `font-size`.
 
     body {
         font-size: 12pt;
