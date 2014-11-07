@@ -207,7 +207,7 @@ Question: what would this selector do?
 
     tag .apples { ... }
 
-Answer: all tag elements &rarr; all children &rarr; elements with the class "apples".
+Answer: all tag elements &rarr; all descendents &rarr; elements with the class "apples".
 
 ![Venn Diagram of Answer](https://github.com/adorableio/YWebCA/wiki/images/class-selector-ex.jpg)
 
