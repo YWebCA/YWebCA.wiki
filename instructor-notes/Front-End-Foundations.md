@@ -377,6 +377,13 @@ A good rule of thumb for leading is to make sure your `line-height` is 120%-140%
         font-size: 81.3%;    /* 10pt, relative to the browser's default size */
         line-height: 1.2em;
     }
+
+-----
+
+## 5.8 Creating Web Forms
+
+Reminder: this course doesn't go into the nitty-gritty of assistive-technology-friendly design. HTML5 also added a lot of new things to consider. We'll cover forms more extensively after we have some understanding of JavaScript, in the [Advanced Extras module](https://github.com/adorableio/YWebCA/wiki/Advanced-Extras).
+
 ### Attribute Selectors
 
 This video introduces a new tool to refine your selectors: attribute selectors.
