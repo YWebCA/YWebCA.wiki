@@ -10,7 +10,7 @@ Headshot photo day is Thursday 6 November. Please wear something professional (b
 
 ***Please remember that everything you need to know material-wise and everything you need to do project-wise is in the [curriculum](https://github.com/adorableio/YWebCA/wiki/Curriculum).***
 
-## Today in Class (Wednesday 5 November 2014)
+## Today in Class (Thursday 6 November 2014)
 
 ### Sprint objectives
 1. Thumb drives have...
