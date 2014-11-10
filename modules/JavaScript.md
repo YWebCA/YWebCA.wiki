@@ -14,6 +14,8 @@
 
 ##### JavaScript Roadtrip Part 3
 
+##### JavaScript Best Practices
+
 ##### Try JQuery
 
 ##### JQuery Return Flight
