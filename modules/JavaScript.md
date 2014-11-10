@@ -19,6 +19,11 @@
 ##### Try JQuery
 
 ##### JQuery Return Flight
+-----
+
+## Tools
+
+* [MDN - JavaScript - Regular Expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions)
 
 ---
 
@@ -31,4 +36,9 @@
 ### Bonus
 
 * JavaScript Koans
-* CoffeeScript
+* CoffeeScript-----
+
+## Just for Fun
+
+* [Is HTML a context-free language?](http://stackoverflow.com/questions/5175840/is-html-a-context-free-language)
+* [How do I parse HTML with regex?](http://stackoverflow.com/a/1732454))

@@ -99,3 +99,45 @@ and an element can have more than one class at once, like this:
 In older versions of HTML and CSS, this was primarily so you could easily select all the elements of a particular class to style them with CSS. Nowadays, people like to use descriptive, semantic class names to label elements, even if they aren't going to select them for any special CSS styling.
 
 *For more information see the [instructor notes for Front-End Foundations Level 3.1](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#ids-and-classes).*
+
+-----
+
+# Level 3 &ndash; HTML5 Forms
+
+## 3.1
+
+### Focus
+
+Focus is a word you'll hear a lot, especially in talking about web forms, but, more than likely, no one every told you what this means. The focus means which component of the user interface is active and selected to recieve input. Different windows in your OS's GUI (graphical user interface) can have focus, and different form elements on a web page can have focus. A focused element can receive keyboard input and respond to scrolling and other touchpad gestures.
+
+You're probably already accustomed to changing focus in web forms by clicking into the different input boxes. You can also use the tab key to focus any clickable element on a page, even links.
+
+#### OS X Quirks
+
+Normally one changes which window has focus by clicking on or into the window that you want to focus. OS X's menu bar is contextual and will change to reflect whichever application has focus. Remember that windows can be hidden behind each other or in different desktops. Use Missiong Control (three-finger swipe up) to see all your desktops and all windows in them. Command-Tab will allow you to cycle through all open applications.
+
+Did you know: you don't have to focus a component to scroll it. Just position the mouse over the component and scroll away. This is very convenient for scrolling text areas within web pages or quickly scrolling a documentation page while typing in another window.
+
+#### OS X Tools
+
+[Check out this useful guide to Apple gestures.](http://support.apple.com/en-us/HT4721)
+
+[All the OS X keyboard shortcuts you ever wanted.](http://support.apple.com/en-us/HT201247)
+
+Can't memorize these things? Try [Cheatsheet](http://www.cheatsheetapp.com/CheatSheet/). By holding the Command key, Cheatsheet pops up an extensive list of hotkeys, both for OS X and for whichever application currently has focus. Neat, huh?
+
+(You can also try putting hotkeys in your Anki deck.)
+
+### Regular Expressions Preview
+
+Regular expressions are sequences of characters that specify search patterns. Regular expressions are a "regular language" and can only search other regular languages. What makes a language regular is difficult to describe succinctly and without a lot of math, but it's useful to understand that regular languages are very simple and there are certain kinds of logic they can't express. By way of example, HTML is way more complex than a regular grammar and cannot be parsed with regular expressions, but regular expressions *can* do things like find every valid telephone number in a document.
+
+We will tackle regular expressions more in-depth when we get to JavaScript. Check out [this MDN article](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) to get a jump on it.
+
+Grammars are a very complicated topic in computer science that people have made careers out of. For the truly curious, here are some terms to Google:
+* Chomsky hierarchy
+* Regular language / Regular grammar
+* Automata theory
+* Finite automata / Finite state-machine
+
+And [a great thread on StackOverflow about whether or not HTML is a context-free language](http://stackoverflow.com/questions/5175840/is-html-a-context-free-language) (spoiler: [it isn't](http://stackoverflow.com/a/1732454)).
