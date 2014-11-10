@@ -2,7 +2,7 @@
 
 ### General Information
 
-* Circle Process](https://github.com/adorableio/YWebCA/wiki/resources/CircleProcesses.pdf)
+* [Circle Process](https://github.com/adorableio/YWebCA/wiki/resources/CircleProcesses.pdf)
 * [Code of Conduct](https://github.com/adorableio/YWebCA/wiki/Code-of-Conduct)
 * [Class Goals](https://github.com/adorableio/YWebCA/wiki/Class-Goals)
 * [Lab Rules](https://github.com/adorableio/YWebCA/wiki/Lab-Information)

@@ -1,24 +1,25 @@
-## JavaScript
+# JavaScript
 
-### Learn
+## Learn
 
-#### Foundation
+### Foundation
 
-##### Computer Science 101
+#### Computer Science 101
 
-#### Code School
+### Code School
 
-##### JavaScript Roadtrip Part 1
+#### JavaScript Roadtrip Part 1
 
-##### JavaScript Roadtrip Part 2
+#### JavaScript Roadtrip Part 2
 
-##### JavaScript Roadtrip Part 3
+#### JavaScript Roadtrip Part 3
 
-##### JavaScript Best Practices
+#### JavaScript Best Practices
 
-##### Try JQuery
+#### Try JQuery
 
-##### JQuery Return Flight
+#### JQuery Return Flight
+
 -----
 
 ## Tools
@@ -27,16 +28,18 @@
 
 ---
 
-### Project
+## Project
 
 * Publish a JQuery plug-in
 
 ---
 
-### Bonus
+## Bonus
 
 * JavaScript Koans
-* CoffeeScript-----
+* CoffeeScript
+
+-----
 
 ## Just for Fun
 

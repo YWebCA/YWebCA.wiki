@@ -8,7 +8,9 @@ The instructor pronounces "meta" strangely, so if you're confused about what thi
 
 You will also see people disagree about how to pronounce "char" and "charset." Old school programmers are more likely to pronounce it "car" and "car-set" because they know that "char" is short for "character." I think it's more common nowadays to hear it pronounced like "char" as in to blacken or sear (I say "char"), but both ways are fine. Definitely do not try to correct anyone who says "car."
 
-#### Doctype
+-----
+
+### Doctype
 
 	<!DOCTYPE html>
 
@@ -44,7 +46,9 @@ HTML5
 
     <script src="file.js"></script>
 
-#### Link Tag
+-----
+
+### Link Tag
 
 The HTML Link Element (`<link>`) specifies relationships between the current document and an external resource. Possible uses for this element include defining a relational framework for navigation. This element is most often used to link to style sheets.
 
