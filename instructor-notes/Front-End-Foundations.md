@@ -291,7 +291,7 @@ There are a number of strategies for combining good web design and good SEO on t
     </header>
 
 #### CSS
-    header { background-image: url(images/site-logo.png); }
+    header { background-image: url('images/site-logo.png'); }
     h1 { 
         position: absolute;
         color: transparent;
