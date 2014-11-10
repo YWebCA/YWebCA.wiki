@@ -12,7 +12,7 @@ Headshot photo day is Thursday 6 November. Please wear something professional (b
 
 The pseudo-selector bounty has been claimed by Victoria and Erica.
 
-## Today in Class (Thursday 6 November 2014)
+## Today in Class (Monday 10 November 2014)
 
 ### Sprint objectives
 1. Thumb drives have...
@@ -25,10 +25,11 @@ The pseudo-selector bounty has been claimed by Victoria and Erica.
     * [My First Semantic HTML Page](https://github.com/adorableio/YWebCA/wiki/My-First-Semantic-HTML-Page) Project
 3. [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS)
 	* Get started on the Code School section
-	* There are new [instructor notes for Front-End Foundations](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations)
+	* New instructor notes:
+	    * [Front-End Foundations](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations)
+	    * [Front-End Formations](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations)
 4. Blog posts.
     * Annalise and Tonia would love to see your [blog entries](https://github.com/adorableio/YWebCA/wiki/Project---Career-Blog) from last week. Feel free to email them if you'd like to share.
-    * Have you written a post for this week yet?
 
 -----
 
