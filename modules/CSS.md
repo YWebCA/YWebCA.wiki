@@ -1,16 +1,16 @@
-## CSS
+# CSS
 
-### Learn
+## Learn
 
-#### Foundation
+### Foundation
 * [The DOM](http://en.wikipedia.org/wiki/Document_Object_Model)
 * Design Point: [Typography](http://www.fonts.com/content/learning/fontology)
 * Design point: Color theory
 * Design point: Wireframing
 
-#### Code School
+### Code School
 
-##### Front-End Foundations
+#### Front-End Foundations
 * Level 2: CSS
     * 2.1 CSS Selectors&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#21---css-selectors)
     * 2.3 Hexadecimal Color&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/2/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#23---hexadecimal-color)
@@ -26,18 +26,18 @@
     * 5.1 Adjusting Font Styles&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/5/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#51---adjusting-font-styles)
     * 5.8 Creating Web Forms&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/5/section/2/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#58---creating-web-forms)
 
-##### Front-End Formations
+#### Front-End Formations
 * Level 3
 * Level 4
 * Level 5
 
-##### Journey into Mobile
+#### Journey into Mobile
 
-##### CSS Cross Country
+#### CSS Cross Country
 
-##### Fundamentals of Design
+#### Fundamentals of Design
 
-#### Mozilla Developers Network
+### Mozilla Developers Network
 
 * [MDN - Getting Started with CSS - What is CSS?](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/What_is_CSS)
 * [MDN - Getting Started with CSS - Why use CSS?](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Why_use_CSS)
@@ -59,7 +59,7 @@
 
 ---
 
-### Project
+## Project
 
 * Selective Selectors
 * [Code School: Soup to Bits with Front-End Foundations](https://www.codeschool.com/screencasts/soup-to-bits-front-end-foundations)
@@ -67,19 +67,19 @@
 
 ---
 
-### Tools
+## Tools
 
 * [CSS-Tricks' nth-child tester](http://css-tricks.com/examples/nth-child-tester/)
 * [px to em](http://pxtoem.com/) &ndash; a web typography size conversion tool
 
 ---
 
-### Bonus
+## Bonus
 
-#### Extra Learning
+### Extra Learning
 * CSS Transitions
 * SASS
 
-#### Bonus Projects
+### Bonus Projects
 * CSS Your Way out of a (Bootstrap) Paper Bag
 * Complex responsiveness with media queries
