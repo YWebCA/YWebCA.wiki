@@ -12,22 +12,29 @@ Headshot photo day is Thursday 6 November. Please wear something professional (b
 
 The pseudo-selector bounty has been claimed by Victoria and Erica.
 
-## Today in Class (Monday 10 November 2014)
+## Today in Class (Tuesday 11 November 2014)
 
 ### Sprint objectives
 1. Thumb drives have...
     * Front-End Foundations
     * Front-End Formations
+    * Screencasts
+    	* Front-End Foundations: CSS Position
 2. [HTML Module](https://github.com/adorableio/YWebCA/wiki/HTML)
 	* Do all the Code School
 	* Read all the instructor notes on the videos
 	* Read all the MDN articles
     * [My First Semantic HTML Page](https://github.com/adorableio/YWebCA/wiki/My-First-Semantic-HTML-Page) Project
 3. [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS)
-	* Get started on the Code School section
-	* New instructor notes:
-	    * [Front-End Foundations](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations)
-	    * [Front-End Formations](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations)
+	* Foundation readings
+		* The DOM
+		* Typography (optional)
+	* Code School
+		* Front-End Foundations levels 2 through the end.
+		* Front-End Formations levels 3 through the end.
+		* Screencasts
+	* MDN articles
+	* Selective Selectors exercise &ndash; **project a deadline / date for demo day**
 4. Blog posts.
     * Annalise and Tonia would love to see your [blog entries](https://github.com/adorableio/YWebCA/wiki/Project---Career-Blog) from last week. Feel free to email them if you'd like to share.
 
@@ -41,6 +48,7 @@ The pseudo-selector bounty has been claimed by Victoria and Erica.
 * [Lab Information](https://github.com/adorableio/YWebCA/wiki/Lab-Information) and "rules"
 * [Team list and contact information](https://github.com/adorableio/YWebCA/wiki/Roster)
 * [Schedule](https://github.com/adorableio/YWebCA/wiki/Schedule)
+* [Demo Day guidelines](https://github.com/adorableio/YWebCA/wiki/Demo-Day)
 * [Virtual classroom and self-study tools](https://github.com/adorableio/YWebCA/wiki/Tools)
 * [Team Leaderboard](https://github.com/adorableio/YWebCA/wiki/Leaderboard)
 * [Instructor Corner](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner)

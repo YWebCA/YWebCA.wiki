@@ -39,6 +39,10 @@
 
 #### Fundamentals of Design
 
+#### Screencasts
+
+* [Front-end Foundations: CSS Position](https://www.codeschool.com/screencasts/css-position)
+
 ### Mozilla Developers Network
 
 * [MDN - Getting Started with CSS - What is CSS?](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/What_is_CSS)
