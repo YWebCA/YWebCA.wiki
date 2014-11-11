@@ -19,7 +19,7 @@ Acquire the necessary files for the project, either from the [YWebCA repository]
 * `selectors.css` &ndash; You do not have to look at this file at all. It is included in `selectors.html`. Just make sure it's in the same folder as `selectors.html`.
 * `pattern.css` &ndash; Open this file in your text editor. This is where you will write all your code. Make sure `pattern.css` is in the same folder as `selectors.html`.
 
-In Chrome you will see a dim gray 16x16 grid of cells. Your task is to imagine a 16x16 image or pattern to paint in these cells and implement by writing `pattern.css`. Use Chrome Developer Tools to explore the DOM tree and understand what selectors you need to use to draw your pattern. In doing so, please try your best to use as many of these selectors as possible:
+In Chrome you will see a dim gray 16x16 grid of cells. Your task is to imagine a 16x16 image or pattern to paint in these cells and implement it by writing `pattern.css`. Use Chrome Developer Tools to explore the DOM tree and understand what selectors you need to use to draw your pattern. In doing so, please try your best to use as many of these selectors as possible:
 
 * id selector
 * class selector
@@ -31,14 +31,14 @@ In Chrome you will see a dim gray 16x16 grid of cells. Your task is to imagine a
     * sibling
 
 * pseudo-selectors
-    * :hover
-    * :first-child
-    * :last-child
-    * :nth-child
-    * :nth-last-child
-    * :nth-of-type
-    * :first-of-type
-    * :last-of-type
+    * `:hover`
+    * `:first-child`
+    * `:last-child`
+    * `:nth-child`
+    * `:nth-last-child`
+    * `:nth-of-type`
+    * `:first-of-type`
+    * `:last-of-type`
 
 Use the pseudo-elements `:before` or `:after` to "sign" your work.
 
@@ -47,7 +47,7 @@ Use the pseudo-elements `:before` or `:after` to "sign" your work.
 * If you hover over an element in the DOM tree in Chrome Developer Tools, that element will be highlighted in the page so you can see where it's rendering.
 * Use the `background-color` property to color in a cell.
 * Try using the :hover state to make your image interactive!
-* Use some CSS3 transitions and other fun stuff if you have time. Perhaps save another copy of `pattern.css` to use as a sandbox once you're happy with your work.
+* Use some CSS3 transitions and other fun stuff if you have time. Consider saving another copy of `pattern.css` to use as a sandbox after you're happy with your work.
 
 ## Deliverables
 
