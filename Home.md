@@ -6,8 +6,6 @@ This is our portal to everything there is to know about our class!
 
 Confused about some jargon or can't remember a fact? Submit it on Flowdock with the hashtag #glossary and we'll put it in an Anki flashcard deck for you.
 
-Headshot photo day is Thursday 6 November. Please wear something professional (business casual is fine) from the waist up.
-
 ***Please remember that everything you need to know material-wise and everything you need to do project-wise is in the [curriculum](https://github.com/adorableio/YWebCA/wiki/Curriculum).***
 
 The pseudo-selector bounty has been claimed by Victoria and Erica.
