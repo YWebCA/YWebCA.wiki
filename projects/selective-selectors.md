@@ -1,3 +1,5 @@
+# Selective Selectors
+
 ## Overview and Purpose
 
 A thorough and comfortable knowledge of CSS selectors and the power they wield is vital to a mastery of CSS. This exercise is intended to give you experience navigating the DOM tree of a document written by another developer as well as drill you on the use of both common and obscure CSS selectors. As an added bonus, you'll have the opportunity to stretch your creative muscle to make something fun and potentially interactive.
