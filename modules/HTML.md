@@ -18,7 +18,7 @@
 * Level 1 - Overview & Updates&emsp;&bull;&emsp;[video 1.1](http://frontend.codeschool.com/levels/1/challenges/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#11)
 * Level 2 - HTML5 Elements
     * 2.1 - Part 1&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/2/challenges/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#21)
-    * 2.7 - Part 2&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/2/challenges/7)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#27)
+    * 2.7 - Part 2&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/2/challenges/7)
 
 #### Mozilla Developers Network
 
