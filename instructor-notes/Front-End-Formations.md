@@ -166,7 +166,6 @@ You should remember how hexadecimal colors work from [Front-End Foundations](htt
 
 See the `rgb()` and `rgba()` sections [in this MDN article](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value).
 
-
 #### HSL
 
 HSL is a system of defining colors that stands for hue-saturation-lightness. HSL is nice because it's more intuitive than mixing amounts of light (like RGB), and if you're animating with CSS3, you tend to get better-looking color shifts interpolating over HSL space.
@@ -178,3 +177,80 @@ HSL is a system of defining colors that stands for hue-saturation-lightness. HSL
 **Lightness** represents how light or dark a color is. 100% is white, 0% is black, and 50% is "normal". In color theory we would call lightness greater than 50% to be tints of the given hue, and lightness lower than 50% to be shades of the given hue.
 
 Like `rgba()`, `hsla()` adds an alpha channel to represent the opacity of a color where 0 is totally transparent and 1 is completely opaque.
+
+See the `hsl()` and `hsla()` sections [in this MDN article](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value).
+
+-----
+
+### Opacity Tips and Tricks
+
+The video gives presents the example of what can happen when you play with the opacity of parent elements and then have the unintended effect of dimming all the children as well.
+
+HTML
+
+    <div class="parent">
+        <p class="child">Oh noes!</p>
+    </div>
+
+CSS
+
+    .parent {
+        background-image: url('images/bg.png');
+        opacity: 0.5;
+    }
+
+So what can you actually do? Well, a couple things. If you're in a restricted environment (i.e. you can't touch the HTML), you can make the background a solid color and use `rgba()` or `hsla()`.
+
+    .parent {
+        background-color: hsla(120,100%,50%,0.5);
+    }
+
+If you have a background image, you can use Photoshop or another image editing program to make a version of the image that's semi-transparent and save it as a PNG-24 with transparency. Then make sure the background color is transparent so it doesn't show through.
+
+    .parent {
+        background-image: url('images/trans-bg.png');
+        background-color: transparent;
+    }
+
+Don't want to edit the image? Try this:
+
+    .parent::before {
+        content: '';
+        position: absolute;
+        z-index: 1;
+        width: 100%;
+        height: 100%;
+        background-image: url('images/bg.png');
+        opacity: 0.5;
+      }
+      .child {
+        position: absolute;
+        z-index: 2;
+      }
+
+It's kind of insane, but it'll work. The `content` property is required for the `:before` element to render. The `z-index` of the pseudo-element must be lower than that of the child, so both need to be positioned absolutely for `z-index` to apply. This workaround is necessary because pseudo elements render *after* (i.e. on top of) normal elements, and we want ours underneath.
+
+Oh, and watch that if you change the positioning of the parent, you'll have to give it a fixed-value height. I think. It's screwy. I would try really hard to avoid this situation in the first place.
+
+If you *can* change the HTML file, the fix is actually pretty simple:
+
+HTML
+
+    <div class="parent">
+        <div class="bg"></div>
+        <p class="child">Oh noes!</p>
+    </div>
+
+CSS
+
+    .parent { position: relative; }
+    .bg {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background-image: url('images/bg.png');
+        opacity: 0.5;
+    }
+    .child { position: relative; }
+
+Absolute positioning gets the `bg` `div` out of the way of any children that may follow. Relatively positioning the parent keeps the `bg` `div` in place. And make sure the `bg` `div` is the first child of the parent.
