@@ -263,7 +263,7 @@ Absolute positioning gets the `bg` `div` out of the way of any children that may
 
 *This* is an ellipse:
 
-![Ellipse](https://github.com/adorableio/YWebCA/wiki/images/ellipse.svg)
+![Ellipse](https://github.com/adorableio/YWebCA/wiki/images/ellipse.png)
 
 *This* is an ellipsis:
 
