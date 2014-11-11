@@ -254,3 +254,19 @@ CSS
     .child { position: relative; }
 
 Absolute positioning gets the `bg` `div` out of the way of any children that may follow. Relatively positioning the parent keeps the `bg` `div` in place. And make sure the `bg` `div` is the first child of the parent.
+
+-----
+
+### Grammar Warning!
+
+**The video screws this up!**
+
+*This* is an ellipse:
+
+![Ellipse](https://github.com/adorableio/YWebCA/wiki/images/ellipse.svg)
+
+*This* is an ellipsis:
+
+![Ellipsis](https://github.com/adorableio/YWebCA/wiki/images/ellipsis.jpg)
+
+Please note that the plural forms, *ellipses* while spelled the same, are pronounced differently.
