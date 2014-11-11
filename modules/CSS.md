@@ -29,8 +29,10 @@
 
 #### Front-End Formations
 
-* Level 3: HTML5 Forms&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/3/challenges/1)&emsp;&bull;&emsp;[instructor notes]()
-* Level 4
+* Level 3: HTML5 Forms&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/3/challenges/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#31)
+* Level 4: CSS3 Styles
+    * 4.1 &ndash; Part 1&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/4/challenges/1)&emsp;&bull;&emsp;
+    * 4.11 &ndash; Part 2&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/4/challenges/11)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#411)
 * Level 5
 
 #### Journey into Mobile
@@ -54,6 +56,7 @@
 * [MDN - Getting Started with CSS - Readable CSS](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Readable_CSS)
 * [MDN - Getting Started with CSS - Text Styles](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Text_styles)
 * [MDN - Getting Started with CSS - Color](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Color)
+* [MDN - CSS Documentation - Color](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value)
 * [MDN - Getting Started with CSS - Content](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Content)
 * [MDN - Getting Started with CSS - Lists](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Lists)
 * [MDN - Getting Started with CSS - Boxes](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Boxes)

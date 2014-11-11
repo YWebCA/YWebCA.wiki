@@ -145,3 +145,36 @@ Grammars are a very complicated topic in computer science that people have made 
 * Finite automata / Finite state-machine
 
 And [a great thread on StackOverflow about whether or not HTML is a context-free language](http://stackoverflow.com/questions/5175840/is-html-a-context-free-language) (spoiler: [it isn't](http://stackoverflow.com/a/1732454)).
+
+-----
+
+# Level 4 &ndash; CSS3 Styles
+
+## 4.11
+
+### RGBa and HSLa
+
+#### RGB
+
+You should remember how hexadecimal colors work from [Front-End Foundations](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#23---hexadecimal-color). `rgb()` is much the same, except that the components for red, green, and blue channels are specified in *decimal* rather than hexadecimal. Because 0xff equals 255 in the decimal system, white would be
+
+    rgb(255,255,255)
+
+`rgba()` adds the alpha channel, which is defined as a range from 0 (totally transparent) to 1 (totally opaque). So semi-transparent gray would look like
+
+    rgba(128,128,128,0.5)
+
+See the `rgb()` and `rgba()` sections [in this MDN article](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value).
+
+
+#### HSL
+
+HSL is a system of defining colors that stands for hue-saturation-lightness. HSL is nice because it's more intuitive than mixing amounts of light (like RGB), and if you're animating with CSS3, you tend to get better-looking color shifts interpolating over HSL space.
+
+**Hue** is represented as an angle in the color wheel where 0 or 360 degrees is red. Because it's a circle, the value "wraps around" such that you can even have negative values. -120 and 240 are both the same hue of blue. 480 and 120 are the same hue of green. So if we wanted to animate a continuous rainbow, we could set the saturation and lightness and just animate the hue.
+
+**Saturation** represents how vibrant or how colorful a color is. 100% is full color and 0% is totally gray. In color theory we call desaturated colors "neutral." So a color with a saturation of 20% is more neutral than an 80% saturated color.
+
+**Lightness** represents how light or dark a color is. 100% is white, 0% is black, and 50% is "normal". In color theory we would call lightness greater than 50% to be tints of the given hue, and lightness lower than 50% to be shades of the given hue.
+
+Like `rgba()`, `hsla()` adds an alpha channel to represent the opacity of a color where 0 is totally transparent and 1 is completely opaque.
