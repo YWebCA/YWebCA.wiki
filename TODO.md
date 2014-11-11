@@ -16,6 +16,8 @@
     * My First Semantic HTML Page
         * Add main
         * Add figure/figcaption
+    * meta tags
+    * comments
 * CSS
     * Explain how the parse tree turns into the DOM tree
     * Add Code School resources
