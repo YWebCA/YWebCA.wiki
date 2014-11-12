@@ -275,3 +275,45 @@ Please note that the plural forms: *ellipses*, while spelled the same, are prono
 
     ellipsis &rarr; ellipses = [e-LIPS-EES]
 
+-----
+
+# Level 5: Fonts & Interactions
+
+## 5.1
+
+### `@font-face`
+
+Get used to this, because it's going to be where you spend a lot of your CSS-writing time: compatibility issues abound in CSS3. `@font-face` is one of the gnarliest examples (so if you can work with this, normal polyfill will be a breeze).
+
+You may be aware that fonts come in a ton of different formats, and it seems that every operating system and browser has their own favorite format. So, in order to use custom fonts in our webpages, we need to be able to provide all those different file formats to our users, regardless of what operating system and browser combination they have.
+
+Here's a template you can use for all your `@font-face` needs.
+
+    @font-face {
+        font-family: 'Font Name';
+        src: url('FontName.eot');                           /* IE9 Compatibility Modes */
+        src: url('FontName.eot?') format('eot'),            /* IE6-IE8 */
+             url('FontName.woff') format('woff'),           /* Modern Browsers */
+             url('FontName.ttf')  format('truetype'),       /* Safari, Android, iOS */
+             url('FontName.svg#svgFontName') format('svg'); /* Legacy iOS */
+        font-style: normal;
+        font-weight: normal;
+    }
+
+Don't have all those formats? Try [FontSquirrel's @font-face Kit Generator](http://www.fontsquirrel.com/tools/webfont-generator).
+
+*Make sure that when you use custom web fonts that you have the appropriate licensing to distribute those fonts. If you can, put a comment near your `@font-face` rule that points to the license.*
+
+Want to use multiple custom fonts on a page? You can specify `@font-face` multiple times.
+
+    @font-face {
+        font-family: 'Font1';
+        ...
+    }
+    @font-face {
+        font-family: 'Font2';
+        ...
+    }
+
+#### [Smashing Magazine has written a wonderful and very thorough article about the crazy world of web fonts. If you have any questions, look at this.](http://www.smashingmagazine.com/2011/03/02/the-font-face-rule-revisited-and-useful-tricks/)
+
