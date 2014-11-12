@@ -342,3 +342,14 @@ Sort of similarly, if you were using a cursive font like [Leckerli One](http://w
 
 When the video talks about a "unitless number," what they mean is a percentage. `scale(1.2)` means to scale by 120%. `scale(0.3)` means to scale by 30%. It's not the secret code they make it out to be.
 
+-----
+
+### Fun with Transitions
+
+Three demos using transitions have been [uploaded to the main repository](https://github.com/adorableio/YWebCA/tree/master/css/transitions).
+
+`universal-transitions.html` shows how you can set all the transitions on your page with a one-declaration rule. It's a great starting point for more tweaking with duration, easing, and delay.
+
+`wrapper-trigger.html` shows how targeting an element can effect a change on sibling or child elements.
+
+`asymmetrical-transitions.html` demonstrates how the transition into and out of a state can be different. Take careful note of when which transition is doing the work.
