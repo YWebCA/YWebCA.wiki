@@ -261,12 +261,17 @@ Absolute positioning gets the `bg` `div` out of the way of any children that may
 
 **The video screws this up!**
 
-*This* is an ellipse:
+*This* is an **ellipse**:
 
 ![Ellipse](https://github.com/adorableio/YWebCA/wiki/images/ellipse.png)
 
-*This* is an ellipsis:
+*This* is an **ellipsis**:
 
 ![Ellipsis](https://github.com/adorableio/YWebCA/wiki/images/ellipsis.jpg)
 
-Please note that the plural forms, *ellipses* while spelled the same, are pronounced differently.
+Please note that the plural forms: *ellipses*, while spelled the same, are pronounced differently.
+
+    ellipse  &rarr; ellipses = [e-LIPS-es]
+
+    ellipsis &rarr; ellipses = [e-LIPS-EES]
+
