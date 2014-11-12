@@ -336,3 +336,9 @@ The video shows an example of using the custom font OpenSansBold as the bold ver
 
 Sort of similarly, if you were using a cursive font like [Leckerli One](http://www.google.com/fonts#QuickUsePlace:quickUse/Family:Leckerli+One), you should specify `font-style: cursive`.
 
+-----
+
+### `transform: scale()`
+
+When the video talks about a "unitless number," what they mean is a percentage. `scale(1.2)` means to scale by 120%. `scale(0.3)` means to scale by 30%. It's not the secret code they make it out to be.
+
