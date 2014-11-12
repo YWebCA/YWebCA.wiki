@@ -33,11 +33,11 @@
 * Level 4: CSS3 Styles
     * 4.1 &ndash; Part 1&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/4/challenges/1)
     * 4.11 &ndash; Part 2&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/4/challenges/11)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#411)
-* Level 5
-
-#### Journey into Mobile
+* Level 5: Fonts & Interactions&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/5/challenges/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#51)
 
 #### CSS Cross Country
+
+#### Journey into Mobile
 
 #### Fundamentals of Design
 
