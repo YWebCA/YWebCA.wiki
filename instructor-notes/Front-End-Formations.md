@@ -317,3 +317,22 @@ Want to use multiple custom fonts on a page? You can specify `@font-face` multip
 
 #### [Smashing Magazine has written a wonderful and very thorough article about the crazy world of web fonts. If you have any questions, look at this.](http://www.smashingmagazine.com/2011/03/02/the-font-face-rule-revisited-and-useful-tricks/)
 
+-----
+
+### `font-style` and `font-weight`
+
+The video shows an example of using the custom font OpenSansBold as the bold version of OpenSansRegular by specifying the `font-weight`. What they showed was a little confusing, so here's how it would look all written out in your code:
+
+    @font-face {
+        font-family: 'OpenSansRegular';
+        src: url('OpenSansRegular-webfont.eot');
+        font-weight: normal;
+    }
+    @font-face {
+        font-family: 'OpenSansRegular';        /* same font-family */
+        src: url('OpenSansBold-webfont.eot');  /* different file   */
+        font-weight: bold;                     /* different weight */
+    }
+
+Sort of similarly, if you were using a cursive font like [Leckerli One](http://www.google.com/fonts#QuickUsePlace:quickUse/Family:Leckerli+One), you should specify `font-style: cursive`.
+
