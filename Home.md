@@ -8,16 +8,17 @@ This is our portal to everything there is to know about our class!
 
 The pseudo-selector bounty has been claimed by Victoria and Erica.
 
+We will be on vacation for the week of Thanksgiving (24-27 November 2014) and the two weeks of Christmas (22 December 2014 through 1 January 2015).
+
 ## Today in Class (Wednesday 12 November 2014)
 
 ### Daily News
 * Tonia is out sick today.
-* Valorie gets to take her laptop home with her!
 * Questions about the [Demo Day guidelines](https://github.com/adorableio/YWebCA/wiki/Demo-Day)?
 * Anki deck roundup
 
 ### Sprint objectives
-1. [Current contents of the lab thumbdrives](https://github.com/adorableio/YWebCA/wiki/media)
+1. [Current contents of the lab thumb drives](https://github.com/adorableio/YWebCA/wiki/media)
 2. [HTML Module](https://github.com/adorableio/YWebCA/wiki/HTML)
     * Do all the Code School
     * Read all the instructor notes on the videos
