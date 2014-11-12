@@ -2,7 +2,7 @@
 
 YWeb Career Academy (YWebCA) targets women and people of color, who are underrepresented in technology, to increase opportunities to attain family-sustaining jobs while also meeting a labor market gap. The YWebCA will provide instruction in website development skills through an intensive training institute.  The class will provide 400 hours of instruction to 20-25 individuals per class in HTML5/CSS, JavaScript, Node.js, user experience design and project management. 
 
-Instruction for the course will take a "flipped classroom" where students work in conjunction with classroom instructors and industry experts as they work at their own pace through online coursework. Instructors and mentors are available to provide instructional materials and background information, answer questions, provide additional content, and generally direct the class.
+Instruction for the course will take a "flipped classroom" approach, where students work in conjunction with classroom instructors and industry experts as they work at their own pace through online coursework. Instructors and mentors are available to provide instructional materials and background information, answer questions, provide additional content, and generally direct the class.
 
 Each lab day will begin with a "standup" discussion in which students identify challenges they’ve experienced during the class and make co-learning plans for the day with their work groups. We then have two "sprints" of uninterrupted work time broken up by office yoga and a snack break. The class will end with another standup to discuss what was learned in the class that day.
 
