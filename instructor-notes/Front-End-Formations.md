@@ -353,3 +353,7 @@ Three demos using transitions have been [uploaded to the main repository](https:
 `wrapper-trigger.html` shows how targeting an element can effect a change on sibling or child elements.
 
 `asymmetrical-transitions.html` demonstrates how the transition into and out of a state can be different. Take careful note of when which transition is doing the work.
+
+`multiple-transitions.html` shows how you can specify properties to have separate transitions. Carefully timining delays, you can create interesting animated effects.
+
+**Jargon note:* all of these demos could be called "prototypes" or "proofs of concept." Tests like these can be thrown together quickly and in an environment where experimenation will not harm a larger project. In prototypes, primary-colored rectangles or Google image search results standing in for production art and designed effects are often called "programmer art" Programmer art is said to be "FPO" or "for placement only".*
