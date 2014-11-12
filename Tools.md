@@ -27,6 +27,8 @@ Because there is no good free option (this may change pending GitHub's student p
 * Google Chrome
 * Sublime Text 2
 * GitHub for desktop
+* Anki
+* GIMP
 
 -----
 
