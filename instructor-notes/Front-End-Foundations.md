@@ -7,7 +7,7 @@ Please note that this course covers HTML4 content, not HTML5 standards.
     <!DOCTYPE html>
     <html>
         <head>
-            <meta charset="UTF-8"
+            <meta charset="UTF-8" />
             <title>The Smallest Possible HTML5 Document</title>
         </head>
         <body>
