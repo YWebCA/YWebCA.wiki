@@ -356,4 +356,10 @@ Three demos using transitions have been [uploaded to the main repository](https:
 
 `multiple-transitions.html` shows how you can specify properties to have separate transitions. Carefully timining delays, you can create interesting animated effects.
 
-**Jargon note:* all of these demos could be called "prototypes" or "proofs of concept." Tests like these can be thrown together quickly and in an environment where experimenation will not harm a larger project. In prototypes, primary-colored rectangles or Google image search results standing in for production art and designed effects are often called "programmer art" Programmer art is said to be "FPO" or "for placement only".*
+#### Jargon Note
+
+All of these demos could be called "prototypes" or "proofs of concept." Tests like these can be thrown together quickly and in an environment where experimenation will not harm a larger project.
+
+In technical prototypes, primary-colored rectangles or Google image search results standing in for production art and designed effects are often called "programmer art."
+
+Designers are more likely to refer to programmer art as "FPO", meaning "for placement only," a hold-over from designing layouts in the pre-digital era.
