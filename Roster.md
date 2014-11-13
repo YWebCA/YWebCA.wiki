@@ -40,13 +40,13 @@
 
 #### [ Unnamed Merger ]
 
-### Java Script Club
+##### Java Script Club
 
 * Francisco
 * Jonathan
 * <del>Tiffany</del>
 
-### Pocket Aces
+##### Pocket Aces
 
 * Byron
 * <del>Osamah</del>
