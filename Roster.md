@@ -38,7 +38,7 @@
 * Marcos
 * Bryan
 
-#### [ Unnamed Merger ]
+#### TechAnonymous
 
 ##### Java Script Club
 
