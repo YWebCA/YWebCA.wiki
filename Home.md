@@ -10,20 +10,16 @@ The pseudo-selector bounty has been claimed by Victoria and Erica.
 
 We will be on vacation for the week of Thanksgiving (24-27 November 2014) and the two weeks of Christmas (22 December 2014 through 1 January 2015).
 
-## Today in Class (Wednesday 12 November 2014)
+## Today in Class (Thursday 13 November 2014)
 
 ### Daily News
-* Tonia is out sick today.
-* Questions about the [Demo Day guidelines](https://github.com/adorableio/YWebCA/wiki/Demo-Day)?
-* Anki deck roundup
+* Decide when the [Selective Selectors](https://github.com/adorableio/YWebCA/wiki/selective-selectors) [demo day](https://github.com/adorableio/YWebCA/wiki/demo-day) will be.
+* Next week we will sign up for "Teach the Class Something" deadlines.
+* Tonia has a soft skills activity for the second half of class.
 
 ### Sprint objectives
 1. [Current contents of the lab thumb drives](https://github.com/adorableio/YWebCA/wiki/media)
-2. [HTML Module](https://github.com/adorableio/YWebCA/wiki/HTML)
-    * Do all the Code School
-    * Read all the instructor notes on the videos
-    * Read all the MDN articles
-    * Project: My First Semantic HTML Page
+2. Project: [My First Semantic HTML Page](https://github.com/adorableio/YWebCA/wiki/my-first-semantic-html-page)
 3. [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS)
     * Foundation readings
         * The DOM
@@ -31,12 +27,13 @@ We will be on vacation for the week of Thanksgiving (24-27 November 2014) and th
     * Code School
         * Front-End Foundations levels 2 through the end.
         * Front-End Formations levels 3 through the end.
+        * CSS Cross Country
         * Screencasts
     * MDN articles
     * **[STOP]** Let's talk about version control.
     * Selective Selectors exercise &ndash; **project a deadline / date for demo day**
 4. Blog posts.
-    * Annalise and Tonia would love to see your [blog entries](https://github.com/adorableio/YWebCA/wiki/Project---Career-Blog) from the last two weeks. Feel free to Flowdock or email them if you'd like to share.
+    * Annalise and Tonia would love to see your [blog entries](https://github.com/adorableio/YWebCA/wiki/Career-Blog) from the last two weeks. Feel free to Flowdock or email them if you'd like to share.
 
 -----
 
