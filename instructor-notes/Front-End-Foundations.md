@@ -2,6 +2,21 @@
 
 Please note that this course covers HTML4 content, not HTML5 standards.
 
+## The Smallest Possible HTML5 Document
+
+    <!DOCTYPE html>
+    <html>
+        <head>
+            <meta charset="UTF-8"
+            <title>The Smallest Possible HTML5 Document</title>
+        </head>
+        <body>
+            <h1>Hello world!</h1>
+        </body>
+    </html>
+
+This is called "boilerplate."
+
 ## The Anatomy of an Element Tag
 
 ![Element Tag Diagram](https://github.com/adorableio/YWebCA/wiki/images/tag-diagram.jpg)
