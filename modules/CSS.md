@@ -87,7 +87,6 @@
 
 ### Extra Learning
 * CSS Transitions
-* SASS
 
 ### Bonus Projects
 * CSS Your Way out of a (Bootstrap) Paper Bag
