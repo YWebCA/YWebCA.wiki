@@ -60,7 +60,7 @@
 
 #### Quad P.O.D.
 
-* Ambrea&emsp;&bull;&emsp;[LinkedIn](https://www.linkedin.com/pub/ambrea-dimaggio/21/88/357)
+* Ambrea&emsp;&bull;&emsp;[LinkedIn](https://www.linkedin.com/pub/ambrea-dimaggio/21/88/357)&emsp;&bull;&emsp;[blog](https://ambreadimaggio.wordpress.com/)
 * Carlos
 * Victoria
 * <del>Duane</del>
