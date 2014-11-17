@@ -6,6 +6,21 @@ At 3:12 the supplemental text reads *the second color definition for <strong>.do
 
 -----
 
+## Refactoring
+
+**Refactor** is a word you're going to hear *a lot*. It means to restructure your code to make it
+1. Easier to understand
+2. More concise
+3. More efficient
+4. More modular
+5. More general/reusable
+
+Refactoring is intended to clean up the internal structure of your code but not alter its behavior (except, perhaps, to make it more efficient). Regardless, it's always a good idea to do because, remember: programming languages are for people.
+
+If you accidentally introduce bugs or break your code in a refactor, you might hear some cheeky developers call this "refucktoring." Like a lot of old-school programming jargon, it's probably best not to use this one in polite company. ;)
+
+-----
+
 ## Compound Selectors
 
 Remember this from our [discussion of ID and class selectors](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#ids-and-classes)?
