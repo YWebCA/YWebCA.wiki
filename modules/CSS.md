@@ -68,7 +68,25 @@
 * [MDN - Getting Started with CSS - Tables](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Tables)
 * [MDN - Getting Started with CSS - Media](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Media)
 
----
+### Other
+
+* [Smashing Magazine - Taming Advanced CSS Selectors](http://www.smashingmagazine.com/2009/08/17/taming-advanced-css-selectors/)
+
+-----
+
+## Demos
+
+* [The Box Model: Using Margin and Padding in the Real World](https://github.com/adorableio/YWebCA/tree/master/css/box-model)
+* [CSS3 Transitions Triggering](https://github.com/adorableio/YWebCA/tree/master/css/transitions)
+
+-----
+
+## Tools
+
+* [CSS-Tricks' nth-child tester](http://css-tricks.com/examples/nth-child-tester/)
+* [px to em](http://pxtoem.com/) &ndash; a web typography size conversion tool
+
+-----
 
 ## Project
 
@@ -76,14 +94,7 @@
 * [Code School: Soup to Bits with Front-End Foundations](https://www.codeschool.com/screencasts/soup-to-bits-front-end-foundations)
 * Make it Pretty (and Responsive) with CSS Zen Garden
 
----
-
-## Tools
-
-* [CSS-Tricks' nth-child tester](http://css-tricks.com/examples/nth-child-tester/)
-* [px to em](http://pxtoem.com/) &ndash; a web typography size conversion tool
-
----
+-----
 
 ## Bonus
 
