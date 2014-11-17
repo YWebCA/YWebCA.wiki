@@ -111,3 +111,46 @@ It's important to note that `z-index` has the same scoping as `position`. If an 
     parent { z-index: 9000;      }  /* on top of siblings  */
     child1 { z-index: 1;         }  /* underneath child2   */
     child2 { z-index: 2;         }  /* top of the stack    */
+
+-----
+
+# Level 4: Grooming Your Code
+
+## CSS Property Shorthands
+
+    font: 16px/18px bold italic sans-serif;
+    /* size/line-height weight style family */
+
+Note: the slash notation for `size/line-height` comes from typography. Saying a paragraph is set 10/14 means the cap height (or size of the font) is 10 points and the leading is 14 points. Font sizes are measured by the height of a capital letter "E".
+
+    background: #000 url(image.jpg) no-repeat center top;
+    /* color image repeat x-pos y-pos */
+
+    list-style: disc inside none;
+    /* type position image */
+
+The following patterns apply to `margin`, `padding`, `border-width`, `border-style`, and `border-color`:
+
+   property: 0 10px 0 10px;
+    /* top right bottom left */
+
+    property: solid dashed solid;
+    /* top right&left bottom */
+
+    property: #000 dark-red;
+    /* top&bottom right&left */
+
+Border also has its own shorthand for setting all four sides the same:
+
+    border: 3px solid #ccc;
+    /* width style color */
+
+-----
+
+## Centering Arbitrary Things
+
+We've seen a few times now that if you want to center things, there are different techniques to use based on what that thing is. Did you know you can center things vertically, too?
+
+[Here is an article from CSS-Tricks](http://css-tricks.com/centering-css-complete-guide/) that shows all the ways CSS can be beaten into submission to make your layout work. Very few of them are "pretty," but they'll get the job done.
+
+While you're at it, you might acquaint yourself with the [Flexible Box Layout Module](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Flexible_boxes)) which is amazing but [pretty new (and not supported in older browsers)](http://caniuse.com/#search=flex).

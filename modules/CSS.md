@@ -40,6 +40,8 @@
 * Level 1: Frost-Proof Fundamentals&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-1-frost-proof-fundamentals)
 * Level 2: Clear Carving&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/2)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-2-clear-carving)
 * Level 3: Box Bindings&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/3)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-3-box-bindings)
+* Level 4: Grooming Your Code&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/4)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-4-grooming-your-code)
+* Level 5: CSS Safety&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/5)
 
 #### Journey into Mobile
 
@@ -68,6 +70,7 @@
 * MDN - CSS Documentation - Shorthand declarations for [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding), [border](https://developer.mozilla.org/en-US/docs/Web/CSS/border), and [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin)
 * [MDN - Getting Started with CSS - Layout](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Layout)
 * [MDN - CSS Guide - Understanding Z-Index](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Understanding_z_index)
+* [MDN - CSS Guide - Flexible Boxes](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Flexible_boxes)
 * [MDN - Getting Started with CSS - Tables](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Tables)
 * [MDN - Getting Started with CSS - Media](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Media)
 
