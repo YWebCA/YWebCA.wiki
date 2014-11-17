@@ -15,6 +15,8 @@ We have a number of thumbdrives full of large files that would be difficult to d
 
 * Front-End Foundations
 * Front-End Formations
+* Assembling Sass
+* CSS Cross-Country
 
 #### Screencasts
 
