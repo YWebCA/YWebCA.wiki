@@ -2,7 +2,7 @@
 
 ## Errata
 
-At 3:12 the supplemental text reads *the second color definition for **.downhill** overrides the first*. Here, *.downhill* should read *.intro*.
+At 3:12 the supplemental text reads *the second color definition for <strong>.downhill</strong> overrides the first*. Here, *.downhill* should read *.intro*.
 
 -----
 
