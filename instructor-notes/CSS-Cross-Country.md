@@ -26,3 +26,17 @@ These sorts of selectors have a name: **compound selectors**. The above example 
 	.oranges { ... }           /* cyan and blue    */
 	.apples.oranges { ... }    /* blue             */
 	.oranges.apples { ... }    /* blue             */
+
+-----
+
+# Level 2: Clear Carving
+
+## Clearfix Boilerplate
+
+	.clearfix:before,
+    .clearfix:after {
+        content: "";
+        display: table;
+    }
+    .clearfix:after { clear: both; }
+    .clearfix { zoom: 1; }  /* IE6&7 */
