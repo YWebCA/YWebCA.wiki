@@ -8,14 +8,13 @@ This is our portal to everything there is to know about our class!
 
 The pseudo-selector bounty has been claimed by Victoria and Erica.
 
+DEMO DAY for the Selective Selectors exercise is Thursday 20 November 2014. 
+
 We will be on vacation for the week of Thanksgiving (24-27 November 2014) and the two weeks of Christmas (22 December 2014 through 1 January 2015).
 
-## Today in Class (Thursday 13 November 2014)
+## Today in Class (Monday 17 November 2014)
 
 ### Daily News
-* Decide when the [Selective Selectors](https://github.com/adorableio/YWebCA/wiki/selective-selectors) [demo day](https://github.com/adorableio/YWebCA/wiki/demo-day) will be.
-* Next week we will sign up for "Teach the Class Something" deadlines.
-* Tonia has a soft skills activity for the second half of class.
 
 ### Sprint objectives
 1. [Current contents of the lab thumb drives](https://github.com/adorableio/YWebCA/wiki/media)
@@ -33,7 +32,7 @@ We will be on vacation for the week of Thanksgiving (24-27 November 2014) and th
     * **[STOP]** Let's talk about version control.
     * Selective Selectors exercise &ndash; **project a deadline / date for demo day**
 4. Blog posts.
-    * Annalise and Tonia would love to see your [blog entries](https://github.com/adorableio/YWebCA/wiki/Career-Blog) from the last two weeks. Feel free to Flowdock or email them if you'd like to share.
+    * Annalise and Tonia would love to see your [blog entries](https://github.com/adorableio/YWebCA/wiki/Career-Blog) from the last two weeks three. Feel free to Flowdock or email them if you'd like to share.
 
 -----
 
