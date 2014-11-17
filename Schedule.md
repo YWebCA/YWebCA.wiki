@@ -29,19 +29,19 @@
   <tbody>
     <tr>
       <td>
-        <strong>27</strong>
+        <b>27</b>
         <p>N/A</p>
       </td>
       <td>
-        <strong>28</strong>
+        <b>28</b>
         <p>N/A</p>
       </td>
       <td>
-        <strong>29</strong>
+        <b>29</b>
         <p>Jen Remsik - <a href="src=http://www.adorable.io">Adorable IO</a></p>
       </td>
       <td>
-        <strong>30</strong>
+        <b>30</b>
         <p>Jim Remsik - <a href="src=http://www.adorable.io">Adorable IO</a></p>
       </td>
     </tr>
@@ -62,38 +62,56 @@
   <tbody>
     <tr>
       <td>
-        <strong>3</strong>
+        <b>3</b>
         <p>N/A</p>
       </td>
       <td>
-        <strong>4</strong>
+        <b>4</b>
         <p>N/A</p>
       </td>
       <td>
-        <strong>5</strong>
+        <b>5</b>
         <p>N/A</p>
       </td>
       <td>
-        <strong>6</strong>
+        <b>6</b>
         <p>N/A</p>
       </td>
     </tr>
     <tr>
       <td>
-        <strong>10</strong>
+        <b>10</b>
+        <p>Jim Remsik</p>
+      </td>
+      <td>
+        <b>11</b>
         <p>N/A</p>
       </td>
       <td>
-        <strong>11</strong>
+        <b>12</b>
         <p>N/A</p>
       </td>
       <td>
-        <strong>12</strong>
+        <b>13</b>
+        <p>N/A</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>17</b>
         <p>N/A</p>
       </td>
       <td>
-        <strong>13</strong>
+        <b>18</b>
         <p>N/A</p>
+      </td>
+      <td>
+        <b>19</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>20</b>
+        <p><em>DEMO DAY</em></p>
       </td>
     </tr>
   </tbody>

@@ -132,6 +132,8 @@ Can't memorize these things? Try [Cheatsheet](http://www.cheatsheetapp.com/Cheat
 
 (You can also try putting hotkeys in your Anki deck.)
 
+-----
+
 ### Regular Expressions Preview
 
 Regular expressions are sequences of characters that specify search patterns. Regular expressions are a "regular language" and can only search other regular languages. What makes a language regular is difficult to describe succinctly and without a lot of math, but it's useful to understand that regular languages are very simple and there are certain kinds of logic they can't express. By way of example, HTML is way more complex than a regular grammar and cannot be parsed with regular expressions, but regular expressions *can* do things like find every valid telephone number in a document.
@@ -271,9 +273,9 @@ Absolute positioning gets the `bg` `div` out of the way of any children that may
 
 Please note that the plural forms: *ellipses*, while spelled the same, are pronounced differently.
 
-    ellipse  &rarr; ellipses = [e-LIPS-es]
+    ellipse  &rarr; ellipses = [eh-LIPS-es]
 
-    ellipsis &rarr; ellipses = [e-LIPS-EES]
+    ellipsis &rarr; ellipses = [eh-LIPS-EES]
 
 -----
 

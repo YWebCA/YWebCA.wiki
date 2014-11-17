@@ -199,7 +199,7 @@ In the above example, both the `tag` and `ul` elements have the class "apples". 
 
 IDs and classes are useful because we can select them with CSS (and also JavaScript).
 
-    #idName    { ... }    /* selects an id */
+    #idName    { ... }    /* selects an id   */
     .className { ... }    /* selects a class */
 
 These will be familiar if you look at the DOM tree in your developer tools.
@@ -215,8 +215,8 @@ is identified in the DOM tree as `div.example`.
 You can select things this way in CSS. If you refer back to the fruits example, consider the following CSS:
 
     .apples    { ... }    /* selects all elements with class "apples" */
-    tag.apples { ... }    /* selects all tags with class "apples" */
-    ul.apples  { ... }    /* selects all uls with class "apples"
+    tag.apples { ... }    /* selects all tags with class "apples"     */
+    ul.apples  { ... }    /* selects all uls with class "apples"      */
 
 Question: what would this selector do?
 
@@ -426,5 +426,5 @@ So we can get pretty complicated and specific with our selectors.
     all <form>s in the document
         -> all descendents of <form>s
             -> all <label>s
-                -> <input>s that are the next-door siblings
+                -> all <input>s that are the next-door siblings
                     -> every even numbered one
