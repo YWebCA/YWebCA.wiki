@@ -38,7 +38,7 @@
 #### CSS Cross Country
 
 * Level 1: Frost-Proof Fundamentals&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-1-frost-proof-fundamentals)
-* Level 2: Clear Carving&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/2)&emsp;&bull;&emsp;[instructor notes]()
+* Level 2: Clear Carving&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/2)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-2-clear-carving)
 
 #### Journey into Mobile
 
