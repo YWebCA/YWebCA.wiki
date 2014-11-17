@@ -36,15 +36,11 @@
 
 * [HTML5 Boilerplate](https://github.com/adorableio/YWebCA/blob/master/html/boilerplate.html)
 
------
-
 ## Tools
 
 * [MDN - HTML Element Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
 * [MDN - HTML Attribute Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes)
 * [Semantic HTML tag flowchart](https://github.com/adorableio/YWebCA/wiki/images/sectioning-flowchart.png)
-
------
 
 ## Project
 
