@@ -79,14 +79,10 @@
 * [The Box Model: Using Margin and Padding in the Real World](https://github.com/adorableio/YWebCA/tree/master/css/box-model)
 * [CSS3 Transitions Triggering](https://github.com/adorableio/YWebCA/tree/master/css/transitions)
 
------
-
 ## Tools
 
 * [CSS-Tricks' nth-child tester](http://css-tricks.com/examples/nth-child-tester/)
 * [px to em](http://pxtoem.com/) &ndash; a web typography size conversion tool
-
------
 
 ## Project
 
