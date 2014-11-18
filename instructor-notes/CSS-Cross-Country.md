@@ -154,3 +154,117 @@ We've seen a few times now that if you want to center things, there are differen
 [Here is an article from CSS-Tricks](http://css-tricks.com/centering-css-complete-guide/) that shows all the ways CSS can be beaten into submission to make your layout work. Very few of them are "pretty," but they'll get the job done.
 
 While you're at it, you might acquaint yourself with the [Flexible Box Layout Module](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Flexible_boxes)) which is amazing but [pretty new (and not supported in older browsers)](http://caniuse.com/#search=flex).
+
+-----
+
+# Level 5: CSS Safety
+
+## Design Themes
+
+Burried in this brief chat about specificity lies a very important point. Any time you are building CSS (this is easier to do from scratch), you want to work from general to specific. Write "default" styles for basic elements like headlines, paragraphs, links, list items, blockquotes, i/b/em/strong, etc. Even before you do that, create a default background and copy styling for your body.
+
+Once your basic defaults are in place, start building large "widgets." Make the big decisions about how you're going to apply semantic containers to your content. Decide where those containers are going to show up on the page. Then use the semantic hierarchy of your content to inform how those large sections will be styled.
+
+Now it's time for the nitty-gritty. Styling specifics, like how a particular list looks in a particular section, should be overrides of the default styles. Special states like "active" or "featured" should be classes that can be applied to different kinds of elements. Here, it's okay to use selectors like `aside li.featured`, but definitely save these things for last, when you know why and how to visually offset that featured list item in the context of an aside.
+
+-----
+
+# Level 6: Image Issues
+
+## What's a CMS?
+
+CMS stands for Content Management System.
+
+Imagine that you don't know anything about building web pages, but you hire a nice developer to build an online store for you. They do a great job and you pay them handsomely for their work. What happens when you want to update your storefront? Call your developer who's vacationing in the French Riviera with all your money? This is where a CMS comes in. When you hired that developer, you should have also commissioned a CMS that you can access to easily change the content of your website without having to change the code.
+
+Imagine that you're an in-house developer for a big retailer who maintains a portion of their commerce site. Every other day the marketing department comes to you with a new featured item or promotion and needs you to upload ad images and change prices on hundreds of items. Your email inbox is bursting at the seams and you don't get any time to actually work on the code you have. What do you do? Hire a data entry guy and find the time to train them? This is where a CMS comes in. Give the marketing team access to the database and they can use all that time they spent emailing you to change all that junk themselves.
+
+Imagine that you're an artist who just launched a web comic. You built your website all by yourself and it's exactly how you want it. But you're a busy person with publishers breathing down your neck, and having to take the time every Wednesday at midnight to upload your comic and news post to your server and hook up all the nav links and the archive is taking all the fun out of the project. Some days it feels like you spend more time on the website than actually drawing the thing. What do you do? Change or reduce your update schedule and risk losing fans? This is where a CMS comes in. You could use the system to quickly upload a batch of comics that would dynamically populate your featured and archive sections and even deploy on your Wednesday midnight schedule, all while you get some much-deserved sleep (or go on a month-long meditation retreat).
+
+There are thousands of CMSes out there, written in any language you can imagine. Wordpress is a very popular one because it's free and written in PHP (which is well-supported by hosts), but it's complicated and quirky enough that there are expert developers who do nothing but Wordpress builds and maintenance. For those reasons, we will not be using Wordpress in this course, although you're more than welcome to figure it out on your own. You probably don't even have to know PHP thoroughly to make it work.
+
+[900dpi](http://900dpi.com/) is a hosted CMS, managed through Dropbox, built for web-savvy designers. As this is a front-end course, 900dpi seems a great way to get your feet wet with a CMS with the added bonus of Dropbox's version control.
+
+-----
+
+# Level 7: Sprightly Slaloms
+
+## Text Replacement
+
+Okay, so I am not a fan of `text-indent` as a solution for this problem. First of all, the text still affects the size of the container. Second, this sort of thing is technically against Google's recommendations and could be subject to blacklisting. I mentioned this fix in [Front-End Foundations 4.1](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#41---content-images):
+
+### HTML
+    <header>
+        <h1>Super awesome searchable title with keywords</h1>
+    </header>
+
+### CSS
+    header { background-image: url('images/site-logo.png'); }
+    h1 { 
+        position: absolute;
+        color: transparent;
+    }
+
+Your mileage may vary.
+
+-----
+
+## Sprites and Animation
+
+Sprites are a bit new to web design, but did you know that they're one of the oldest methods of animating computer graphics?
+
+![Sonic the Hedgehog Sprite Sheet](https://github.com/adorableio/YWebCA/wiki/images/sprites.png)
+
+All of the possible poses for a character or objects in a room are arranged on sheets like this, such that animation is as easy as running a string of coordinates with delays for each frame change. 2D computer animation functions on the exact same principles as hand-drawn animation. Change the image quickly enough and it seems to move.
+
+CSS animation and the 3D stuff we normally think of as animation functions in much the same way, but all those incremental changes are calculated by the computer with a method called interpolation. In linear interpolation the animation between the beginning and end states is even from beginning to end. When we talk about "easing," we are talking about changing the timing function from linear to something else, which affects the timing of the transition and thus the character of the animation.
+
+Check out [easings.net](http://easings.net) for a cool timing function cheat sheet. *Note: site is currently down. See Annalise for a local demo.*
+
+-----
+
+# Level 8: Pseudo Sitzmark
+
+## Algebra
+
+We warned you that there would be math. Well, here it is. the `nth` pseudo-selectors take functions that specify which elements to select, in the form
+
+    an + b
+
+This function describes operations that are applied to integer values of <i>n</i> to get a desired result.
+
+     n         an + b
+    ---  -------------------
+     0    a(0) + b = b
+     1    a(1) + b = a + b
+     2    a(2) + b = 2a + b
+    etc.
+
+An easy example is targeting all the even elements with the function `2n`:
+
+     n     2n + 0     2n
+    ---  ----------  ----
+     0    2(0) + 0    0
+     1    2(1) + 0    2
+     2    2(2) + 0    4
+     3    2(3) + 0    6
+
+As you can see, `:nth-of-type(2n)` would target the second, fourth, and sixth elements, etc. What about the odd ones?
+
+     n     2n + 1     =
+    ---  ----------  ---
+     0    2(0) + 1    1
+     1    2(1) + 1    3
+     2    2(2) + 1    5
+     3    2(3) + 1    7
+
+You can create any linear function using integers for <i>a</i> and <i>b</i>. The following one targets the first three elements:
+
+     n     -1n + 3     =
+    ---  -----------  ---
+     0    -1(0) + 3    3
+     1    -1(1) + 3    2
+     2    -1(2) + 3    1
+     3    -1(3) + 3    0
+
+Don't get it? Try [this article on CSS-Tricks](http://css-tricks.com/how-nth-child-works/), [this page of recipes](http://css-tricks.com/useful-nth-child-recipies/), and/or [this super-cool sandbox](http://css-tricks.com/examples/nth-child-tester/).

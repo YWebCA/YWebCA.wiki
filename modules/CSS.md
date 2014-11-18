@@ -41,7 +41,10 @@
 * Level 2: Clear Carving&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/2)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-2-clear-carving)
 * Level 3: Box Bindings&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/3)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-3-box-bindings)
 * Level 4: Grooming Your Code&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/4)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-4-grooming-your-code)
-* Level 5: CSS Safety&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/5)
+* Level 5: CSS Safety&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/5)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-5-css-safety)
+* Level 6: Image Issues&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/6)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-6-image-issues)
+* Level 7: Sprightly Slaloms&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/7)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-7-sprightly-slaloms)
+* Level 8: Pseudo Sitzmark&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/8)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-8-pseudo-sitzmark)
 
 #### Journey into Mobile
 
@@ -79,6 +82,9 @@
 * [Smashing Magazine - Taming Advanced CSS Selectors](http://www.smashingmagazine.com/2009/08/17/taming-advanced-css-selectors/)
 * [Screwlewse - Why not to use ID selectors](http://screwlewse.com/2010/07/dont-use-id-selectors-in-css/)
 * [Matt Wilcox - Naming and using id's and classes properly](https://2002-2012.mattwilcox.net/archive/entry/id/1058/)
+* [W3C - Collapsing Margins](http://www.w3.org/TR/CSS2/box.html#collapsing-margins)
+* [David Calhoun - When to Base-64 Encode Images (And When Not To)](http://davidbcalhoun.com/2011/when-to-base64-encode-images-and-when-not-to/)
+* [CSS-Tricks - Pseudo Elements](http://css-tricks.com/pseudo-element-roundup/)
 
 -----
 
@@ -91,6 +97,9 @@
 
 * [CSS-Tricks' nth-child tester](http://css-tricks.com/examples/nth-child-tester/)
 * [px to em](http://pxtoem.com/) &ndash; a web typography size conversion tool
+* [Normalize.css](http://necolas.github.io/normalize.css/)
+* [SpriteCow](http://www.spritecow.com/) &ndash; as tool for grabbing CSS from a sprite sheet
+* [Easings.net](http://easings.net) &ndash; Timing function cheat sheet (currently down, see Annalise for a local demo)
 
 ## Project
 
