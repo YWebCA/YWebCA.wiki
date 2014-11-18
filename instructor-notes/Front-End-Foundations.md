@@ -280,6 +280,12 @@ If you don't understand what the above code means yet, don't panic. We'll talk i
 
 -----
 
+## 3.9 Researching New Properties
+
+`list-style-type`, what's that? Try looking it up on the [Mozilla Developer Network](https://developer.mozilla.org). Still don't get it? Try Googling the term plus "example" or "tutorial".
+
+-----
+
 # Level 4 - Images
 
 ## 4.1 - Content Images
