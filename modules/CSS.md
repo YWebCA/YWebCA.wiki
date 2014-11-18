@@ -45,6 +45,7 @@
 * Level 6: Image Issues&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/6)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-6-image-issues)
 * Level 7: Sprightly Slaloms&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/7)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-7-sprightly-slaloms)
 * Level 8: Pseudo Sitzmark&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/8)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-8-pseudo-sitzmark)
+* Wrapup&emsp;&bull;&emsp;[video](https://www.codeschool.com/account/courses/css-cross-country)
 
 #### Journey into Mobile
 
