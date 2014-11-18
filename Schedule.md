@@ -15,6 +15,8 @@
 
 ## Lab Diary
 
+TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/teach-the-class-something)"
+
 ### October
 
 <table>
@@ -103,7 +105,7 @@
       </td>
       <td>
         <b>18</b>
-        <p>N/A</p>
+        <p>Ryland Herrick - <a href="http://adorable.io">Adorable IO</a></p>
       </td>
       <td>
         <b>19</b>
@@ -112,6 +114,498 @@
       <td>
         <b>20</b>
         <p><em>DEMO DAY</em></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+### December
+
+<table>
+  <thead>
+    <tr>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednesday</th>
+      <th>Thursday</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <b>1</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>2</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>3</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>4</b>
+        <p></p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>8</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>9</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>10</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>11</b>
+        <p></p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>15</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>16</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>17</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>18</b>
+        <p></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+### January
+
+<table>
+  <thead>
+    <tr>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednesday</th>
+      <th>Thursday</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <b>5</b>
+        <p>TCS: Ambrea</p>
+      </td>
+      <td>
+        <b>6</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>7</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>8</b>
+        <p></p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>12</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>13</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>14</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>15</b>
+        <p></p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>19</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>20</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>21</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>22</b>
+        <p></p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>26</b>
+        <p>TCS: Yeng</p>
+      </td>
+      <td>
+        <b>27</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>28</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>29</b>
+        <p></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+### February
+
+<table>
+  <thead>
+    <tr>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednesday</th>
+      <th>Thursday</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <b>2</b>
+        <p>TCS: Erica</p>
+      </td>
+      <td>
+        <b>3</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>4</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>5</b>
+        <p></p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>9</b>
+        <p>TCS: Dawn</p>
+      </td>
+      <td>
+        <b>10</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>11</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>12</b>
+        <p></p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>16</b>
+        <p>TCS: Carlos</p>
+      </td>
+      <td>
+        <b>17</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>18</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>19</b>
+        <p></p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>23</b>
+        <p>TCS: Alice</p>
+      </td>
+      <td>
+        <b>24</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>25</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>26</b>
+        <p></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+### March
+
+<table>
+  <thead>
+    <tr>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednesday</th>
+      <th>Thursday</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <b>2</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>3</b>
+        <p>TCS: Tonia</p>
+      </td>
+      <td>
+        <b>4</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>5</b>
+        <p></p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>9</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>10</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>11</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>12</b>
+        <p></p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>16</b>
+        <p>TCS: Jonathan</p>
+      </td>
+      <td>
+        <b>17</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>18</b>
+        <p>TCS: Annalise</p>
+      </td>
+      <td>
+        <b>19</b>
+        <p></p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>23</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>24</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>25</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>26</b>
+        <p></p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>30</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>31</b>
+        <p>N/A</p>
+      </td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+### April
+
+<table>
+  <thead>
+    <tr>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednesday</th>
+      <th>Thursday</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td></td>
+      <td></td>
+      <td>
+        <b>1</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>2</b>
+        <p>N/A</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>6</b>
+        <p>TCS: Clayton</p>
+      </td>
+      <td>
+        <b>7</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>8</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>9</b>
+        <p>N/A</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>13</b>
+        <p>TCS: La'Shawna</p>
+      </td>
+      <td>
+        <b>14</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>15</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>16</b>
+        <p>N/A</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>20</b>
+        <p>TCS: Dakotah</p>
+      </td>
+      <td>
+        <b>21</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>22</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>23</b>
+        <p>N/A</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>27</b>
+        <p>TCS: Briana</p>
+      </td>
+      <td>
+        <b>28</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>29</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>30</b>
+        <p>N/A</p>
+      </td>
+    </tr>
+  </tbody>
+</head>
+
+### May
+
+<table>
+  <thead>
+    <tr>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednesday</th>
+      <th>Thursday</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <b>4</b>
+        <p>TCS: Mashanti</p>
+      </td>
+      <td>
+        <b>5</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>6</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>7</b>
+        <p>N/A</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>11</b>
+        <p>TCS: Katrina</p>
+      </td>
+      <td>
+        <b>12</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>13</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>14</b>
+        <p>N/A</p>
       </td>
     </tr>
   </tbody>
