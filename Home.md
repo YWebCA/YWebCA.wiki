@@ -12,7 +12,7 @@ DEMO DAY for the Selective Selectors exercise is Thursday 20 November 2014.
 
 We will be on vacation for the week of Thanksgiving (24-27 November 2014) and the two weeks of Christmas (22 December 2014 through 1 January 2015).
 
-## Today in Class (Monday 17 November 2014)
+## Today in Class (Tuesday 18 November 2014)
 
 ### Daily News
 
@@ -26,11 +26,12 @@ We will be on vacation for the week of Thanksgiving (24-27 November 2014) and th
     * Code School
         * Front-End Foundations levels 2 through the end.
         * Front-End Formations levels 3 through the end.
-        * CSS Cross Country
+        * CSS Cross-Country
         * Screencasts
     * MDN articles
+    * Other Articles
+    * Selective Selectors exercise &ndash; **DEMO DAY: Thursday**
     * **[STOP]** Let's talk about version control.
-    * Selective Selectors exercise &ndash; **project a deadline / date for demo day**
 4. Blog posts.
     * Annalise and Tonia would love to see your [blog entries](https://github.com/adorableio/YWebCA/wiki/Career-Blog) from the last two weeks three. Feel free to Flowdock or email them if you'd like to share.
 

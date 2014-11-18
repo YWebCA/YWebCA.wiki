@@ -13,12 +13,23 @@
 * Career Preparedness
     * Instructions
 * HTML
+    * Things we missed
+        * What is syntax?
+        * How does a parser parse?
+        * Delimeters and whitespace
+        * Outlining
+        * Better handling of attributes?
+        * Drill vocabulary (tag, element, document, window, attribute, value)
+        * Comments & documentation
     * My First Semantic HTML Page
         * Add main
         * Add figure/figcaption
     * meta tags
-    * comments
 * CSS
+    * Things we missed
+        * CSS is a completely different language
+        * Drill vocabulary (rule, selector, declaration, property, value)
+        * Comments & documentation
     * Explain how the parse tree turns into the DOM tree
     * Add Code School resources
     * Journey into Mobile
