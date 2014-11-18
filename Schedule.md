@@ -146,7 +146,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>4</b>
-        <p></p>
+        <p>N/A</p>
       </td>
     </tr>
     <tr>
@@ -164,7 +164,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>11</b>
-        <p></p>
+        <p>N/A</p>
       </td>
     </tr>
     <tr>
@@ -182,7 +182,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>18</b>
-        <p></p>
+        <p>N/A</p>
       </td>
     </tr>
   </tbody>
@@ -215,7 +215,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>8</b>
-        <p></p>
+        <p>N/A</p>
       </td>
     </tr>
     <tr>
@@ -233,7 +233,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>15</b>
-        <p></p>
+        <p>N/A</p>
       </td>
     </tr>
     <tr>
@@ -251,7 +251,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>22</b>
-        <p></p>
+        <p>N/A</p>
       </td>
     </tr>
     <tr>
@@ -269,7 +269,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>29</b>
-        <p></p>
+        <p>N/A</p>
       </td>
     </tr>
   </tbody>
@@ -302,7 +302,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>5</b>
-        <p></p>
+        <p>N/A</p>
       </td>
     </tr>
     <tr>
@@ -320,7 +320,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>12</b>
-        <p></p>
+        <p>N/A</p>
       </td>
     </tr>
     <tr>
@@ -338,7 +338,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>19</b>
-        <p></p>
+        <p>N/A</p>
       </td>
     </tr>
     <tr>
@@ -356,7 +356,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>26</b>
-        <p></p>
+        <p>N/A</p>
       </td>
     </tr>
   </tbody>
@@ -389,7 +389,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>5</b>
-        <p></p>
+        <p>N/A</p>
       </td>
     </tr>
     <tr>
@@ -407,7 +407,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>12</b>
-        <p></p>
+        <p>N/A</p>
       </td>
     </tr>
     <tr>
@@ -425,7 +425,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>19</b>
-        <p></p>
+        <p>N/A</p>
       </td>
     </tr>
     <tr>
@@ -443,7 +443,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>26</b>
-        <p></p>
+        <p>N/A</p>
       </td>
     </tr>
     <tr>
