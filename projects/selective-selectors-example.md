@@ -97,7 +97,7 @@ If we just wanted all the second cells (which means the second column), it would
 	tr:nth-of-type(even) .cell:nth-of-type(odd),
 	.row:nth-of-type(odd) .cell:nth-of-type(odd),
 	.col:nth-of-type(odd) .cell:nth-of-type(odd),
-	ul li:nth-of-type(odd) ul li:nth-of-type(odd) {
+	li:nth-of-type(odd) li:nth-of-type(odd) {
 	  background-color: cyan;
 	}
 	*/ /* OR: overshoot and later color every other cell black */
@@ -107,7 +107,7 @@ If we just wanted all the second cells (which means the second column), it would
 	tbody tr:nth-of-type(odd) .cell:nth-of-type(even),
 	.row:nth-of-type(even) .cell:nth-of-type(even),
 	.col:nth-of-type(even) .cell:nth-of-type(even),
-	ul li:nth-of-type(even) ul li:nth-of-type(even) {
+	li:nth-of-type(even) li:nth-of-type(even) {
 	  background-color: magenta;
 	}
 	*/ /* OR: overshoot and later color every other cell yellow */
@@ -118,7 +118,7 @@ If we just wanted all the second cells (which means the second column), it would
 	tr:nth-of-type(even) .cell:nth-of-type(even),
 	.row:nth-of-type(odd) .cell:nth-of-type(even),
 	.col:nth-of-type(even) .cell:nth-of-type(odd),
-	ul li:nth-of-type(odd) ul li:nth-of-type(even) {
+	li:nth-of-type(odd) li:nth-of-type(even) {
 	  background-color: yellow;
 	}
 
@@ -126,6 +126,6 @@ If we just wanted all the second cells (which means the second column), it would
 	tbody tr:nth-of-type(odd) .cell:nth-of-type(odd),
 	.row:nth-of-type(even) .cell:nth-of-type(odd),
 	.col:nth-of-type(odd) .cell:nth-of-type(even),
-	ul li:nth-of-type(even) ul li:nth-of-type(odd) {
+	li:nth-of-type(even) li:nth-of-type(odd) {
 	  background-color: black;
 	}
