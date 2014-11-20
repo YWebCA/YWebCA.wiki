@@ -49,6 +49,8 @@ Use the pseudo-elements `:before` or `:after` to "sign" your work.
 * Try using the :hover state to make your image interactive!
 * Use some CSS3 transitions and other fun stuff if you have time. Consider saving another copy of `pattern.css` to use as a sandbox after you're happy with your work.
 
+### [Need a hint?](https://github.com/adorableio/YWebCA/wiki/selective-selectors-example)
+
 ## Deliverables
 
 We will determine the deadline for the Selective Selectors exercise once everyone is into the CSS module and can make a reasonable projection. The deadline for the Selective Selectors exercise will be our first demo day. Everyone will have the opportunity to demo their exercise to the class. However complete your exercise is by your demo time is what you get to show.
