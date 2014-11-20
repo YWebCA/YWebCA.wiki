@@ -40,23 +40,53 @@ In table structure the `<tr>` element defines table rows. Selecting the second r
 
 	table tr:nth-of-type(2) { ... }
 
-However, this quadrant's table has a table header (`<thead>`) that's one row and a table body (`<tbody>`) that's eight rows. So selecting our second row of the entire grid will be
+However, this quadrant's table has a table header (`<thead>`) that is one row and a table body (`<tbody>`) that is seven rows. So selecting our second row of the entire grid will be
 
-	table tbody tr:first-child { ... }
+	tbody tr:first-child { ... }
+
+We don't need to select `table tbody` because it would be reduntant. A `tbody` can only exist in a `table` and each `table` can only have one `tbody`. Moreover, there is only one `table` in the document, so we don't have to specify which `table`.
 
 #### Northeast
 
-In this quadrant the rows are conveniently labeled with `class="row"`, so selecting the second row is
+In this quadrant the rows are conveniently labeled with `class="row"`, so selecting the second row is as simple as
 
 	.row:nth-of-type(2) { ... }
 
 #### Southwest
 
+This quadrant's cells are arranged not in rows but in `<div>` columns. Thus, the second row of cells are structured as
 
+![Selecting the second row of the southwest quadrant](https://github.com/adorableio/YWebCA/wiki/images/selectors-sw-row.jpg)
+
+So we need all the second children of each column. Fortunately, the columns are labeled with `class="col"`.
+
+	.col .cell:nth-child(2) { ... }
+
+#### Southeast
+
+This quadrant is much like the northeast except that instead of `div`s, the elements in play are nested `ul`s. There is an added complication that the rows are not conveniently labeled.
+
+Let's try selecting the second row:
+
+	ul li:nth-child(2) { ... }
+
+While this works, you may notice that this *also* selects the second cell of each row. So how do we get just the row?
+
+	ul li:nth-child(2) ul { ... }
+
+If we just wanted all the second cells (which means the second column), it would be
+
+	ul li ul li:nth-child(2) { ... }
+
+	/* OR, more simply */
+	li li:nth-child(2) { ... }
+	
+	/* OR, of course */
+	.cell:nth-of-type(2) { ... }
 
 ### A Double Checkerboard
 
-	/* odd rows and odd cells */
+	/* odd rows and odd cells, verbose version
 	thead .cell:nth-of-type(odd),
 	tr:nth-of-type(even) .cell:nth-of-type(odd),
 	.row:nth-of-type(odd) .cell:nth-of-type(odd),
@@ -64,15 +94,20 @@ In this quadrant the rows are conveniently labeled with `class="row"`, so select
 	ul li:nth-of-type(odd) ul li:nth-of-type(odd) {
 	  background-color: cyan;
 	}
+	*/ /* OR: overshoot and later color every other cell black */
+	.cell:nth-of-type(odd) { background-color: cyan; }
 
-	/* even rows and even cells */
+	/* even rows and even cells, verbose version
 	tbody tr:nth-of-type(odd) .cell:nth-of-type(even),
 	.row:nth-of-type(even) .cell:nth-of-type(even),
 	.col:nth-of-type(even) .cell:nth-of-type(even),
 	ul li:nth-of-type(even) ul li:nth-of-type(even) {
 	  background-color: magenta;
 	}
+	*/ /* OR: overshoot and later color every other cell yellow */
+	.cell:nth-of-type(even) { background-color: magenta; }
 
+	/* odd rows and even cells */
 	thead .cell:nth-of-type(even),
 	tr:nth-of-type(even) .cell:nth-of-type(even),
 	.row:nth-of-type(odd) .cell:nth-of-type(even),
@@ -81,6 +116,7 @@ In this quadrant the rows are conveniently labeled with `class="row"`, so select
 	  background-color: yellow;
 	}
 
+	/* even rows and odd cells */
 	tbody tr:nth-of-type(odd) .cell:nth-of-type(odd),
 	.row:nth-of-type(even) .cell:nth-of-type(odd),
 	.col:nth-of-type(odd) .cell:nth-of-type(even),
