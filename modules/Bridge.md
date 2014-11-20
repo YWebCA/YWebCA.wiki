@@ -18,6 +18,9 @@ This module takes a break from hard skills to focus on softer, tech-specific con
 
 #### Try Git
 
+* Before you begin, read the [instructor notes](https://github.com/adorableio/YWebCA/wiki/Try-Git)
+* [Link](https://try.github.io/levels/1/challenges/1)
+
 #### Git Real
 
 #### Git Real 2
