@@ -38,7 +38,7 @@ The southeast quadrant uses nested `<ul>`s to create rows. Each `<li>` within ea
 
 In table structure the `<tr>` element defines table rows. Selecting the second row of a table normally looks like this:
 
-	table tr:nth-of-type(2) { ... }
+	tr:nth-of-type(2) { ... }
 
 However, this quadrant's table has a table header (`<thead>`) that is one row and a table body (`<tbody>`) that is seven rows. So selecting our second row of the entire grid will be
 
@@ -70,9 +70,15 @@ Let's try selecting the second row:
 
 	ul li:nth-child(2) { ... }
 
+	/* OR, more simply */
+	li:nth-child(2) { ... }
+
 While this works, you may notice that this *also* selects the second cell of each row. So how do we get just the row?
 
 	ul li:nth-child(2) ul { ... }
+
+	/* OR, more simply */
+	li:nth-child(2) ul { ... }
 
 If we just wanted all the second cells (which means the second column), it would be
 
@@ -80,9 +86,9 @@ If we just wanted all the second cells (which means the second column), it would
 
 	/* OR, more simply */
 	li li:nth-child(2) { ... }
-	
-	/* OR, of course */
-	.cell:nth-of-type(2) { ... }
+
+	/* OR, let's use classes */
+	li.cell:nth-of-type(2) { ... }
 
 ### A Double Checkerboard
 
