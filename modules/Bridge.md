@@ -19,6 +19,7 @@ This module takes a break from hard skills to focus on softer, tech-specific con
 #### Git Real
 
 * [Instructor notes](https://github.com/adorableio/YWebCA/wiki/Git-Real)
+
 #### Git Real 2
 
 #### Mastering GitHub
