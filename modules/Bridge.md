@@ -16,13 +16,9 @@ This module takes a break from hard skills to focus on softer, tech-specific con
 
 ### Code School
 
-#### Try Git
-
-* Before you begin, read the [instructor notes](https://github.com/adorableio/YWebCA/wiki/Try-Git)
-* [Link](https://try.github.io/levels/1/challenges/1)
-
 #### Git Real
 
+* [Instructor notes](https://github.com/adorableio/YWebCA/wiki/Git-Real)
 #### Git Real 2
 
 #### Mastering GitHub
