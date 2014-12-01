@@ -113,7 +113,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>20</b>
-        <p><em>DEMO DAY</em></p>
+        <p><em>CLASS CANCELED</em></p>
       </td>
     </tr>
   </tbody>
@@ -134,7 +134,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     <tr>
       <td>
         <b>1</b>
-        <p>N/A</p>
+        <p><em>DEMO DAY</em></p>
       </td>
       <td>
         <b>2</b>
@@ -142,7 +142,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>3</b>
-        <p>N/A</p>
+        <p><em>Makeup Day</em></p>
       </td>
       <td>
         <b>4</b>
