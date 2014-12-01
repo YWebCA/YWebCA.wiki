@@ -10,7 +10,7 @@ The pseudo-selector bounty has been claimed by Victoria and Erica.
 
 4-WEEK POTLUCK is on Monday 1 December 2014. Announce what you're bringing on Flowdock with `#potluck`.
 
-DEMO DAY for the Selective Selectors exercise is Monday 1 December 2014. If you miss Demo Day, you will lose 2 attendance points. If you make up the missed demo day on Tuesday, you will regain one attendance point.
+DEMO DAY for the Selective Selectors exercise is Monday 1 December 2014. If you miss Demo Day, you will lose 2 attendance points. If you make up the missed demo day on Wednesday 3 December 2014, you will regain one attendance point.
 
 We will be on vacation for the two weeks of Christmas (22 December 2014 through 1 January 2015).
 
