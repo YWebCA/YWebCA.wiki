@@ -182,7 +182,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>18</b>
-        <p>Zachary Moneypenny - <a href="http://adorable.io">Adorable IO</a></p>
+        <p>Zachery Moneypenny - <a href="http://adorable.io">Adorable IO</a></p>
       </td>
     </tr>
   </tbody>
