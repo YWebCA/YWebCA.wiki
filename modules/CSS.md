@@ -66,6 +66,7 @@
 * [MDN - Getting Started with CSS - Readable CSS](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Readable_CSS)
 * [MDN - Getting Started with CSS - Text Styles](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Text_styles)
 * [MDN - Getting Started with CSS - Color](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Color)
+* [MDN - CSS Documentation - Color](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#Color_keywords)
 * [MDN - CSS Documentation - Color](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value)
 * [MDN - Getting Started with CSS - Content](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Content)
 * [MDN - Getting Started with CSS - Lists](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Lists)
