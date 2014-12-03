@@ -10,7 +10,7 @@ This module is an ongoing project that we will be tackling in bits and pieces th
 
 ### Deliverables
 
-* Self-promotion site
+* [Self-promotion site](https://github.com/adorableio/YWebCA/wiki/portfolio)
     * Resume
     * Contact info
     * Tech portfolio

@@ -106,7 +106,6 @@
 
 * [Selective Selectors](https://github.com/adorableio/YWebCA/wiki/selective-selectors)
 * [Code School: Soup to Bits with Front-End Foundations](https://www.codeschool.com/screencasts/soup-to-bits-front-end-foundations)
-* Make it Pretty (and Responsive) with CSS Zen Garden
 
 -----
 
