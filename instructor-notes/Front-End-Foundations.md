@@ -234,7 +234,7 @@ Consider the following CSS:
 
     .row.pretty.tiny.nano { ... }
 
-Why are all these classes strung together? If we remember `tag.apples` (from the previous note), we know that this selects all tag elements with the class "apple". By that logic, rule selects every element that has *all* the classes "row", "pretty", "tiny", and "nano". So, something like this:
+Why are all these classes strung together? If we remember `tag.apples` (from the previous note), we know that it selects all tag elements with the class "apple". By that logic, our new, wacky rule selects every element that has *all* the classes "row", "pretty", "tiny", and "nano". So, something like this:
 
 HTML:
 
