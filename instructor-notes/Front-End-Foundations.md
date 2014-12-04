@@ -228,6 +228,50 @@ Answer: all tag elements &rarr; all descendents &rarr; elements with the class "
 
 -----
 
+### Modifiers and Descendants
+
+Consider the following CSS:
+
+    .row.pretty.tiny.nano { ... }
+
+Why are all these classes strung together? If we remember `tag.apples` (from the previous note), we know that this selects all tag elements with the class "apple". By that logic, rule selects every element that has *all* the classes "row", "pretty", "tiny", and "nano". So, something like this:
+
+HTML:
+
+    <div class="row pretty tiny nano"> ... </div>
+
+It's worth noting that those classes can come in any order, both in the CSS and in the HTML.
+
+But what does the following CSS select?
+
+CSS:
+
+    .row .pretty .tiny .nano { ...}
+
+Now the classes are not modifying each other. The spaces signal that we are looking for descendants, just like when we select something like `.row li` (list items in elements of class "row"). So this rule is looking inside elements with class "row" for elements with class "pretty", and then inside those for elements with class "tiny", and then inside those for elements with class "nano". So this rule would select something like this:
+
+HTML:
+
+    <div class="row">
+      <div class="pretty">
+        <div class="tiny">
+          <div class="nano">
+            I am selected!
+          </div>
+        </div>
+      </div>
+    </div>
+
+The same idea is in play when we consider the following:
+
+    .row:hover { ... }     /* activates when hovering on rows
+
+    .row :hover { ... }    /* activates when hovering on elements inside rows
+
+So watch your whitespace!
+
+-----
+
 ## 3.5 - divs and Layout
 
 ### div.class versus Semantic Elements
