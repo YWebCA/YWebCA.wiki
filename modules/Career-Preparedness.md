@@ -5,12 +5,12 @@ This module is an ongoing project that we will be tackling in bits and pieces th
 ### Projects
 
 * Teach the Class Something
-* Portfolio site
+* [Portfolio site](https://github.com/adorableio/YWebCA/wiki/portfolio)
 * [Career blog](https://github.com/adorableio/YWebCA/wiki/Career-Blog)
 
 ### Deliverables
 
-* [Self-promotion site](https://github.com/adorableio/YWebCA/wiki/portfolio)
+* Self-promotion site
     * Resume
     * Contact info
     * Tech portfolio
