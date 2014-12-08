@@ -30,14 +30,34 @@ This page or section should link to all the projects you're proud enough to show
 
 ### Blog
 
-
+*See [this article on career blogging](https://github.com/adorableio/YWebCA/wiki/Career-Blog).*
 
 ### Contact Information
 
 ## Checkpoints
 
-1. Version Control with Google Drive
-2. Mood Boards
-3. Wireframes
-4. HTML
-5. CSS
+### Version Control with Google Drive
+
+When working on a large, complicated project, it's very helpful to employ some sort of version control. Much like being able to use an "undo" function when editing a document or making backups of your hard disk, version control helps you manage the history of your files and your project as a whole.
+
+Version control or source code management software such as Git are extremely powerful tools for anything up to large, serious, professional projects; but, have the disadvantage of being complicated and difficult to learn. We will be learning Git and using GitHub later, but because we want to begin practicing version control now, we will have to look at another tool.
+
+Google Drive is a cloud storage tool that offers many of the advantages of more sophisticated tools without much of the complication. Cloud storage means that your files can be stored on remote servers and accessed from anywhere with an Internet connection. This offers us both convenience (what if you leave your computer at home and want to access yours files at the library?) and security (what if your computer is damaged and suffers data loss or is stolen?). Google Drive also does a bit of version control by periodically taking snapshots of your files that you can then view, save permanently, or restore.
+
+Google Drive does a few things better than source code management tools: handling automatic syncing, dealing with art files and other assets, and sharing files and folders with other Google Accounts.
+
+Whether or not you're comfortable with Git and GitHub, we recommend that you keep your projects in a synced Google Drive folder, just in case.
+
+### Mood Boards
+
+When planning a project, even before you start designing, it helps to immerse yourself in an environment that both inspires you and informs what direction you're going. One of the quickest and easiest ways to do this is by assembling a mood board. A mood board is basically a collection of things (images, swatches, examples, textures, sounds) that capture a piece of the spirit of your project. The idea is to collect these things and display them in such a way that you can get into the proper headspace with a glance. Placing a physical mood board in your workspace (or a digital mood board on your desktop) is a great subconscious reminder when you're sitting and thinking, looking at nothing in particular. Mood boards are also excellent for conveying nebulous atmospheric feelings about your project to other people.
+
+Mood boards are a great design and organization tool, but you don't have to be a crafter or interior designer to make one. All you have to do is like things. Even when you don't have a project in mind, you can Google around for things that interest you, browse Pinterest and design blogs, sift through your own photographs, or cut images from magazines. Put all your inspiration in a folder on your Google Drive (or in a shoebox or binder, if it's physical). When it comes time to brainstorm for your project, you'll already have a cache of inspiration you can pull from to create a folder just for your project. Refer to your mood board often!
+
+For our portfolio project, we will be looking for design ideas that speak to us as professionals and as people. Each student will have an opportunity to consult with Annalise in order to refine your ideas and assemble a mood board that we will print and hang in the classroom for easy reference.
+
+### Wireframes
+
+### HTML
+
+### CSS
