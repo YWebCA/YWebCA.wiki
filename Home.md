@@ -6,21 +6,27 @@ This is our portal to everything there is to know about our class!
 
 ***Please remember that everything you need to know material-wise and everything you need to do project-wise is in the [curriculum](https://github.com/adorableio/YWebCA/wiki/Curriculum).***
 
-The pseudo-selector bounty has been claimed by Victoria and Erica.
+The pseudo-selector bounty has been claimed by Victoria and Erica.    
 
-4-WEEK POTLUCK is on Monday 1 December 2014. Announce what you're bringing on Flowdock with `#potluck`.
+### Site Visit: Hardin Design & Development
 
-DEMO DAY for the Selective Selectors exercise is Monday 1 December 2014. If you miss Demo Day, you will lose 2 attendance points. If you make up the missed demo day on Wednesday 3 December 2014, you will regain one attendance point.
+* When: Thursday December 11th at 5pm
+* Where: 150 East Gilman Street Suite B-2200, Madison, WI 53703
+
+### Holiday Vacation
 
 We will be on vacation for the two weeks of Christmas (22 December 2014 through 1 January 2015).
 
-## Today in Class (Monday 1 December 2014)
+## Today in Class (Week 6)
 
 ### Daily News
 
+* Kevin Altman of Adorable IO is here!
+* Today we will be talking about the awesome of mood boards. [Curriculum](https://github.com/adorableio/YWebCA/wiki/Curriculum) > [Career Preparedness](https://github.com/adorableio/YWebCA/wiki/Career-Preparedness) > [Portfolio Site](https://github.com/adorableio/YWebCA/wiki/portfolio) > [Mood Boards](https://github.com/adorableio/YWebCA/wiki/portfolio#mood-boards)
+
 ### Sprint objectives
 1. [Current contents of the lab thumb drives](https://github.com/adorableio/YWebCA/wiki/media)
-3. [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS)
+2. [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS)
     * Foundation readings
         * The DOM
         * Typography &ndash; *optional*
@@ -32,9 +38,7 @@ We will be on vacation for the two weeks of Christmas (22 December 2014 through 
         * Screencasts
     * MDN articles
     * Other Articles
-    * Selective Selectors exercise &ndash; **DEMO DAY: TODAY**
-    * Let's talk about version control.
-4. Blog posts.
+3. Blog posts.
     * Annalise and Tonia would love to see your [blog entries](https://github.com/adorableio/YWebCA/wiki/Career-Blog) from previous weeks. Feel free to Flowdock or email them if you'd like to share.
 
 -----
