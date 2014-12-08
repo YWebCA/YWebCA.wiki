@@ -52,9 +52,22 @@ Whether or not you're comfortable with Git and GitHub, we recommend that you kee
 
 When planning a project, even before you start designing, it helps to immerse yourself in an environment that both inspires you and informs what direction you're going. One of the quickest and easiest ways to do this is by assembling a mood board. A mood board is basically a collection of things (images, swatches, examples, textures, sounds) that capture a piece of the spirit of your project. The idea is to collect these things and display them in such a way that you can get into the proper headspace with a glance. Placing a physical mood board in your workspace (or a digital mood board on your desktop) is a great subconscious reminder when you're sitting and thinking, looking at nothing in particular. Mood boards are also excellent for conveying nebulous atmospheric feelings about your project to other people.
 
-Mood boards are a great design and organization tool, but you don't have to be a crafter or interior designer to make one. All you have to do is like things. Even when you don't have a project in mind, you can Google around for things that interest you, browse Pinterest and design blogs, sift through your own photographs, or cut images from magazines. Put all your inspiration in a folder on your Google Drive (or in a shoebox or binder, if it's physical). When it comes time to brainstorm for your project, you'll already have a cache of inspiration you can pull from to create a folder just for your project. Refer to your mood board often!
+Mood boards are a great design and organization tool, but you don't have to be a crafter or interior designer to make one. All you have to do is like things. Even when you don't have a project in mind, you can Google around for things that interest you, browse Pinterest and design blogs, sift through your own photographs, or cut images from magazines. Put all your inspiration in a folder on your Google Drive (or in a shoebox or binder, if it's physical). You can use Pinterest to find and organize things, but also put the images in Google Drive. When it comes time to brainstorm for your project, you'll already have a cache of inspiration you can pull from to create a folder just for your project. Refer to your mood board often!
 
 For our portfolio project, we will be looking for design ideas that speak to us as professionals and as people. Each student will have an opportunity to consult with Annalise in order to refine your ideas and assemble a mood board that we will print and hang in the classroom for easy reference.
+
+#### Examples
+
+* [Annalise's personal branding board](http://www.pinterest.com/lipglossary/mood-board/)
+* MATC Portfolio Show Invitation
+    * [Mood board](http://www.pinterest.com/obetron/mc-portfolio-invite/)
+    * [Invitation](https://www.behance.net/gallery/21916127/MATC-Spring-Portfolio-Show-Invitation)
+* Vox Robotica, an electronic musical instrument shop
+    * [Mood board](http://www.pinterest.com/lipglossary/vox-robotica/)
+    * [Branding](https://www.behance.net/gallery/16289785/Vox-Robotica)
+* Culture, a hipster DIY cheese shop
+    * [Branding for the store](http://www.pinterest.com/lipglossary/integrated-design-mood-board/)
+    * [Personal branding for the owner](http://www.pinterest.com/lipglossary/integrated-design-personification-board/)
 
 ### Wireframes
 
