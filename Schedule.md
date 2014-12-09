@@ -146,17 +146,25 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>4</b>
-        <p><p>Zachery Moneypenny - <a href="http://adorable.io">Adorable IO</a></p></p>
+        <p><em>Soft skills activity</em></p>
+        <p>Zachery Moneypenny - <a href="http://adorable.io">Adorable IO</a></p>
       </td>
     </tr>
     <tr>
       <td>
         <b>8</b>
-        <p>N/A</p>
+        <p>
+            Kevin Altman - Adorable IO<br />
+            Jim Remsik
+        </p>
       </td>
       <td>
         <b>9</b>
-        <p>N/A</p>
+        <p><em>Speaker: David Le Claire - Madison Public Schools</em></p>
+        <p>
+            Kevin Altman<br />
+            Ryland Herrick
+        </p>
       </td>
       <td>
         <b>10</b>
