@@ -95,7 +95,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>13</b>
-        <p>N/A</p>
+        <p><em>Soft Skills Activity: Team Building</em</p>
       </td>
     </tr>
     <tr>
@@ -146,7 +146,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>4</b>
-        <p><em>Soft skills activity</em></p>
+        <p><em>Soft Skills Activity: Communication</em></p>
         <p>Zachery Moneypenny - <a href="http://adorable.io">Adorable IO</a></p>
       </td>
     </tr>
