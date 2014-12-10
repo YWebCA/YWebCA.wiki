@@ -1,8 +1,9 @@
 ## Daily Schedule
 
 * <1700 &ndash; Social time
-* 1700-1715 &ndash; Standup
-* 1715 &ndash; Special activity (if there is one)
+* 1700-1730 &ndash; Work time
+* 1730-1745 &ndash; Standup
+* 1745 &ndash; Special activity (if there is one)
     * Lecture
     * Guest speaker
     * Soft skills workshop
@@ -172,7 +173,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>11</b>
-        <p>N/A</p>
+        <p><em>SITE VISIT: Hardin Design & Development</em></p>
       </td>
     </tr>
     <tr>
