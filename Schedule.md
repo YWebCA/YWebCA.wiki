@@ -146,7 +146,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
         <p><em>Makeup Day</em></p>
       </td>
       <td>
-        <b>4</b>
+        <p><b>4</b></p>
         <p><em>Soft Skills Activity: Communication</em></p>
         <p>Zachery Moneypenny - <a href="http://adorable.io">Adorable IO</a></p>
       </td>
@@ -160,7 +160,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
         </p>
       </td>
       <td>
-        <b>9</b>
+        <p><b>9</b></p>
         <p><em>Speaker: David Le Claire - Madison Public Schools</em></p>
         <p>
             Kevin Altman<br />
@@ -179,20 +179,21 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     <tr>
       <td>
         <b>15</b>
-        <p>N/A</p>
+        <p>Mood Boards: Dawn, La'Shawna</p>
       </td>
       <td>
         <b>16</b>
-        <p>N/A</p>
+        <p>Mood Boards: Lisa</p>
       </td>
       <td>
         <b>17</b>
-        <p>N/A</p>
+        <p>Mood Boards: Cesar</p>
       </td>
       <td>
-        <b>18</b>
+        <p><b>18</b></p>
         <p>Ryland Herrick<br/>
         Zachery Moneypenny</p>
+        <p>Mood Boards: Clayton, Jonathan, Francisco</p>
       </td>
     </tr>
   </tbody>
