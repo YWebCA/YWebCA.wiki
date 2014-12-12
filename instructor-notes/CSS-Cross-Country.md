@@ -131,7 +131,7 @@ Note: the slash notation for `size/line-height` comes from typography. Saying a 
 
 The following patterns apply to `margin`, `padding`, `border-width`, `border-style`, and `border-color`:
 
-   property: 0 10px 0 10px;
+    property: 0 10px 0 10px;
     /* top right bottom left */
 
     property: solid dashed solid;
