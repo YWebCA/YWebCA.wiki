@@ -8,21 +8,13 @@ This is our portal to everything there is to know about our class!
 
 The pseudo-selector bounty has been claimed by Victoria and Erica.    
 
-### Site Visit: Hardin Design & Development
-
-* When: Thursday December 11th at 5pm
-* Where: 150 East Gilman Street Suite B-2200, Madison, WI 53703
-
 ### Holiday Vacation
 
 We will be on vacation for the two weeks of Christmas (22 December 2014 through 1 January 2015).
 
-## Today in Class (Week 6)
+## Today in Class (Week 7)
 
 ### Daily News
-
-* Kevin Altman of Adorable IO is here!
-* Today we will be talking about the awesome of mood boards. [Curriculum](https://github.com/adorableio/YWebCA/wiki/Curriculum) > [Career Preparedness](https://github.com/adorableio/YWebCA/wiki/Career-Preparedness) > [Portfolio Site](https://github.com/adorableio/YWebCA/wiki/portfolio) > [Mood Boards](https://github.com/adorableio/YWebCA/wiki/portfolio#mood-boards)
 
 ### Sprint objectives
 1. [Current contents of the lab thumb drives](https://github.com/adorableio/YWebCA/wiki/media)
@@ -57,3 +49,4 @@ We will be on vacation for the two weeks of Christmas (22 December 2014 through 
 * [Team Leaderboard](https://github.com/adorableio/YWebCA/wiki/Leaderboard)
 * [Instructor Corner](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner)
 * [Guide for Mentors](https://github.com/adorableio/YWebCA/wiki/Mentor-Guide)
+* [External Opportunities](https://github.com/adorableio/YWebCA/wiki/External-Opportunities)
