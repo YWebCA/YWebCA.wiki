@@ -54,6 +54,7 @@
 #### Screencasts
 
 * [Front-end Foundations: CSS Position](https://www.codeschool.com/screencasts/css-position)
+* [Soup to Bits with Front-End Foundations](https://www.codeschool.com/screencasts/soup-to-bits-front-end-foundations)
 
 ### Mozilla Developers Network
 
@@ -106,7 +107,6 @@
 ## Project
 
 * [Selective Selectors](https://github.com/adorableio/YWebCA/wiki/selective-selectors)
-* [Code School: Soup to Bits with Front-End Foundations](https://www.codeschool.com/screencasts/soup-to-bits-front-end-foundations)
 
 -----
 
