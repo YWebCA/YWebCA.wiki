@@ -9,6 +9,7 @@ At 3:12 the supplemental text reads *the second color definition for <strong>.do
 ## Refactoring
 
 **Refactor** is a word you're going to hear *a lot*. It means to restructure your code to make it
+
 1. Easier to understand
 2. More concise
 3. More efficient
