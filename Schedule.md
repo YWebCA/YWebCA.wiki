@@ -179,15 +179,15 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     <tr>
       <td>
         <b>15</b>
-        <p>Mood Boards: Dawn, La'Shawna</p>
+        <p>Mood Boards: Dawn, La'Shawna, Yeng, Briana, Katrina</p>
       </td>
       <td>
         <b>16</b>
-        <p>Mood Boards: Lisa</p>
+        <p>Mood Boards: Lisa, Erica, Carlos, Bryan</p>
       </td>
       <td>
         <b>17</b>
-        <p>Mood Boards: Cesar</p>
+        <p>Mood Boards: Cesar, Alice</p>
       </td>
       <td>
         <p><b>18</b></p>
