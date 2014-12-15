@@ -14,7 +14,13 @@ We will be on vacation for the two weeks of Christmas (22 December 2014 through 
 
 ## Today in Class (Week 7)
 
+* We are working on our mood boards for our portfolio sites as well as starting on wireframes.
+* We have three guest speakers this week.
+
 ### Daily News
+
+* Today's topic: **wireframing**!
+* Dawn, La'Shawna, Yeng, Briana, and Katrina are meeting with Annalise to discuss their mood boards.
 
 ### Sprint objectives
 1. [Current contents of the lab thumb drives](https://github.com/adorableio/YWebCA/wiki/media)
@@ -27,11 +33,28 @@ We will be on vacation for the two weeks of Christmas (22 December 2014 through 
         * Front-End Formations levels 3 through the end.
         * CSS Cross-Country
         * Journey into Mobile
+        * Fundamentals of Design
         * Screencasts
     * MDN articles
     * Other Articles
-3. Blog posts.
+3. [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) - [Command Line Crash Course](http://cli.learncodethehardway.org/book/)
+4. [Advanced Extras Module](https://github.com/adorableio/YWebCA/wiki/Advanced-Extras) - Assembling Sass
+5. Blog posts.
     * Annalise and Tonia would love to see your [blog entries](https://github.com/adorableio/YWebCA/wiki/Career-Blog) from previous weeks. Feel free to Flowdock or email them if you'd like to share.
+
+## Week 8
+
+* We have a two-week vacation!
+* We will be creating the HTML skeletons for our portfolio sites.
+
+## Week 9
+
+* We will be writing the CSS for our portfolio sites.
+* Thursday will be a work-in-progress demo day.
+
+## Week 10
+
+* Everyone starts JavaScript today!
 
 -----
 
