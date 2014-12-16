@@ -179,15 +179,17 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     <tr>
       <td>
         <p><b>15</b></p>
-        <p><i>Kelly Rauwerdink - Bendyworks</i></p>
-        <p>Mood Boards: Dawn, La'Shawna, Yeng, Briana, Katrina</p>
+        <p><i>Speaker: Kelly Rauwerdink - Bendyworks</i></p>
+        <p>Mood Boards: Dawn, La'Shawna, Yeng, Briana</p>
       </td>
       <td>
-        <b>16</b>
+        <p><b>16</b></p>
+        <p><i>Speaker: Megan Orear - 100state</i></p>
         <p>Mood Boards: Lisa, Erica, Carlos, Bryan</p>
       </td>
       <td>
-        <b>17</b>
+        <p><b>17</b></p>
+        <p><i>Speaker: Annette Jensen - Widen</i></p>
         <p>Mood Boards: Cesar, Alice</p>
       </td>
       <td>
@@ -199,6 +201,8 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     </tr>
   </tbody>
 </table>
+
+* Out-of-class mood board chats: Katrina
 
 ### January
 
@@ -245,7 +249,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>15</b>
-        <p>N/A</p>
+        <p><i>DEMO DAY</i></p>
       </td>
     </tr>
     <tr>
