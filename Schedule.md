@@ -178,7 +178,8 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     </tr>
     <tr>
       <td>
-        <b>15</b>
+        <p><b>15</b></p>
+        <p><i>Kelly Rauwerdink - Bendyworks</i></p>
         <p>Mood Boards: Dawn, La'Shawna, Yeng, Briana, Katrina</p>
       </td>
       <td>
