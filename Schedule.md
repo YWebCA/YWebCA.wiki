@@ -186,7 +186,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
         <p><b>16</b></p>
         <p><i>Speaker: Megan Orear - 100state</i></p>
         <p>Ryland Herrick</p>
-        <p>Mood Boards: Lisa, Erica, Carlos, Bryan</p>
+        <p>Mood Boards: Lisa, Erica, Carlos, Bryan, Elizabeth</p>
       </td>
       <td>
         <p><b>17</b></p>
