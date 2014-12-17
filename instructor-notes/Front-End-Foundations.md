@@ -443,6 +443,12 @@ A good rule of thumb for leading is to make sure your `line-height` is 120%-140%
         line-height: 1.2em;
     }
 
+We use a percentage here, instead of just saying "10pt," so that if a device's browser globally resizes all the type on a page, our whole layout scales proportionately.
+
+#### Visualize it
+
+![https://github.com/adorableio/YWebCA/wiki/images/typography.jpg](Whiteboard infographic showing typographic concepts)
+
 -----
 
 ## 5.8 Creating Web Forms
