@@ -6,21 +6,23 @@ This is our portal to everything there is to know about our class!
 
 ***Please remember that everything you need to know material-wise and everything you need to do project-wise is in the [curriculum](https://github.com/adorableio/YWebCA/wiki/Curriculum).***
 
-The pseudo-selector bounty has been claimed by Victoria and Erica.    
+The pseudo-selector bounty has been claimed by Victoria and Erica.
+
+We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather-Policy). Please let Tonia or Annalise know if you have any concerns.
 
 ### Holiday Vacation
 
 We will be on vacation for the two weeks of Christmas (22 December 2014 through 1 January 2015).
 
-## Today in Class (Week 7)
+## This Week in Class (Week 7)
 
 * We are working on our mood boards for our portfolio sites as well as starting on wireframes.
 * We have three guest speakers this week.
+* **POTLUCK ON THURSDAY**
 
 ### Daily News
 
-* Today's topic: **wireframing**!
-* Dawn, La'Shawna, Yeng, Briana, and Katrina are meeting with Annalise to discuss their mood boards.
+* Today's speaker: Annette Jensen from Widen
 
 ### Sprint objectives
 1. [Current contents of the lab thumb drives](https://github.com/adorableio/YWebCA/wiki/media)
@@ -41,10 +43,13 @@ We will be on vacation for the two weeks of Christmas (22 December 2014 through 
 4. [Advanced Extras Module](https://github.com/adorableio/YWebCA/wiki/Advanced-Extras) - Assembling Sass
 5. Blog posts.
     * Annalise and Tonia would love to see your [blog entries](https://github.com/adorableio/YWebCA/wiki/Career-Blog) from previous weeks. Feel free to Flowdock or email them if you'd like to share.
+6. Case management check-in with Tonia.
+7. YWebCA Class Evaluations.
+
+## Vacation &ndash; 2 Weeks
 
 ## Week 8
 
-* We have a two-week vacation!
 * We will be creating the HTML skeletons for our portfolio sites.
 
 ## Week 9
@@ -64,6 +69,7 @@ We will be on vacation for the two weeks of Christmas (22 December 2014 through 
 * [Code of conduct](https://github.com/adorableio/YWebCA/wiki/Code-of-Conduct)
 * [Class goals](https://github.com/adorableio/YWebCA/wiki/Class-Goals)
 * [Lab Information](https://github.com/adorableio/YWebCA/wiki/Lab-Information) and "rules"
+* [Extreme Weather Policy](https://github.com/adorableio/YWebCA/wiki/Weather-Policy)
 * [Team list and contact information](https://github.com/adorableio/YWebCA/wiki/Roster)
 * [Schedule](https://github.com/adorableio/YWebCA/wiki/Schedule)
 * [Demo Day guidelines](https://github.com/adorableio/YWebCA/wiki/Demo-Day)
