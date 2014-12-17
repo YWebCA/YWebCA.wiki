@@ -447,7 +447,7 @@ We use a percentage here, instead of just saying "10pt," so that if a device's b
 
 #### Visualize it
 
-![https://github.com/adorableio/YWebCA/wiki/images/typography.jpg](Whiteboard infographic showing typographic concepts)
+![Whiteboard infographic showing typographic concepts](https://github.com/adorableio/YWebCA/wiki/images/typography.jpg)
 
 -----
 
