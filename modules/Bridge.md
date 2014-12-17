@@ -13,6 +13,7 @@ This module takes a break from hard skills to focus on softer, tech-specific con
 * UI/UX and Behavior-Driven Development
 * Pair Programming
 * [The Command Line Crash Course](http://cli.learncodethehardway.org/book/)
+* Project management software
 
 ### Code School
 
