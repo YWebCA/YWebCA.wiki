@@ -49,6 +49,8 @@
 
 #### Journey into Mobile
 
+* Level 1: Foundations for Mobile&emsp;&bull;&emsp;[video](http://mobileweb.codeschool.com/levels/1)&emsp;&bull;&emsp;[instructor notes]()
+
 #### Fundamentals of Design
 
 #### Screencasts
