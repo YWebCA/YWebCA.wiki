@@ -156,13 +156,13 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       <td>
         <b>8</b>
         <p>
-            Kevin Altman - Adorable IO<br />
+            Kevin Altman - <a href="http://www.adorable.io">Adorable IO</a><br />
             Jim Remsik
         </p>
       </td>
       <td>
         <p><b>9</b></p>
-        <p><em>Speaker: David Le Claire - Madison Public Schools</em></p>
+        <p><i>Speaker: <a href="www.linkedin.com/pub/david-leclair/91/4b/454">David Le Claire</a> - <a href="https://www.madison.k12.wi.us/">Madison Public Schools</a></i></p>
         <p>
             Kevin Altman<br />
             Ryland Herrick
@@ -174,7 +174,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>11</b>
-        <p><em>SITE VISIT: Hardin Design & Development</em></p>
+        <p><i>SITE VISIT: <a href="http://www.hardindd.com/">Hardin Design & Development</a></i></p>
       </td>
     </tr>
     <tr>
@@ -185,19 +185,19 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <p><b>16</b></p>
-        <p><i>Speaker: Megan Orear - 100state</i></p>
+        <p><i>Speaker: Megan Orear - <a href="http://100state.com/">100state</a></i></p>
         <p>Ryland Herrick</p>
         <p>Mood Boards: Erica, Carlos, Bryan</p>
       </td>
       <td>
         <p><b>17</b></p>
-        <p><i>Speaker: Annette Jensen - Widen</i></p>
+        <p><i>Speaker: Annette Jensen - <a href="http://www.widen.com/">Widen Enterprises</a></i></p>
         <p>Mood Boards: Cesar, Alice</p>
       </td>
       <td>
         <p><b>18</b></p>
         <p><i>POTLUCK</i></p>
-        <p>Ryland Herrick<br/>
+        <p>Mark McEahern - <a href="http://www.adorable.io">Adorable IO</a><br/>
         Zachery Moneypenny</p>
         <p>Mood Boards: Clayton, Jonathan, Francisco, Lisa, Elizabeth</p>
       </td>
