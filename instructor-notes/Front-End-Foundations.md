@@ -438,8 +438,9 @@ A good rule of thumb for leading is to make sure your `line-height` is 120%-140%
 
 ##### A Pedantic Designer's Blank Canvas
 
+    html { font-size: 16px; }
     body {
-        font-size: 81.3%;    /* 10pt, relative to the browser's default size */
+        font-size: 81.3%;    /* 1em = 10pt, relative to the browser's default size */
         line-height: 1.2em;
     }
 
