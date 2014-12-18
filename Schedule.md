@@ -8,7 +8,7 @@
     * Guest speaker
     * Soft skills workshop
 * Sprint (take at least one break)
-* 1900-1915 &ndash; Yoga and snack breakd
+* 1900-1915 &ndash; Yoga and snack break
 * 1915 &ndash; Discussion
 * Demo (if there is one)
 * Sprint (take at least one break)
@@ -192,14 +192,14 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       <td>
         <p><b>17</b></p>
         <p><i>Speaker: Annette Jensen - Widen</i></p>
-        <p>Mood Boards: Cesar, Alice, Lisa, Elizabeth</p>
+        <p>Mood Boards: Cesar, Alice, Elizabeth</p>
       </td>
       <td>
         <p><b>18</b></p>
         <p><i>POTLUCK</i></p>
         <p>Ryland Herrick<br/>
         Zachery Moneypenny</p>
-        <p>Mood Boards: Clayton, Jonathan, Francisco</p>
+        <p>Mood Boards: Clayton, Jonathan, Francisco, Lisa</p>
       </td>
     </tr>
   </tbody>
