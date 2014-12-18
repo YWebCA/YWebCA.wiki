@@ -16,13 +16,11 @@ We will be on vacation for the two weeks of Christmas (22 December 2014 through 
 
 ## This Week in Class (Week 7)
 
-* We are working on our mood boards for our portfolio sites as well as starting on wireframes.
-* We have three guest speakers this week.
-* **POTLUCK ON THURSDAY**
+* We are working on our mood boards and wireframes for our portfolio sites. *Definitely get these finished before we're back from break.*
 
 ### Daily News
 
-* Today's speaker: Annette Jensen from Widen
+* **POTLUCK**
 
 ### Sprint objectives
 1. [Current contents of the lab thumb drives](https://github.com/adorableio/YWebCA/wiki/media)
