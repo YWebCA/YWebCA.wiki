@@ -75,5 +75,5 @@ We will be on vacation for the two weeks of Christmas (22 December 2014 through 
 * [Lab Thumbdrives](https://github.com/adorableio/YWebCA/wiki/media)
 * [Team Leaderboard](https://github.com/adorableio/YWebCA/wiki/Leaderboard)
 * [Instructor Corner](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner)
-* [Guide for Mentors](https://github.com/adorableio/YWebCA/wiki/Mentor-Guide)
+* [Guide for Speakers, Mentors, and Volunteers](https://github.com/adorableio/YWebCA/wiki/Industry-Outreach-Guide)
 * [External Opportunities](https://github.com/adorableio/YWebCA/wiki/External-Opportunities)
