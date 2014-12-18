@@ -192,14 +192,14 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       <td>
         <p><b>17</b></p>
         <p><i>Speaker: Annette Jensen - Widen</i></p>
-        <p>Mood Boards: Cesar, Alice, Elizabeth</p>
+        <p>Mood Boards: Cesar, Alice</p>
       </td>
       <td>
         <p><b>18</b></p>
         <p><i>POTLUCK</i></p>
         <p>Ryland Herrick<br/>
         Zachery Moneypenny</p>
-        <p>Mood Boards: Clayton, Jonathan, Francisco, Lisa</p>
+        <p>Mood Boards: Clayton, Jonathan, Francisco, Lisa, Elizabeth</p>
       </td>
     </tr>
   </tbody>
