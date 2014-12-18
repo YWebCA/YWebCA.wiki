@@ -21,6 +21,17 @@ We will be on vacation for the two weeks of Christmas (22 December 2014 through 
 ### Daily News
 
 * **POTLUCK**
+* Git preview.
+* Get your mood boards done and sent to me some time over break.
+    * If you're using Pinterest:
+        * Friend me on Facebook.
+        * Wait for me to respond to the request.
+        * On Pinterest, enter the board and click the ellipsis icon.
+        * Choose "send board". Choose Facebook. Change the drop-down selector so that you're sending the board to me via private message. Please don't post it on my timeline.
+    * If you're using Google Drive:
+        * Open the Google Drive web app.
+        * Right-click the folder your images are in and chose "sharing".
+        * Add me (annalise@adorable.io) to the whitelist.
 
 ### Sprint objectives
 1. [Current contents of the lab thumb drives](https://github.com/adorableio/YWebCA/wiki/media)
