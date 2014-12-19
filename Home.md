@@ -36,20 +36,24 @@ We will be on vacation for the two weeks of Christmas (22 December 2014 through 
 ### Sprint objectives
 1. [Current contents of the lab thumb drives](https://github.com/adorableio/YWebCA/wiki/media)
 2. [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS)
-    * Foundation readings
+    * [Foundation readings](https://github.com/adorableio/YWebCA/wiki/CSS#foundation)
         * The DOM
         * Typography &ndash; *optional*
-    * Code School
-        * Front-End Foundations levels 2 through the end.
-        * Front-End Formations levels 3 through the end.
-        * CSS Cross-Country
-        * Journey into Mobile
-        * Fundamentals of Design
-        * Screencasts
-    * MDN articles
-    * Other Articles
-3. [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) - [Command Line Crash Course](http://cli.learncodethehardway.org/book/)
-4. [Advanced Extras Module](https://github.com/adorableio/YWebCA/wiki/Advanced-Extras) - Assembling Sass
+    * [Code School](https://github.com/adorableio/YWebCA/wiki/CSS#code-school)
+        * [Front-End Foundations](https://github.com/adorableio/YWebCA/wiki/CSS#front-end-foundations) levels 2 through the end.
+        * [Front-End Formations](https://github.com/adorableio/YWebCA/wiki/CSS#front-end-formations) levels 3 through the end.
+        * [CSS Cross-Country](https://github.com/adorableio/YWebCA/wiki/CSS#css-cross-country)
+        * [Journey into Mobile](https://github.com/adorableio/YWebCA/wiki/CSS#journey-into-mobile)
+        * [Fundamentals of Design](https://github.com/adorableio/YWebCA/wiki/CSS#fundamentals-of-design)
+        * [Screencasts](https://github.com/adorableio/YWebCA/wiki/CSS#screencasts)
+    * [MDN articles](https://github.com/adorableio/YWebCA/wiki/CSS#mozilla-developers-network)
+    * [Other Articles](https://github.com/adorableio/YWebCA/wiki/CSS#other)
+3. [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge)
+    * [Command Line Crash Course](http://cli.learncodethehardway.org/book/)
+    * [Code School](https://github.com/adorableio/YWebCA/wiki/Bridge#code-school)
+        * [Git Real](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real)
+        * [Git Real 2](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real-2)
+        * [Mastering GitHub](https://github.com/adorableio/YWebCA/wiki/Bridge#mastering-github)
 5. Blog posts.
     * Annalise and Tonia would love to see your [blog entries](https://github.com/adorableio/YWebCA/wiki/Career-Blog) from previous weeks. Feel free to Flowdock or email them if you'd like to share.
 6. Case management check-in with Tonia.
@@ -57,18 +61,13 @@ We will be on vacation for the two weeks of Christmas (22 December 2014 through 
 
 ## Vacation &ndash; 2 Weeks
 
-## Week 8
+## Week 8 and On
 
-* We will be creating the HTML skeletons for our portfolio sites.
-
-## Week 9
-
-* We will be writing the CSS for our portfolio sites.
-* Thursday will be a work-in-progress demo day.
-
-## Week 10
-
-* Everyone starts JavaScript today!
+* Week 8 - Everyone: Command Line Crash Course.
+* Week 9 - Everyone: Git!
+* Week 10 - Git, HTML for our portfolio sites, and catching up.
+* Week 11 - GitHub, CSS for our portfolio sites, and catching up.
+* Week 12 - Everyone starts JavaScript.
 
 -----
 
