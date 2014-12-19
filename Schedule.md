@@ -179,33 +179,28 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     </tr>
     <tr>
       <td>
-        <p><b>15</b></p>
-        <p><i>Speaker: Kelly Rauwerdink - Bendyworks</i></p>
-        <p>Mood Boards: Dawn, La'Shawna, Yeng, Briana</p>
+        <b>15</b>
+        <i>Speaker: Kelly Rauwerdink - Bendyworks</i>
       </td>
       <td>
         <p><b>16</b></p>
         <p><i>Speaker: Megan Orear - <a href="http://100state.com/">100state</a></i></p>
         <p>Ryland Herrick</p>
-        <p>Mood Boards: Erica, Carlos, Bryan</p>
       </td>
       <td>
         <p><b>17</b></p>
         <p><i>Speaker: Annette Jensen - <a href="http://www.widen.com/">Widen Enterprises</a></i></p>
-        <p>Mood Boards: Cesar, Alice</p>
       </td>
       <td>
         <p><b>18</b></p>
         <p><i>POTLUCK</i></p>
         <p>Mark McEahern - <a href="http://www.adorable.io">Adorable IO</a><br/>
-        Zachery Moneypenny</p>
-        <p>Mood Boards: Clayton, Jonathan, Francisco, Lisa, Elizabeth</p>
       </td>
     </tr>
   </tbody>
 </table>
 
-* Out-of-class mood board chats: Katrina
+* Out-of-class mood board chats: Katrina, Clayton, Jonathan, Francisco, Lisa, Elizabeth, Briana, Valorie, Dakotah
 
 ### January
 
