@@ -28,7 +28,7 @@ TODO
 
 ### GitHub for Mac
 
-*See [Getting Started with GitHub](https://github.com/adorableio/YWebCA/wiki/gettings-started-with-github).*
+*See [Getting Started with GitHub](https://github.com/adorableio/YWebCA/wiki/getting-started-with-github).*
 
 ### [Sublime Text 2](http://www.sublimetext.com/2)
 
