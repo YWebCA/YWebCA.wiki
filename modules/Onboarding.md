@@ -1,6 +1,6 @@
-## Introduction
+# Introduction
 
-### General Information
+## General Information
 
 * [Circle Process](https://github.com/adorableio/YWebCA/wiki/resources/CircleProcesses.pdf)
 * [Code of Conduct](https://github.com/adorableio/YWebCA/wiki/Code-of-Conduct)
@@ -21,6 +21,14 @@ The browser we will be using to develop and test. We like Chrome because it is s
 In your dev-travels, you may find that you prefer Mozilla Firefox and Firebug (Firefox's dev tools plug-in), which is a completely valid opinion, but for this class we will be using Chrome so that everyone's on the same page.
 
 Since we're using Chrome, feel free to take advantage of [Chrome Sync](http://www.google.com/chrome/education/browser/signin.html) (or whatever they're calling it now) to sync your Chrome environment (that means open tabs, history, bookmarks, form autofill, etc.) to any computer by linking it to a Google account. If you don't want one of those, it's not required.
+
+### Google Drive
+
+TODO
+
+### GitHub for Mac
+
+*See [Getting Started with GitHub](https://github.com/adorableio/YWebCA/wiki/gettings-started-with-github).*
 
 ### [Sublime Text 2](http://www.sublimetext.com/2)
 
