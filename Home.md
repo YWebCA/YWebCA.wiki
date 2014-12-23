@@ -14,15 +14,10 @@ We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather
 
 We will be on vacation for the two weeks of Christmas (22 December 2014 through 1 January 2015).
 
-## This Week in Class (Week 7)
+## During Vacation...
 
-* We are working on our mood boards and wireframes for our portfolio sites. *Definitely get these finished before we're back from break.*
-
-### Daily News
-
-* **POTLUCK**
-* Git preview.
-* Get your mood boards done and sent to me some time over break.
+1. As promised, a walkthrough for [GitHub for Mac and cloning our YWebCA repository](https://github.com/adorableio/YWebCA/wiki/getting-started-with-github).
+2. Get your mood boards done and sent to me some time over break.
     * If you're using Pinterest:
         * Friend me on Facebook.
         * Wait for me to respond to the request.
@@ -32,34 +27,36 @@ We will be on vacation for the two weeks of Christmas (22 December 2014 through 
         * Open the Google Drive web app.
         * Right-click the folder your images are in and chose "sharing".
         * Add me (annalise@adorable.io) to the whitelist.
+3. Wireframe your portfolio site. Google up `website layout` or something similar to get some ideas.
+4. Don't forget to blog! Annalise and Tonia would love to see your [blog entries](https://github.com/adorableio/YWebCA/wiki/Career-Blog) from previous weeks. Feel free to Flowdock or email them if you'd like to share.
+5. Are you an extra credit person? Consider your proposals. Don't forget to log your hours.
+6. Check [the schedule](https://github.com/adorableio/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
 
-### Sprint objectives
-1. [Current contents of the lab thumb drives](https://github.com/adorableio/YWebCA/wiki/media)
-2. [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS)
-    * [Foundation readings](https://github.com/adorableio/YWebCA/wiki/CSS#foundation)
-        * The DOM
-        * Typography &ndash; *optional*
-    * [Code School](https://github.com/adorableio/YWebCA/wiki/CSS#code-school)
-        * [Front-End Foundations](https://github.com/adorableio/YWebCA/wiki/CSS#front-end-foundations) levels 2 through the end.
-        * [Front-End Formations](https://github.com/adorableio/YWebCA/wiki/CSS#front-end-formations) levels 3 through the end.
-        * [CSS Cross-Country](https://github.com/adorableio/YWebCA/wiki/CSS#css-cross-country)
-        * [Journey into Mobile](https://github.com/adorableio/YWebCA/wiki/CSS#journey-into-mobile)
-        * [Fundamentals of Design](https://github.com/adorableio/YWebCA/wiki/CSS#fundamentals-of-design)
-        * [Screencasts](https://github.com/adorableio/YWebCA/wiki/CSS#screencasts)
-    * [MDN articles](https://github.com/adorableio/YWebCA/wiki/CSS#mozilla-developers-network)
-    * [Other Articles](https://github.com/adorableio/YWebCA/wiki/CSS#other)
-3. [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge)
-    * [Command Line Crash Course](http://cli.learncodethehardway.org/book/)
-    * [Code School](https://github.com/adorableio/YWebCA/wiki/Bridge#code-school)
-        * [Git Real](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real)
-        * [Git Real 2](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real-2)
-        * [Mastering GitHub](https://github.com/adorableio/YWebCA/wiki/Bridge#mastering-github)
-5. Blog posts.
-    * Annalise and Tonia would love to see your [blog entries](https://github.com/adorableio/YWebCA/wiki/Career-Blog) from previous weeks. Feel free to Flowdock or email them if you'd like to share.
-6. Case management check-in with Tonia.
-7. YWebCA Class Evaluations.
 
-## Vacation &ndash; 2 Weeks
+### Want to catch up?
+
+Finish up the [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS):
+* [Foundation readings](https://github.com/adorableio/YWebCA/wiki/CSS#foundation)
+    * The DOM
+    * Typography &ndash; *optional*
+* [Code School](https://github.com/adorableio/YWebCA/wiki/CSS#code-school)
+    * [Front-End Foundations](https://github.com/adorableio/YWebCA/wiki/CSS#front-end-foundations) levels 2 through the end.
+    * [Front-End Formations](https://github.com/adorableio/YWebCA/wiki/CSS#front-end-formations) levels 3 through the end.
+    * [CSS Cross-Country](https://github.com/adorableio/YWebCA/wiki/CSS#css-cross-country)
+    * [Journey into Mobile](https://github.com/adorableio/YWebCA/wiki/CSS#journey-into-mobile)
+    * [Fundamentals of Design](https://github.com/adorableio/YWebCA/wiki/CSS#fundamentals-of-design)
+    * [Screencasts](https://github.com/adorableio/YWebCA/wiki/CSS#screencasts)
+* [MDN articles](https://github.com/adorableio/YWebCA/wiki/CSS#mozilla-developers-network)
+* [Other Articles](https://github.com/adorableio/YWebCA/wiki/CSS#other)
+
+### Want to get ahead?
+
+Start in on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge):
+* [Command Line Crash Course](http://cli.learncodethehardway.org/book/)
+* [Code School](https://github.com/adorableio/YWebCA/wiki/Bridge#code-school)
+    * [Git Real](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real)
+    * [Git Real 2](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real-2)
+    * [Mastering GitHub](https://github.com/adorableio/YWebCA/wiki/Bridge#mastering-github)
 
 ## Week 8 and On
 
