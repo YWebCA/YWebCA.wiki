@@ -266,7 +266,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>22</b>
-        <p>Gregory St. Fort - [Let's Keep Building](http://www.letskeepbuilding.com)</p>
+        <p>Gregory St. Fort - <a href="http://www.letskeepbuilding.com">Let's Keep Building</a></p>
       </td>
     </tr>
     <tr>
