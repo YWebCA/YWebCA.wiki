@@ -8,8 +8,13 @@ This is our portal to everything there is to know about our class!
 
 The pseudo-selector bounty has been claimed by Victoria and Erica.
 
+### SEVERE WEATHER SITUATION
+
 We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather-Policy). Please let Tonia or Annalise know if you have any concerns.
 
+***CLASS IS CANCELED WEDNESDAY due to windchill. Whether or not extra credit class is available is TBD.***
+
+-----
 
 ## Week 8 (5 - 8 January 2015)
 
