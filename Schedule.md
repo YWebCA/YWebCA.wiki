@@ -3,15 +3,16 @@
 * <1700 &ndash; Social time
 * 1700-1730 &ndash; Work time
 * 1730-1745 &ndash; Standup
-* 1745 &ndash; Special activity (if there is one)
+* 1745-1900 &ndash; Activity One
     * Lecture
     * Guest speaker
     * Soft skills workshop
-* Sprint (take at least one break)
+    * Default: Sprint
 * 1900-1915 &ndash; Yoga and snack break
 * 1915 &ndash; Discussion
-* Demo (if there is one)
-* Sprint (take at least one break)
+* 1930-2045 &ndash; Activity Two
+    * Demo / Teach the Class Something
+    * Default: Sprint
 * 2045 &ndash; Wrapup standup
 
 ## Lab Diary
@@ -266,7 +267,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>22</b>
-        <p>Gregory St. Fort - <a href="http://www.letskeepbuilding.com">Let's Keep Building</a></p>
+        <p><i>Speaker: Gregory St. Fort - <a href="http://www.letskeepbuilding.com">Let's Keep Building</a></i></p>
       </td>
     </tr>
     <tr>
