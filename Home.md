@@ -52,7 +52,7 @@ We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather
     * [Git Real 2](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real-2)
     * [Mastering GitHub](https://github.com/adorableio/YWebCA/wiki/Bridge#mastering-github)
 3. Put your portfolio site on the YWebCA repo
-4. Start on JavaScript of take a detour to learn Sass.
+4. Start on JavaScript or take a detour to learn Sass.
 
 ## Week 9 and On
 
