@@ -225,9 +225,8 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
         <p>N/A</p>
       </td>
       <td>
-        <p><b>7</b></p>
+        <b>7</b>
         <p><i>CLASS CANCELED</i></p>
-        <p><i><del>Speaker: Bob Samuels - Widen Enterprises</del></i></p>
       </td>
       <td>
         <b>8</b>
@@ -277,7 +276,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>27</b>
-        <p>N/A</p>
+        <p><i>Speaker: Bob Samuels - Widen Enterprises</i></p>
       </td>
       <td>
         <b>28</b>
