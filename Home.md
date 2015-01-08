@@ -12,7 +12,7 @@ The pseudo-selector bounty has been claimed by Victoria and Erica.
 
 We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather-Policy). Please let Tonia or Annalise know if you have any concerns.
 
-***CLASS IS CANCELED WEDNESDAY due to windchill. Whether or not extra credit class is available is TBD.***
+***CLASS IS OPTIONAL THURSDAY due to blowing snow and windchill.***
 
 -----
 
