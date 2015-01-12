@@ -220,7 +220,47 @@ All of the possible poses for a character or objects in a room are arranged on s
 
 CSS animation and the 3D stuff we normally think of as animation functions in much the same way, but all those incremental changes are calculated by the computer with a method called interpolation. In linear interpolation the animation between the beginning and end states is even from beginning to end. When we talk about "easing," we are talking about changing the timing function from linear to something else, which affects the timing of the transition and thus the character of the animation.
 
-Check out [easings.net](http://easings.net) for a cool timing function cheat sheet. *Note: site is currently down. See Annalise for a local demo.*
+Check out [easings.net](http://easings.net) for a cool timing function cheat sheet.
+
+-----
+
+## Placeholder URLs
+
+In this lesson and elsewhere you may have seen something like this:
+
+    <a href="#">Some link text.</a>
+
+What's with that `href="#"` thing? The short answer is it's a placeholder for a URL.
+
+And here's the long answer.
+
+As you should remember, a link is an anchor element that has an `href` attribute. So, in the event that we want to create a link but don't know the URL yet (perhaps because we haven't yet written the page), we need to give our anchor an `href` attribute of some kind. `href=""` is not a valid value and won't actually turn our anchor into a link. So the common standin is just a hash (`#`).
+
+So why a hash? Well, where have we seen hashes before? Suppose the HTML:
+
+    <div id="wrapper"> ... </div>
+
+To select it with CSS would look like:
+
+    #wrapper { ... }
+
+And we know that in the DOM that element's "full name" is `div#wrapper`.
+
+So there are some hashes. Big deal. But also remember that we can link to any id on a page. If our wrapper element is in the page `home.html` on the server `example.com`, we can link to it like so:
+
+    <a href="http://www.example.com/home.html#wrapper">link to wrapper element</a>
+
+We use the hash notation to denote an id somewhere in the page we're requesting.
+
+Can you guess where this link goes?
+
+    <a href="http://www.example.com/home.html#">mystery link</a>
+
+Because there is no id specified, it goes to the top of the `home.html` page!
+
+To take it one step further, let's turn that absolute path into a relative one. If we're creating a link to the `div#wrapper` element on the same page we're already on, we can use the relative path `href="#wrapper"`. And if we're just linking to the top of the page, we can use `href="#"`. And that is why a URL of hash is a popular placeholder for links.
+
+(If you were to actually click it, it would just take you to the top of the page.)
 
 -----
 
