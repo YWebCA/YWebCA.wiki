@@ -40,6 +40,8 @@ We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather
 
 ### Today's Content
 
+[A new article in the instructor notes for CSS Cross-Country.](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#placeholder-urls)
+
 [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) &ndash; [Command Line Crash Course](http://cli.learncodethehardway.org/book/) &ndash; List directory (`ls`) and on.
 
 ### Sprint Objectives
