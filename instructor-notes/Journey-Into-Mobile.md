@@ -94,3 +94,47 @@ Another great undo button is `position: static`, which is the default positionin
 The question is worded poorly. They mean the width at which the logo and nav stack.
 
 (Try 720px.)
+
+-----
+
+## Level 5: Responsive Media
+
+### Polyfill and Prefixing
+
+By now you may have run into properties like `-moz-transform` and `-webkit-min-device-pixel-ratio`. What's up with this stuff?
+
+The CSS specification is a living document. As we've talked about before, there are new features being added to the spec all the time, and as those features move through experimental phases and into the standard, they are slowly adopted by the different browsers. Look at [the caniuse.com entry for media querying with `min-resolution` and `max-resolution`](http://caniuse.com/#feat=css-media-resolution). We can see that it's only partially supported, and that's even with the current versions of browsers. Even if you plan for all of your users to have Chrome or Firefox, what if they have an older version that does support the features you want to use?
+
+Polyfill in CSS is an attempt to make your code more cross-browser compatible and backwards-compatible in the event that your users have older versions of browsers or browsers that are slow about adopting features.
+
+Remy Sharp seems to have coined the term: "A polyfill, or polyfiller, is a piece of code (or plugin) that provides the technology that you, the developer, expect the browser to provide natively." He also sites a couple of his peers:
+
+Alex Sexton defines polyfill as "a form of Regressive Enhancement." If "progressive enhancement" is when you add something to make something new better, and "graceful degradation" is when you design something to break in a way that doesn't feel broken (for example, if you're buttons still look good even if the rollover animation doesn't work), then "regressive enhancement" sounds right for what we're doing.
+
+Paul Irish defines polyfill as "a shim that mimics a future API providing fallback functionality to older browsers." (A shim, in woodworking or typesetting, is a sliver of material used to fill a small gap. Makes sense.)
+
+There are tons and tons of JavaScript plugins meant to help you out of all sorts of jams. But the most common, easiest, quickest, and safest way to get newer features to work in older browsers is by prefixing. By using proprietary prefixes, you are essentially telling older browsers to use their vendor-specific, experimental implementations of features that are now being more widely adopted&mdash;at least widely enough that you feel confident in using them. Thus, you might also hear these called "vendor prefixes".
+
+And here's what they would look like used with the `transition` property:
+
+    selector {
+        -webkit-transition: ...
+           -moz-transition: ...
+            -ms-transition: ...
+             -o-transition: ...
+                transition: ...
+    }
+
+It's really common to see them indented this way for readability.
+
+Now here are some pitfalls:
+
+1. Not all vendor prefixes exist for the properties you're looking for. You have to look each one up individually.
+2. Some of the vendor-specific properties and values are entirely different from each other (e.g. `display: flex` or `opacity`).
+3. You have to keep all this stuff up to date every time a new browser releases or you decide to stop supporting a version.
+
+So what can you do? Fortunately, there are tools to help you out with your prefixing nightmares, too. [CSS-Tricks has a wonderful article on vendor prefixes](http://css-tricks.com/how-to-deal-with-vendor-prefixes/) which you should refer to when the time comes to make your project production-ready.
+
+**So an important note: this is not something to worry about while you're actively developing your site. This is something to do when you're *done*.**
+
+That is, unless something isn't rendering properly in your test browser. If you're testing with Chrome and, in the developer tools, you see a yellow warning triangle next to a property, that means that property doesn't exist or is unsupported, so it won't render. `-webkit-` vendor prefixes might help get your fancy new feature working.
