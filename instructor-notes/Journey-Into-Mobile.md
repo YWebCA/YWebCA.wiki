@@ -2,6 +2,12 @@
 
 ## Level 1: Foundations for Mobile
 
+### The Universal Web
+
+What does that mean? The <b>universal web</b> is thinking of content on the World Wide Web completely agnostic of the device used to access it. From a design standpoint, this means that we should have a particular device in mind when we design our content, layout, and styles.
+
+-----
+
 ### Oh noes, maths!
 
 Before you whine and gnash your teeth about having to do math to be a designer, take a peek at [pxtoem.com](http://www.pxtoem.com). It takes care of most of those common conversions for you.
@@ -30,6 +36,8 @@ Whichever way you think if it, CSS media queries are an if-then situation. *If* 
 
 means that *if* we're dealing with a screen (and not `print`, etc.) **and** *if* our width is 320px or less, *only then* will the CSS inside be rendered.
 
+We usually put media queries at the bottom of our CSS files because we want the media-specific styles to override the general styles that are cascading from above.
+
 -----
 
 ### Errata
@@ -49,6 +57,8 @@ The instructor makes this mistake again at 9:40.
 You may have noticed that media queries have added a new structural syntax to our CSS: nesting. The query looks like any old selector, followed by curly braces and with stuff inside. But that stuff inside isn't declarations, it's *whole rules*.
 
 Now we can't normally do that in CSS, so don't start nesting things elsewhere. However, nesting *is* a feature of most CSS pre-processors, such as Sass. So if you really like that idea, take a look at Sass. CSS pre-processors are very popular among web developers (designers, not so much).
+
+-----
 
 ### Property value `inherit`
 
