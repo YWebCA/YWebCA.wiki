@@ -32,7 +32,7 @@ Query as in "media query" is also a sort of non-English definition. You can thin
 
 Whichever way you think if it, CSS media queries are an if-then situation. *If* these conditions are in play, *then* we do this CSS. If not, then we don't.
 
-	@media screen and (max-width: 320px) { ... }
+    @media screen and (max-width: 320px) { ... }
 
 means that *if* we're dealing with a screen (and not `print`, etc.) **and** *if* our width is 320px or less, *only then* will the CSS inside be rendered.
 
@@ -66,16 +66,16 @@ A lot of CSS properties will accept the value of `inherit`. Why? What does it do
 
 HTML
 
-	<section class="parent">
-		<article class="child">
-			...
-		</article>
-	</section>
+    <section class="parent">
+        <article class="child">
+            ...
+        </article>
+    </section>
 
 CSS
 
-	section.parent { width: 50%; }
-	article.child  {}
+    section.parent { width: 50%; }
+    article.child  {}
 
 If you don't give `article.child` a width, it will take up as much room as it can: all of the parent's width, which is 50% of its parent's (the grandparent's) width.
 

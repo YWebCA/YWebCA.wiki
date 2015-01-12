@@ -243,7 +243,8 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
         <p>Scott Hasse - <a href="http://flexion.us">Flexion</a></p>
       </td>
       <td>
-        <b>14</b>
+        <p><b>14</b></p>
+        <p><i>Speaker: Jess Jones</i></p>
         <p>TCS: N/A</p>
       </td>
       <td>
