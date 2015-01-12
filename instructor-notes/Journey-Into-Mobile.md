@@ -48,7 +48,7 @@ As you remember, to clear a float is to make following elements not wrap around 
 
 In this example, the instructor wants the elements in question to not float at all but to occupy their default (static) positions.
 
-The instructor makes this mistake again at 9:40.
+The instructor makes this mistake again at 9:40 as well as in future levels.
 
 -----
 
@@ -84,3 +84,13 @@ Say, later on, you do give `article.child` a width but in your mobile site, you 
 By default, a lot of properties of a lot of elements inherit their values from their parents, so if you want them to act in a default way, you can tell them to `inherit` to undo styles that have been done. Another keyword that may help you undo messy CSS or avoid math and magic numbers is `auto`. Check the MDN to see which properties accept which value and what effects they have.
 
 Another great undo button is `position: static`, which is the default positioning of all elements, and actually isn't considered a position at all (absolutely positioned children will ignore it).
+
+-----
+
+## Level 4: Responsive Adventures
+
+### Challenge 5
+
+The question is worded poorly. They mean the width at which the logo and nav stack.
+
+(Try 720px.)
