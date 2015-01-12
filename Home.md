@@ -44,6 +44,10 @@ We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather
 
 [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) &ndash; [Command Line Crash Course](http://cli.learncodethehardway.org/book/) &ndash; List directory (`ls`) and on.
 
+#### Nice to Know
+
+There are new [instructor notes for Journey Into Mobile level 3](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile#level-3-adaptive-adventures).
+
 ### Sprint Objectives
 
 1. Be caught up on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) [Command Line Crash Course](http://cli.learncodethehardway.org/book/) so that we can continue. We have finished the change directory (`cd`) section.

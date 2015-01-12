@@ -51,7 +51,7 @@
 
 * Level 1: Foundations for Mobile&emsp;&bull;&emsp;[video](http://mobileweb.codeschool.com/levels/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile#Level-1-Foundations-for-Mobile)
 * Level 2: Fluid Layouts&emsp;&bull;&emsp;[video](http://mobileweb.codeschool.com/levels/2)&emsp;&bull;&emsp;<del>instructor notes</del>
-* Level 3: Adaptive Adventures&emsp;&bull;&emsp;[video](http://mobileweb.codeschool.com/levels/3)
+* Level 3: Adaptive Adventures&emsp;&bull;&emsp;[video](http://mobileweb.codeschool.com/levels/3)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile#level-3-adaptive-adventures)
 
 #### Fundamentals of Design
 
