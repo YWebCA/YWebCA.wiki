@@ -48,7 +48,7 @@ Extra curricular project: Overdrive band site design and implementation.
 
 #### Nice to Know
 
-There are new [instructor notes for Journey Into Mobile level 3](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile#level-3-adaptive-adventures).
+There are new instructor notes for Journey Into Mobile [levels 3](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile#level-3-adaptive-adventures), [4](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile#level-4-responsive-adventures), and [5](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile#level-5-responsive-media).
 
 ### Sprint Objectives
 
