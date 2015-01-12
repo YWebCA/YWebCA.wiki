@@ -230,7 +230,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>8</b>
-        <p>N/A</p>
+        <p><i>CLASS CANCELED</i></p>
       </td>
     </tr>
     <tr>
@@ -240,7 +240,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>13</b>
-        <p>N/A</p>
+        <p>Scott Hasse - <a href="http://flexion.us">Flexion</a></p>
       </td>
       <td>
         <b>14</b>
@@ -248,7 +248,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>15</b>
-        <p><i>DEMO DAY</i></p>
+        <p>N/A</p>
       </td>
     </tr>
     <tr>
@@ -261,7 +261,8 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
         <p>N/A</p>
       </td>
       <td>
-        <b>21</b>
+        <p><b>21</b></p>
+        <p><i>DEMO DAY</i></p>
         <p>TCS: N/A</p>
       </td>
       <td>
@@ -354,6 +355,10 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       <td>
         <b>19</b>
         <p>N/A</p>
+      </td>
+      <td>
+        <b>20</b>
+        <p><i>#Hypebrrnation</i></p>
       </td>
     </tr>
     <tr>

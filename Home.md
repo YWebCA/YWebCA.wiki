@@ -12,27 +12,46 @@ The pseudo-selector bounty has been claimed by Victoria and Erica.
 
 We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather-Policy). Please let Tonia or Annalise know if you have any concerns.
 
-***CLASS IS OPTIONAL THURSDAY due to blowing snow and windchill.***
-
 -----
 
-## Week 8 (5 - 8 January 2015)
+## Week 9 (12 - 15 January 2015)
 
-1. Start in on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge):
-    * [Command Line Crash Course](http://cli.learncodethehardway.org/book/)
+### What's Due?
+
+* Alice - Mood board
+* Ambrea - Mood board, extra credit proposal or check-in
+* Bryan - Mood board
+* Byron - Mood board, extra credit proposal or check-in
+* Carlos - Mood board
+* Cesar - Mood board
+* Clayton - Mood board
+* Dakotah - Mood board, extra credit proposal or check-in
+* Dawn - Mood board
+* Elizabeth - Mood board, extra credit proposal or check-in
+* Erica - #Hypebrrnation talk
+* Francisco - Mood board, extra credit hours log, #Hypebrrnation talk
+* Jonathan - Mood board, extracurricular hours log, extra credit proposal or check-in
+* Katrina - extra credit proposal or check-in
+* La'Shawna - Mood board
+* Mashanti - Mood board
+* Valorie - Mood board, extra credit proposal or check-in
+* Victoria - Mood board, extra credit proposal or check-in
+* Yeng - Mood board, #Hypebrrnation talk, extra credit proposal or check-in
+
+### Today's Content
+
+[Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) &ndash; [Command Line Crash Course](http://cli.learncodethehardway.org/book/) &ndash; List directory (`ls`) and on.
+
+### Sprint Objectives
+
+1. Be caught up on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) [Command Line Crash Course](http://cli.learncodethehardway.org/book/) so that we can continue. We have finished the change directory (`cd`) section.
 2. Portfolio Sites
-    * Get your mood boards done and sent to me.
-        * If you're using Pinterest:
-            * Friend me on Facebook.
-            * Wait for me to respond to the request.
-            * On Pinterest, enter the board and click the ellipsis icon.
-            * Choose "send board". Choose Facebook. Change the drop-down selector so that you're sending the board to me via private message. Please don't post it on my timeline.
-        * If you're using Google Drive:
-            * Open the Google Drive web app.
-            * Right-click the folder your images are in and chose "sharing".
-            * Add me (annalise@adorable.io) to the whitelist.
-    * HTML skeleton **DUE BY THE END OF THE WEEK**
-3. Catch up: finish the [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS):
+    * Your mood boards should be done and sent to me. If this does not happen this week, you will not get credit for doing it.
+    * Wireframes should be done.
+    * HTML skeletons should be finished by Tuesday.
+    * Get started on your CSS.
+    * **Demo Day is Wednesday 21 January 2015.**
+3. Finish the [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS):
     * [Foundation readings](https://github.com/adorableio/YWebCA/wiki/CSS#foundation)
         * The DOM
         * Typography &ndash; *optional*
@@ -46,8 +65,18 @@ We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather
     * [MDN articles](https://github.com/adorableio/YWebCA/wiki/CSS#mozilla-developers-network)
     * [Other Articles](https://github.com/adorableio/YWebCA/wiki/CSS#other)
 4. Don't forget to blog! Annalise and Tonia would love to see your [blog entries](https://github.com/adorableio/YWebCA/wiki/Career-Blog) from previous weeks. Feel free to Flowdock or email them if you'd like to share.
-5. Are you an extra credit person? Consider your proposals. Don't forget to log your hours.
+5. Extra credit. Those who want it need to get me their proposals or at least check in weekly. Those who are already working on projects need to get me their hour logs.
 6. Check [the schedule](https://github.com/adorableio/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
+7. #Hypebrrnation preparations
+    * Friday 20 February 2015
+    * Speaker guidelines
+        * 10-15 minutes. Short is fine, but don't go over.
+        * Talking points:
+            * Your before-YWeb story
+            * Challenges
+            * What you've learned
+            * Your hopes and dreams
+    * Everyone is welcome to come. Be prepared to be asked questions similar to the speakers. How did you get into YWeb and why? What's your takeaway?
 
 ### Want to get ahead?
 
@@ -59,13 +88,13 @@ We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather
 3. Put your portfolio site on the YWebCA repo
 4. Start on JavaScript or take a detour to learn Sass.
 
-## Week 9 and On
+## Week 10 and On
 
-* Week 9
+* Week 10
     * Everyone: Git!
     * CSS for our portfolio sites
     * Catching up on CSS
-* Week 10 - More Git?
+* Week 11 - More Git?
 * Week ? - Everyone starts JavaScript.
 
 -----
