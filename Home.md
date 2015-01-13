@@ -82,7 +82,6 @@ We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather
     </tr>
     <tr>
         <th>Katrina</th>
-        <td>extra credit proposal or check-in</td>
         <td>#Hypebrrnation talk</td>
     </tr>
     <tr>
