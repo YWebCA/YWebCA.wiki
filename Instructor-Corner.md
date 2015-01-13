@@ -30,3 +30,25 @@ So let's make our class (and the world!) a better place. Here are some dialog st
 This might seem daunting. It's a lot of responsibility! But I practice what I preach (I agreed to the code of conduct, too) and I promise that I'm eager to hear your feedback so we can make the class work for everyone.
 
 *Annalise Haynes<br/>29 October 2014*
+
+-----
+
+## January
+
+### Week 9
+
+#### On Unicorns
+
+The other day we were talking about the difference between a "web developer" and a "web designer" and the subject of UI/UX and unicorns came up.
+
+A "unicorn" isn't an actual position (except in companies where you get to make up your title), but it's a slangy term for someone who can "do it all." So a "design unicorn" can also code. And a "UX unicorn" is someone who can implement their ideas in code (or at least tweak things) and also make production art for interfaces. So not all UX people are unicorns, because not all UX people are in the trenches, per se&mdash;they might be more visionaries and only work on mockups. And not all unicorns are UI/UX people--sometimes they're just overworked "devsigners" who do both full-stack work and artwork, whatever needs doing.
+
+We first started calling these people unicorns because there's this perennial situation where a company or department who doesn't know a enough about the IT field wants to hire one person to do the work of two or more people; and, finding a coder who can draw or an artist who can code is about as easy as finding a wild unicorn.
+
+Nowadays, people have actually, *purposely* cultivated themselves to *be* unicorns, so it's way more common to find someone who dabbles in both fields. And it's also more common to actually *advertise* yourself as a unicorn if you do more than just one or the other&mdash;hacking or art. I do, on my LinkedIn page.
+
+At the end of the day, all developers are designers in a way&mdash;software designers. But that doesn't mean it says so in your job title.
+
+Yeah, it's confusing. Sorry.
+
+*Annalise Haynes<br />13 January 2015*
