@@ -18,45 +18,118 @@ We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather
 
 ### What's Due?
 
-* Alice - Mood board
-* Ambrea - Mood board, extra credit proposal or check-in
-* Bryan - Mood board
-* Byron - Mood board, extra credit proposal or check-in
-* Carlos - Mood board
-* Cesar - Mood board
-* Clayton - Mood board
-* Dakotah - Mood board, extra credit proposal or check-in
-* Dawn - Mood board
-* Elizabeth - Mood board, extra credit proposal or check-in
-* Erica - #Hypebrrnation talk
-* Francisco - Mood board, extra credit hours log, #Hypebrrnation talk
-* Jonathan - Mood board, extracurricular hours log, extra credit proposal or check-in
-* Katrina - extra credit proposal or check-in
-* La'Shawna - Mood board
-* Mashanti - Mood board
-* Valorie - Mood board, extra credit proposal or check-in
-* Victoria - Mood board, extra credit proposal or check-in
-* Yeng - Mood board, #Hypebrrnation talk, extra credit proposal or check-in
+<table>
+    <tr>
+        <th>Alice</th>
+        <td>:)</td>
+    </tr>
+    <tr>
+        <th>Ambrea</th>
+        <td>Mood board</td>
+        <td>extra credit proposal or check-in</td>
+        <td>TCS make-up</td>
+    </tr>
+    <tr>
+        <th>Bryan</th>
+        <td>Mood board</td>
+    </tr>
+    <tr>
+        <th>Byron</th>
+        <td>Mood board</td>
+        <td>extra credit proposal or check-in</td>
+        <td>#Hypebrrnation talk</td>
+    </tr>
+    <tr>
+        <th>Carlos</th>
+        <td>Mood board</td>
+    </tr>
+    <tr>
+        <th>Cesar</th>
+        <td>:)</td>
+    </tr>
+    <tr>
+        <th>Clayton</th>
+        <td>:)</td>
+    </tr>
+    <tr>
+        <th>Dakotah</th>
+        <td>Mood board</td>
+        <td>extra credit proposal or check-in</td>
+    </tr>
+    <tr>
+        <th>Dawn</th>
+        <td>#Hypebrrnation talk</td>
+    </tr>
+    <tr>
+        <th>Elizabeth</th>
+        <td>Mood board</td>
+        <td>extra credit proposal or check-in</td>
+        <td>#Hypebrrnation talk</td>
+    </tr>
+    <tr>
+        <th>Erica</th>
+        <td>#Hypebrrnation talk</td>
+    </tr>
+    <tr>
+        <th>Francisco</th>
+        <td>Extra credit hours log</td>
+        <td>#Hypebrrnation talk</td>
+    </tr>
+    <tr>
+        <th>Jonathan</th>
+        <td>Extracurricular hours log</td>
+        <td>extra credit proposal or check-in</td>
+    </tr>
+    <tr>
+        <th>Katrina</th>
+        <td>extra credit proposal or check-in</td>
+        <td>#Hypebrrnation talk</td>
+    </tr>
+    <tr>
+        <th>La'Shawna</th>
+        <td>#Hypebrrnation talk</td>
+    </tr>
+    <tr>
+        <th>Mashanti</th>
+        <td>Mood board</td>
+    </tr>
+        <th>Valorie</th>
+        <td>Mood board</td>
+        <td>extra credit proposal or check-in</td>
+    </tr>
+    <tr>
+        <th>Victoria</th>
+        <td>Mood board</td>
+        <td>extra credit proposal or check-in</td>
+    </tr>
+    <tr>
+        <th>Yeng</th>
+        <td>#Hypebrrnation talk</td>
+        <td>extra credit proposal or check-in</td>
+    </tr>
+</table>
 
 ### Today's Content
 
-[A new article in the instructor notes for CSS Cross-Country.](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#placeholder-urls)
+Ryland is here!
 
-Extra curricular project: Overdrive band site design and implementation.
+Scott Hasse is visiting from Flexion. He's not giving his talk today, just scoping us out, so be nice! ;)
 
-[Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) &ndash; [Command Line Crash Course](http://cli.learncodethehardway.org/book/) &ndash; List directory (`ls`) and on.
+[Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) &ndash; [Command Line Crash Course](http://cli.learncodethehardway.org/book/) &ndash; Remove directory (`rmdir`) and on.
 
 #### Nice to Know
+
+[A new article in the instructor notes for CSS Cross-Country.](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#placeholder-urls)
 
 There are new instructor notes for Journey Into Mobile [levels 3](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile#level-3-adaptive-adventures), [4](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile#level-4-responsive-adventures), and [5](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile#level-5-responsive-media).
 
 ### Sprint Objectives
 
-1. Be caught up on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) [Command Line Crash Course](http://cli.learncodethehardway.org/book/) so that we can continue. We have finished the change directory (`cd`) section.
+1. Be caught up on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) [Command Line Crash Course](http://cli.learncodethehardway.org/book/) so that we can continue. We have finished the list directory (`ls`) section.
 2. Portfolio Sites
     * Your mood boards should be done and sent to me. If this does not happen this week, you will not get credit for doing it.
     * Wireframes should be done.
-    * HTML skeletons should be finished by Tuesday.
+    * HTML skeletons should be finished this week.
     * Get started on your CSS.
     * **Demo Day is Wednesday 21 January 2015.**
 3. Finish the [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS):
@@ -79,11 +152,7 @@ There are new instructor notes for Journey Into Mobile [levels 3](https://github
     * Friday 20 February 2015
     * Speaker guidelines
         * 10-15 minutes. Short is fine, but don't go over.
-        * Talking points:
-            * Your before-YWeb story
-            * Challenges
-            * What you've learned
-            * Your hopes and dreams
+        * See [Francisco's big list of talking points](https://docs.google.com/document/d/1k31E9pmowtTygafitUnrqsutJLovgZdreKrGix6hjvI/edit) for ideas.
     * Everyone is welcome to come. Be prepared to be asked questions similar to the speakers. How did you get into YWeb and why? What's your takeaway?
 
 ### Want to get ahead?
@@ -105,9 +174,54 @@ There are new instructor notes for Journey Into Mobile [levels 3](https://github
 * Week 11 - More Git?
 * Week ? - Everyone starts JavaScript.
 
+## Extra Projects
+
+<table>
+    <thead>
+        <thead>
+            <th>Student</th>
+            <th>Project</th>
+            <th>Status</th>
+        </thead>
+    </thead>
+    <tbody>
+        <tr>
+            <th>Francisco</th>
+            <td><a href="https://github.com/adorableio/YWebCA/tree/master/sandbox/francisco-escape">Escape game</a></td>
+            <td>On hold</td>
+        </tr>
+        <tr>
+            <th>Francisco</th>
+            <td>Dice roller app</td>
+            <td>In development/sandboxing</td>
+        </tr>
+        <tr>
+            <th>Katrina</th>
+            <td>Overdrive band web page</td>
+            <td>Planning</td>
+        </tr>
+    </tbody>
+</table>
+
 -----
 
-## The Etewaffle - [Everything That Ever Was Available Forever](http://www.wired.com/2010/12/ff_angrynerd_geekculture/all/)...Waffle
+## Current state of the Class Betterment Project
+
+The other day we identified a number of things that we could do to improve the class experience. Here they are in order of greatest impact or importance.
+
+1. Child care during class
+2. Access to a printer in the classroom
+3. More volunteers in class every day
+4. Better Internet
+5. Internet at home
+6. Social outings outside of class time
+7. Scheduled Google Hangouts outside of class time
+
+We will let you know here and in class as we work to incorporate this wishlist into our class infrastructure.
+
+-----
+
+## Everything Else
 
 * [About the Class](https://github.com/adorableio/YWebCA/wiki/About-the-Class)
 * [Code of conduct](https://github.com/adorableio/YWebCA/wiki/Code-of-Conduct)

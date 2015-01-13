@@ -244,12 +244,12 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <p><b>14</b></p>
-        <p><i>Speaker: Jess Jones</i></p>
+        <p><i>Speaker: Jessica Jones</i></p>
         <p>TCS: N/A</p>
       </td>
       <td>
         <b>15</b>
-        <p>N/A</p>
+        <p><i>Speaker: Kristen Brock-Petroshius - <a href="http://www.gsafewi.org/">GSafe</a></i></p>
       </td>
     </tr>
     <tr>
@@ -264,11 +264,17 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       <td>
         <p><b>21</b></p>
         <p><i>DEMO DAY</i></p>
+        <p><i>Speaker: Rachel Krinsky - YWCA Madison</i></p>
         <p>TCS: N/A</p>
       </td>
       <td>
-        <b>22</b>
+        <p><b>22</b></p>
         <p><i>Speaker: Gregory St. Fort - <a href="http://www.letskeepbuilding.com">Let's Keep Building</a></i></p>
+        <p><i>Workshop: Kristen Brock-Petroshius</i></p>
+      </td>
+      <td>
+        <b>23</b>
+        <p><i>SITE VISIT: Bendyworks?</i></p>
       </td>
     </tr>
     <tr>
@@ -281,12 +287,13 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
         <p><i>Speaker: Bob Samuels - Widen Enterprises</i></p>
       </td>
       <td>
-        <b>28</b>
+        <p><b>28</b></p>
+        <p><i>SITE VISIT: <a href="http://www.sector67.org/blog/">Sector 67</a>?</i></p>
         <p>TCS: N/A</p>
       </td>
       <td>
         <b>29</b>
-        <p>N/A</p>
+        <p><i>Workshop: Kristen Brock-Petroshius</i></p>
       </td>
     </tr>
   </tbody>

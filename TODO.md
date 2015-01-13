@@ -10,6 +10,7 @@
 * Misc
     * Teams page
     * Readme
+    * Industry Venn Diagram (i.e. what's the difference between a web developer and a web designer?)
 * Career Preparedness
     * Instructions
 * HTML
