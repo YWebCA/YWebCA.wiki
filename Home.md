@@ -103,8 +103,9 @@ We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather
     </tr>
     <tr>
         <th>Yeng</th>
-        <td>#Hypebrrnation talk</td>
         <td>extra credit proposal or check-in</td>
+        <td>Teach the Class Something: 26 Jan</td>
+        <td>#Hypebrrnation talk</td>
     </tr>
 </table>
 
