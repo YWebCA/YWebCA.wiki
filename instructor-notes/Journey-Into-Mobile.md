@@ -107,7 +107,7 @@ The CSS specification is a living document. As we've talked about before, there 
 
 Polyfill in CSS is an attempt to make your code more cross-browser compatible and backwards-compatible in the event that your users have older versions of browsers or browsers that are slow about adopting features.
 
-Remy Sharp seems to have coined the term: "A polyfill, or polyfiller, is a piece of code (or plugin) that provides the technology that you, the developer, expect the browser to provide natively." He also sites a couple of his peers:
+Remy Sharp seems to have coined the term: "A polyfill, or polyfiller, is a piece of code (or plugin) that provides the technology that you, the developer, expect the browser to provide natively." He also cites a couple of his peers:
 
 Alex Sexton defines polyfill as "a form of Regressive Enhancement." If "progressive enhancement" is when you add something to make something new better, and "graceful degradation" is when you design something to break in a way that doesn't feel broken (for example, if you're buttons still look good even if the rollover animation doesn't work), then "regressive enhancement" sounds right for what we're doing.
 
