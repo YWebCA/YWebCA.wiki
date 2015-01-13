@@ -111,7 +111,7 @@ We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather
 
 ### Today's Content
 
-Ryland is here!
+Ryland is here! He's going to show us some awesome stuff on the *command line*.
 
 Scott Hasse is visiting from Flexion. He's not giving his talk today, just scoping us out, so be nice! ;)
 
@@ -121,7 +121,9 @@ Scott Hasse is visiting from Flexion. He's not giving his talk today, just scopi
 
 [A new article in the instructor notes for CSS Cross-Country.](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#placeholder-urls)
 
-There are new instructor notes for Journey Into Mobile [levels 3](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile#level-3-adaptive-adventures), [4](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile#level-4-responsive-adventures), and [5](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile#level-5-responsive-media).
+The instructor notes for [Journey Into Mobile](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile) are finished.
+
+There's a new article up on the [Instructor Corner](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner) about [unicorns](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner#on-unicorns).
 
 ### Sprint Objectives
 
