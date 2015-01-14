@@ -35,7 +35,6 @@ We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather
     </tr>
     <tr>
         <th>Byron</th>
-        <td>Mood board</td>
         <td>extra credit proposal or check-in</td>
         <td>#Hypebrrnation talk</td>
     </tr>
@@ -111,10 +110,8 @@ We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather
 
 ### Today's Content
 
-Ryland is here! He's going to show us some awesome stuff on the *command line*.
 Introducing: new and exciting WORKSHEETS! *Yay!*
 
-Scott Hasse is visiting from Flexion. He's not giving his talk today, just scoping us out, so be nice! ;)
 No, seriously, it's going to be awesome. There are **prizes**.
 
 * [Sublime Text 2 Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
@@ -123,17 +120,13 @@ No, seriously, it's going to be awesome. There are **prizes**.
 
 #### Nice to Know
 
-[A new article in the instructor notes for CSS Cross-Country.](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#placeholder-urls)
-
-The instructor notes for [Journey Into Mobile](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile) are finished.
-
-There's a new article up on the [Instructor Corner](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner) about [unicorns](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner#on-unicorns).
-
-We have a new page detailing our [class visitors](https://github.com/adorableio/YWebCA/wiki/visitors).
+* [A new article in the instructor notes for CSS Cross-Country.](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#placeholder-urls)
+* The instructor notes for [Journey Into Mobile](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile) are finished.
+* There's a new article up on the [Instructor Corner](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner) about [unicorns](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner#on-unicorns).
+* We have a new page detailing our [class visitors](https://github.com/adorableio/YWebCA/wiki/visitors).
 
 ### Sprint Objectives
 
-1. Be caught up on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) [Command Line Crash Course](http://cli.learncodethehardway.org/book/) so that we can continue. We have finished the list directory (`ls`) section.
 1. Be caught up on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) [Command Line Crash Course](http://cli.learncodethehardway.org/book/) so that we can continue. We have finished the remove directory (`rmdir`) section.
 2. Portfolio Sites
     * Your mood boards should be done and sent to me. If this does not happen this week, you will not get credit for doing it.
@@ -166,22 +159,24 @@ We have a new page detailing our [class visitors](https://github.com/adorableio/
 
 ### Want to get ahead?
 
-1. [Install GitHub for Mac and clone our YWebCA repository with the walkthrough.](https://github.com/adorableio/YWebCA/wiki/getting-started-with-github)
-2. [Code School](https://github.com/adorableio/YWebCA/wiki/Bridge#code-school)
 1. Finish the [Command Line Crash Course](http://cli.learncodethehardway.org/book/).
+2. [Install GitHub for Mac and clone our YWebCA repository with the walkthrough.](https://github.com/adorableio/YWebCA/wiki/getting-started-with-github)
+3. [Code School](https://github.com/adorableio/YWebCA/wiki/Bridge#code-school)
     * [Git Real](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real)
     * [Git Real 2](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real-2)
     * [Mastering GitHub](https://github.com/adorableio/YWebCA/wiki/Bridge#mastering-github)
-3. Put your portfolio site on the YWebCA repo
-4. Start on JavaScript or take a detour to learn Sass.
+4. Put your portfolio site on the YWebCA repo
+5. Start on JavaScript or take a detour to learn Sass.
 
 ## Week 10 and On
 
 * Week 10
-    * Everyone: Git!
+    * Finish the Command Line Crash Course
     * CSS for our portfolio sites
+* Week 11
+    * Everyone: Git!
     * Catching up on CSS
-* Week 11 - More Git?
+* Week 12 - More Git
 * Week ? - Everyone starts JavaScript.
 
 ## Extra Projects
@@ -220,7 +215,7 @@ We have a new page detailing our [class visitors](https://github.com/adorableio/
 The other day we identified a number of things that we could do to improve the class experience. Here they are in order of greatest impact or importance.
 
 1. Child care during class
-2. Access to a printer in the classroom
+2. <del>Access to a printer in the classroom</del> - **DONE**
 3. More volunteers in class every day
 4. Better Internet
 5. Internet at home
