@@ -1,0 +1,74 @@
+# YWebCA Industry Visitors
+
+## Scott Hasse
+
+![Scott Hasse headshot](https://github.com/adorableio/YWebCA/wiki/images/hasse.jpg)
+
+* Title: Chief Technology Officer
+* Company: Flexion
+* Role: Speaker
+
+I am currently a partner in and the Chief Technology Officer at Flexion and a member of the board of directors at Sector67.
+
+As CTO of Flexion I have accountability for the technical aspects of what we deliver to our clients.  This includes on-site technical work (about 3 days per week), pre-sales technical support, proposal response development and advising our technical staff in matters both technical and career-focused.
+
+Flexion is a Dane-county-based information consulting firm providing turn key application delivery, cloud-based solution integration and staffing support.
+
+As a board member at Sector67 my responsibilities range from grant writing to class delivery to sweeping the floors.  Sector67 is a 501(c)(3) non-profit organization with an educational mission.  We are variously described as a hackerspace/makerspace or community workshop.
+
+## Jessica Jones
+
+![Jessica Jones headshot](https://github.com/adorableio/YWebCA/wiki/images/jones.jpg)
+
+* Title: Conversion and User Experience Specialist
+* Company: Winbound
+
+As the conversion and user experience specialist at Winbound, I work with small businesses to optimize their websites to increase engagement using user experience research and A/B testing. 
+
+Winbound is an inbound marketing company that helps small businesses compete in the digital marketspace. We research user needs, create content around those needs, and optimize that content and the business' website to meet those needs.
+
+## Kristen Brock-Petroshius
+
+![Kristen Brock-Petroshius headshot](https://github.com/adorableio/YWebCA/wiki/images/brock-petroshius.jpg)
+
+* Company: GSAFE
+
+Kristen Brock-Petroshius is the Executive Director for GSAFE, a statewide non-profit that works to create just schools for LGBTQ+ youth.  GSAFE achieves its mission by developing youth leadership, supporting Gay-Straight Alliances, training educators, advancing educational justice, and deepening racial, gender, trans* and social justice.  As Executive Director, Kristen is responsible for the organization's overall development and strategic direction, public relations, resource development, and management of finances and programs.
+
+Kristen especially tries to cultivate a work environment that values diversity, promotes work-life balance, and supports the needs of working parents.
+
+## Rachel Krinsky
+
+![Rachel Krinsky headshot](https://github.com/adorableio/YWebCA/wiki/images/krinsky.jpg)
+
+* Title: CEO
+* Company: YWCA Madison
+
+Founded in 1909, the YWCA Madison is dedicated to eliminating racism, empowering women, and promoting peace, justice, freedom and dignity for all. To fulfill this mission the YWCA Madison:
+
+* Advances Equity by working towards eliminating racism, reducing suspensions of children of color, and closing the leadership gap
+* Expands Employment by helping people find and keep jobs through training programs and Construct-U and Transportation solutions; and 
+* Provides Housing by creating affordable, safe, and supported housing options for families and single women
+
+My job, as I see it, is to maximize the performance of the YWCA Madison mission to eliminate racism and empower women by:
+
+* Articulating a clear strategic vision informed by meaningful input from all stakeholders
+* Growing and wisely using financial and other resources
+* Developing a positive, inclusive, organizational culture that encourages innovation and high performance
+* Developing and maintaining strong partnerships
+* Promoting equity both internally and externally
+* Demanding, measuring and marketing meaningful community impact
+
+Family: Husband Scott, children Kenna (18) and Nathan (14)
+
+Fun: I do a lot of yoga and dance with a modern dance company
+
+Favorites: I love all kinds of food, being outside, good books and crossword puzzles
+
+## Gregory St. Fort
+
+![Gregory St. Fort headshot](https://github.com/adorableio/YWebCA/wiki/images/stfort.jpg)
+
+* Company: 100state, LetsKeepBuilding
+
+Gregory St. Fort is an entrepreneur that specializes in team building, marketing, web design and event production. He is the founder of LetsKeepBuilding, also known as LKB. LKB is a entrepreneurship community and marketing company. We provide marketing services for entrepreneurs and small businesses by creating collaborative projects and events. We also provide consultation to small businesses helping them build their company culture.

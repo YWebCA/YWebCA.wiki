@@ -125,6 +125,8 @@ The instructor notes for [Journey Into Mobile](https://github.com/adorableio/YWe
 
 There's a new article up on the [Instructor Corner](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner) about [unicorns](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner#on-unicorns).
 
+We have a new page detailing our [class visitors](https://github.com/adorableio/YWebCA/wiki/visitors).
+
 ### Sprint Objectives
 
 1. Be caught up on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) [Command Line Crash Course](http://cli.learncodethehardway.org/book/) so that we can continue. We have finished the list directory (`ls`) section.
@@ -239,3 +241,4 @@ We will let you know here and in class as we work to incorporate this wishlist i
 * [Instructor Corner](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner)
 * [Guide for Speakers, Mentors, and Volunteers](https://github.com/adorableio/YWebCA/wiki/Industry-Outreach-Guide)
 * [External Opportunities](https://github.com/adorableio/YWebCA/wiki/External-Opportunities)
+* [Industry Visitors](https://github.com/adorableio/YWebCA/wiki/visitors)
