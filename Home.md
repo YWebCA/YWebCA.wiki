@@ -112,10 +112,14 @@ We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather
 ### Today's Content
 
 Ryland is here! He's going to show us some awesome stuff on the *command line*.
+Introducing: new and exciting WORKSHEETS! *Yay!*
 
 Scott Hasse is visiting from Flexion. He's not giving his talk today, just scoping us out, so be nice! ;)
+No, seriously, it's going to be awesome. There are **prizes**.
 
-[Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) &ndash; [Command Line Crash Course](http://cli.learncodethehardway.org/book/) &ndash; Remove directory (`rmdir`) and on.
+* [Sublime Text 2 Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
+* [Markdown](https://github.com/adorableio/YWebCA/wiki/markdown)
+* [`pushd` and `popd`](https://github.com/adorableio/YWebCA/wiki/pushd-popd)
 
 #### Nice to Know
 
@@ -130,6 +134,7 @@ We have a new page detailing our [class visitors](https://github.com/adorableio/
 ### Sprint Objectives
 
 1. Be caught up on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) [Command Line Crash Course](http://cli.learncodethehardway.org/book/) so that we can continue. We have finished the list directory (`ls`) section.
+1. Be caught up on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) [Command Line Crash Course](http://cli.learncodethehardway.org/book/) so that we can continue. We have finished the remove directory (`rmdir`) section.
 2. Portfolio Sites
     * Your mood boards should be done and sent to me. If this does not happen this week, you will not get credit for doing it.
     * Wireframes should be done.
@@ -163,6 +168,7 @@ We have a new page detailing our [class visitors](https://github.com/adorableio/
 
 1. [Install GitHub for Mac and clone our YWebCA repository with the walkthrough.](https://github.com/adorableio/YWebCA/wiki/getting-started-with-github)
 2. [Code School](https://github.com/adorableio/YWebCA/wiki/Bridge#code-school)
+1. Finish the [Command Line Crash Course](http://cli.learncodethehardway.org/book/).
     * [Git Real](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real)
     * [Git Real 2](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real-2)
     * [Mastering GitHub](https://github.com/adorableio/YWebCA/wiki/Bridge#mastering-github)
