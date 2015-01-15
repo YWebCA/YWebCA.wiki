@@ -12,6 +12,8 @@ So you'll probably hear it in terms of something's "conversion rate"&mdash;for e
 
 Because design is a big part of messaging and marketing, you hear these terms thrown around when talking about the "value" of good design (beyond, of course, its own sake).
 
+-----
+
 #### Do as I say, not as I do
 
 At 3:20 look at the type on the slide. Can you see something wrong?
@@ -24,6 +26,8 @@ You will learn that there are fonts that have better default kerning pairs than 
 
 And kerning on the web? Well, you can generally give up on it, which means your font choices may be limited to fonts that look good without hand-kerning. Or you can use [lettering.js](http://letteringjs.com/).
 
+-----
+
 #### So why does everyone hate Comic Sans, anyway?
 
 To say that Comic Sans is a script font and shouldn't be used for body copy is totally correct and valid. But it being a script font is not reason enough to say that you shouldn't ever use it.
@@ -35,6 +39,8 @@ But Comic Sans...oh, Comic Sans. It's just a poorly constructed font! It's lette
 But if you like the friendly, fun feel of comic book style fonts, a nice guy on the Internet named Craig Rozynski has tried to *fix* Comic Sans. [Say hello to Comic Neue](http://comicneue.com/).
 
 Never want to look at Comic Sans on the web again? Try this [user stylesheet that replaces all Comic Sans with Comic Neue](https://github.com/niutech/comic-sans-replacer).
+
+-----
 
 #### Faces, Families, Fudge
 
