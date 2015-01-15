@@ -120,6 +120,26 @@ Kristen Brock-Petroshius is here to talk to us about building our resum&eacute;s
 
 Socratic Team-based Assiduous Responsive Worksheets for Autodidactic Relay Racing
 
+It's a race to mass understanding through group completion of worksheets! The finished sheets are yours to keep and make great reference material in the future. And there are **prizes**!
+
+##### New Rules!
+
+* Everyone starts individually and completes the worksheet. That means
+    * all the activity points are completed,
+    * all the questions are answered, and
+    * you understand all the answers.
+* Ring the bell!
+* A person that isn't yet finished recruits you to help them finish.
+* When you're all finished, ring the bell. Find an in-progress person for each finished person in your blob, join up, and teach each other.
+* Repeat the last step until all the individuals are absorbed and everyone is finished.
+* Points:
+    * The first blob to finish gets two more points than the next blob to finish, and so on.
+    * Add one point for every person in your blob.
+* The winners get candy!
+* The winning blob elects an MVP for a bigger prize.
+
+##### Today's Challenge
+
 * [`pushd` and `popd`](https://github.com/adorableio/YWebCA/wiki/pushd-popd)
 
 #### Nice to Know
