@@ -35,7 +35,7 @@ We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather
     </tr>
     <tr>
         <th>Byron</th>
-        <td>extra credit proposal or check-in</td>
+        <td>extra credit hours log</td>
         <td>#Hypebrrnation talk</td>
     </tr>
     <tr>
@@ -110,12 +110,16 @@ We have a new [weather policy](https://github.com/adorableio/YWebCA/wiki/Weather
 
 ### Today's Content
 
-Introducing: new and exciting WORKSHEETS! *Yay!*
+Kristen Brock-Petroshius is here to talk to us about building our resum&eacute;s.
 
-No, seriously, it's going to be awesome. There are **prizes**.
+\#Hypebrrnation details are *tentatively*:
+> When: Friday 20 February 2015, doors at 6:30, first speaker at 7pm, goes until 11:30
+> Where: Tripp Commons @ the Memorial Union
 
-* [Sublime Text 2 Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
-* [Markdown](https://github.com/adorableio/YWebCA/wiki/markdown)
+#### STAR WARR
+
+Socratic Team-based Assiduous Responsive Worksheets for Autodidactic Relay Racing
+
 * [`pushd` and `popd`](https://github.com/adorableio/YWebCA/wiki/pushd-popd)
 
 #### Nice to Know
@@ -133,6 +137,7 @@ No, seriously, it's going to be awesome. There are **prizes**.
     * Wireframes should be done.
     * HTML skeletons should be finished this week.
     * Get started on your CSS.
+    * Remember to respect copyright law when choosing art and photos for your site!
     * **Demo Day is Wednesday 21 January 2015.**
 3. Finish the [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS):
     * [Foundation readings](https://github.com/adorableio/YWebCA/wiki/CSS#foundation)
@@ -151,7 +156,8 @@ No, seriously, it's going to be awesome. There are **prizes**.
 5. Extra credit. Those who want it need to get me their proposals or at least check in weekly. Those who are already working on projects need to get me their hour logs.
 6. Check [the schedule](https://github.com/adorableio/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
 7. #Hypebrrnation preparations
-    * Friday 20 February 2015
+    * When: Friday 20 February 2015, doors at 6:30, first speaker at 7pm, goes until 11:30
+    * Where: Tripp Commons @ the Memorial Union
     * Speaker guidelines
         * 10-15 minutes. Short is fine, but don't go over.
         * See [Francisco's big list of talking points](https://docs.google.com/document/d/1k31E9pmowtTygafitUnrqsutJLovgZdreKrGix6hjvI/edit) for ideas.
@@ -205,6 +211,11 @@ No, seriously, it's going to be awesome. There are **prizes**.
             <td>Overdrive band web page</td>
             <td>Planning</td>
         </tr>
+        <tr>
+            <th>Byron</th>
+            <td>Friend's band web page</td>
+            <td>Planning</td>
+        </tr>
     </tbody>
 </table>
 
@@ -214,11 +225,12 @@ No, seriously, it's going to be awesome. There are **prizes**.
 
 The other day we identified a number of things that we could do to improve the class experience. Here they are in order of greatest impact or importance.
 
-1. Child care during class
+1. Child care during class - **In progress**
 2. <del>Access to a printer in the classroom</del> - **DONE**
-3. More volunteers in class every day
-4. Better Internet
-5. Internet at home
+    * Making printer available over Google Print - **In progress**
+3. More volunteers in class every day - **In progress**
+4. Better Internet - **In progress**
+5. Internet at home - **Proposal pending**
 6. Social outings outside of class time
 7. Scheduled Google Hangouts outside of class time
 

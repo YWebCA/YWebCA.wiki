@@ -96,3 +96,7 @@ What is it (give an example) and what does it do?
 ### Explain the output `pushd` and `popd` give back to you
 
 *Additional notes:*
+
+### Do pushd and popd take any options?
+
+*Additional notes:*
