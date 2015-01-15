@@ -59,7 +59,7 @@
 #### Fundamentals of Design
 
 * Level 1: Typography
-    * Part 1&emsp;&bull;&emsp;[video](http://design.codeschool.com/levels/1/challenges/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Fundamentals-of-Design#Part-1-Typeface-Classifications)
+    * Part 1: Typeface Classificaitons&emsp;&bull;&emsp;[video](http://design.codeschool.com/levels/1/challenges/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Fundamentals-of-Design#Part-1-Typeface-Classifications)
     * Part 2
     * Part 3
 * Level 2: Colors
