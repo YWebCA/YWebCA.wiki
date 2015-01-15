@@ -58,6 +58,23 @@
 
 #### Fundamentals of Design
 
+* Level 1: Typography
+    * Part 1&emsp;&bull;&emsp;[video](http://design.codeschool.com/levels/1/challenges/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Fundamentals-of-Design#Part-1-Typeface-Classifications)
+    * Part 2
+    * Part 3
+* Level 2: Colors
+    * Part 1
+    * Part 2
+    * Part 3
+* Level 3: Layout
+    * Part 1
+    * Part 2
+
+
+#### Blasting Off with Bootstrap
+
+**Coming Soon**
+
 #### Screencasts
 
 * [Front-end Foundations: CSS Position](https://www.codeschool.com/screencasts/css-position)
