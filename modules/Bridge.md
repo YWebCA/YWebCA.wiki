@@ -20,7 +20,7 @@ This module takes a break from hard skills to focus on *slightly* softer, tech-s
 #### Bash
 
 * [The Command Line Crash Course](http://cli.learncodethehardway.org/book/)
-* [Worksheet: pushd and popd](https://github.com/adorableio/YWebCA/wiki/pushd-popd)
+* [Worksheet: `pushd` and `popd`](https://github.com/adorableio/YWebCA/wiki/pushd-popd)
 
 #### Later on...
 

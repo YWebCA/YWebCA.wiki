@@ -255,7 +255,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     <tr>
       <td>
         <b>19</b>
-        <p>TCS: N/A</p>
+        <p>MARTIN LUTHER KING JR. DAY &ndash; NO CLASS</p>
       </td>
       <td>
         <b>20</b>
@@ -263,7 +263,6 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <p><b>21</b></p>
-        <p><i>DEMO DAY</i></p>
         <p><i>Speaker: Rachel Krinsky - YWCA Madison</i></p>
         <p>TCS: N/A</p>
       </td>
@@ -280,6 +279,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     <tr>
       <td>
         <b>26</b>
+        <p><i>DEMO DAY</i></p>
         <p>TCS: Yeng</p>
       </td>
       <td>
@@ -340,7 +340,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>11</b>
-        <p>N/A</p>
+        <p>TCS: N/A</p>
       </td>
       <td>
         <b>12</b>

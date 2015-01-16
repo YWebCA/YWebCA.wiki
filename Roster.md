@@ -1,66 +1,68 @@
-## Contact Information
+# Contact Information
 
-### Instructors
+## Instructors
 
-#### Tonia Brock &ndash; Career Development Instructor
+### Tonia Brock &ndash; Career Development Instructor
 
-#### Annalise Haynes &ndash; Technical Instructor
+### Annalise Haynes &ndash; Technical Instructor
 
 * Email: annalise@adorable.io
 * GitHub: [LipGlossary](http://github.com/LipGlossary)
 * Twitter: [Lip_Glossary](http://twitter.com/lip_glossary)
+* Website: [Lonely Robot Studio](http://www.lonelyrobotstudio.com)
 * Behance: [LipGlossary](http://www.behance.net/lipglossary)
 
-### Teams
+## Teams
 
-#### The Eager Trio (The ETs)
+### Cryptic Interface
+
+* Ambrea (formerly of the Quad P.O.D.)&emsp;&bull;&emsp;[LinkedIn](https://www.linkedin.com/pub/ambrea-dimaggio/21/88/357)&emsp;&bull;&emsp;[blog](https://ambreadimaggio.wordpress.com/)
+* Cesar (formerly of the Blue Jays)
+
+#### Trans Squad
+
+* Bryan
+* Elizabeth
+* <del>Marcos</del>
+
+### The E.T.s (The Eager Quad, formerly The Eager Trio)
 
 * Yeng
 * Briana
 * La'Shawna
+* Clayton (formerly of Motherboard)
 
-#### Blue Jays
+### The Fighting Temptations
 
-* Cesar
-* Mashanti
-* Dakotah
-* Katrina&emsp;&bull;&emsp;[LinkedIn](https://www.linkedin.com/pub/katrina-mazanet/5a/b55/980)
+* Byron (formerly of TechAnonymous and Pocket Aces)
+* Erica (formerly of the IT Girls)&emsp;&bull;&emsp;[blog](http://ericaashlynaughton.wordpress.com/)
+* Katrina (formerly of the Blue Jays)&emsp;&bull;&emsp;[LinkedIn](https://www.linkedin.com/pub/katrina-mazanet/5a/b55/980)
+* <del>Lisa (formerly of the IT Girls)</del>
 
-#### The IT Girls
+### { one for all }
 
-* Valorie
-* Lisa
-* Erica&emsp;&bull;&emsp;[blog](http://ericaashlynaughton.wordpress.com/)
+* Dakotah (formely of the Blue Jays)
+* Victoria (formerly of Quad P.O.D.)
 
-#### Trans Squad
-
-* Elizabeth
-* Marcos
-* Bryan
-
-#### TechAnonymous
-
-##### Java Script Club
+#### JavaScript Club (formerly within TechAnonymous)
 
 * Francisco
 * Jonathan
 * <del>Tiffany</del>
 
-##### Pocket Aces
+### Walking Code
 
-* Byron
-* <del>Osamah</del>
-* <del>Jermaine</del>
+* Alice (formerly of Motherboard)
+* Carlos (formerly of Quad P.O.D.)
+* Dawn (formerly of Motherboard)
+* Mashanti (formerly of the Blue Jays)
 
-#### Motherboard
+## Former Teams
 
-* Alice
-* Clayton
-* Dawn
-
-#### Quad P.O.D.
-
-* Ambrea&emsp;&bull;&emsp;[LinkedIn](https://www.linkedin.com/pub/ambrea-dimaggio/21/88/357)&emsp;&bull;&emsp;[blog](https://ambreadimaggio.wordpress.com/)
-* Carlos
-* Victoria
-* <del>Duane</del>
+* Motherboard &ndash; Alice, Clayton, Dawn
+* Blue Jays &ndash; Cesar, Dakotah, Katrina, Mashanti
+* The IT Girls &ndash; Erica, <del>Lisa</del>, Valorie
+* Quad P.O.D. &ndash; Ambrea, Carlos, <del>Duane</del>, Victoria
+* TechAnonymous
+	* JavaScript Club
+	* Pocket Aces &ndash; Byron, <del>Jermaine</del>, <del>Osamah</del>
