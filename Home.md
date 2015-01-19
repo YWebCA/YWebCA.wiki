@@ -52,7 +52,7 @@ N/A
 2. Be caught up on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) [Command Line Crash Course](http://cli.learncodethehardway.org/book/) so that we can continue. We have finished `pushd` and `popd`.
 2. Portfolio Sites
     * Your mood boards should be done and sent to me. Even if you miss the deadline, late is better than never.
-    * Wireframes and keletons should be finished.
+    * Wireframes and skeletons should be finished.
     * It's CSS week! Get those skeletons spiffed up with style.
     * Remember to respect copyright law when choosing art and photos for your site!
 3. Finish the [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS):
@@ -106,18 +106,31 @@ We will let you know here and in class as we work to incorporate this wishlist i
 
 ## Everything Else
 
+### General Information and Policies
+
 * [About the Class](https://github.com/adorableio/YWebCA/wiki/About-the-Class)
-* [Code of conduct](https://github.com/adorableio/YWebCA/wiki/Code-of-Conduct)
-* [Class goals](https://github.com/adorableio/YWebCA/wiki/Class-Goals)
+* [Code of Conduct](https://github.com/adorableio/YWebCA/wiki/Code-of-Conduct)
+* [Class Goals](https://github.com/adorableio/YWebCA/wiki/Class-Goals)
 * [Lab Information](https://github.com/adorableio/YWebCA/wiki/Lab-Information) and "rules"
 * [Extreme Weather Policy](https://github.com/adorableio/YWebCA/wiki/Weather-Policy)
 * [Team list and contact information](https://github.com/adorableio/YWebCA/wiki/Roster)
-* [Schedule](https://github.com/adorableio/YWebCA/wiki/Schedule)
-* [Demo Day guidelines](https://github.com/adorableio/YWebCA/wiki/Demo-Day)
-* [Virtual classroom and self-study tools](https://github.com/adorableio/YWebCA/wiki/Tools)
-* [Lab Thumbdrives](https://github.com/adorableio/YWebCA/wiki/media)
-* [Instructor Corner](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner)
+* [Industry Visitors' Biographical Information](https://github.com/adorableio/YWebCA/wiki/visitors)
+
+### Class Mechanics
+
 * [Guide for Speakers, Mentors, and Volunteers](https://github.com/adorableio/YWebCA/wiki/Industry-Outreach-Guide)
-* [External Opportunities](https://github.com/adorableio/YWebCA/wiki/External-Opportunities)
-* [Industry Visitors](https://github.com/adorableio/YWebCA/wiki/visitors)
+* [Demo Day Guidelines](https://github.com/adorableio/YWebCA/wiki/Demo-Day)
+* [Virtual classroom and self-study tools](https://github.com/adorableio/YWebCA/wiki/Tools) - This will be absorbed into the curriculum proper
+* [Lab Thumbdrives](https://github.com/adorableio/YWebCA/wiki/media)
+* [STAR WARR](https://github.com/adorableio/YWebCA/wiki/star-warr)
+
+### State of the Class
+
+* [Schedule](https://github.com/adorableio/YWebCA/wiki/Schedule)
 * [What's Due?](https://github.com/adorableio/YWebCA/wiki/whats-due)
+* [Student Projects](https://github.com/adorableio/YWebCA/wiki/projects)
+
+### Miscellaneous
+
+* [Instructor Corner](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner)
+* [External Opportunities](https://github.com/adorableio/YWebCA/wiki/External-Opportunities)
