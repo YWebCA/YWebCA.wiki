@@ -29,6 +29,8 @@ There will be no class on Monday 19 January 2015. Instead, many of our classmate
 
 #### [What's due for you?](https://github.com/adorableio/YWebCA/wiki/whats-due)
 
+#### [Extracurricular Projects Status](https://github.com/adorableio/YWebCA/wiki/projects)
+
 ### Today's Content
 
 N/A
@@ -82,40 +84,6 @@ N/A
     * Catching up on CSS and the Command Line Crash Course
 * Week 12 - More Git
 * Week 13? - Everyone starts JavaScript.
-
-## Extra Projects
-
-<table>
-    <thead>
-        <thead>
-            <th>Student</th>
-            <th>Project</th>
-            <th>Status</th>
-        </thead>
-    </thead>
-    <tbody>
-        <tr>
-            <th>Francisco</th>
-            <td><a href="https://github.com/adorableio/YWebCA/tree/master/sandbox/francisco-escape">Escape game</a></td>
-            <td>On hold</td>
-        </tr>
-        <tr>
-            <th>Francisco</th>
-            <td>Dice roller app</td>
-            <td>In development/sandboxing</td>
-        </tr>
-        <tr>
-            <th>Katrina</th>
-            <td>Overdrive band web page</td>
-            <td>Planning</td>
-        </tr>
-        <tr>
-            <th>Byron</th>
-            <td>Friend's band web page</td>
-            <td>Planning</td>
-        </tr>
-    </tbody>
-</table>
 
 -----
 
