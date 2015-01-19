@@ -14,7 +14,9 @@ As CTO of Flexion I have accountability for the technical aspects of what we del
 
 Flexion is a Dane-county-based information consulting firm providing turn key application delivery, cloud-based solution integration and staffing support.
 
-As a board member at Sector67 my responsibilities range from grant writing to class delivery to sweeping the floors.  Sector67 is a 501(c)(3) non-profit organization with an educational mission.  We are variously described as a hackerspace/makerspace or community workshop.
+As a board member at Sector67 my responsibilities range from grant writing to class delivery to sweeping the floors.  Sector67 is a 501(c)(3) non-profit organization with an educational mission.  We are variously described as a hackerspace/makerspace or community workshop.  
+
+-----
 
 ## Jessica Jones
 
@@ -25,7 +27,9 @@ As a board member at Sector67 my responsibilities range from grant writing to cl
 
 As the conversion and user experience specialist at Winbound, I work with small businesses to optimize their websites to increase engagement using user experience research and A/B testing. 
 
-Winbound is an inbound marketing company that helps small businesses compete in the digital marketspace. We research user needs, create content around those needs, and optimize that content and the business' website to meet those needs.
+Winbound is an inbound marketing company that helps small businesses compete in the digital marketspace. We research user needs, create content around those needs, and optimize that content and the business' website to meet those needs.  
+
+-----
 
 ## Kristen Brock-Petroshius
 
@@ -35,7 +39,9 @@ Winbound is an inbound marketing company that helps small businesses compete in 
 
 Kristen Brock-Petroshius is the Executive Director for GSAFE, a statewide non-profit that works to create just schools for LGBTQ+ youth.  GSAFE achieves its mission by developing youth leadership, supporting Gay-Straight Alliances, training educators, advancing educational justice, and deepening racial, gender, trans* and social justice.  As Executive Director, Kristen is responsible for the organization's overall development and strategic direction, public relations, resource development, and management of finances and programs.
 
-Kristen especially tries to cultivate a work environment that values diversity, promotes work-life balance, and supports the needs of working parents.
+Kristen especially tries to cultivate a work environment that values diversity, promotes work-life balance, and supports the needs of working parents.  
+
+-----
 
 ## Rachel Krinsky
 
@@ -63,7 +69,9 @@ Family: Husband Scott, children Kenna (18) and Nathan (14)
 
 Fun: I do a lot of yoga and dance with a modern dance company
 
-Favorites: I love all kinds of food, being outside, good books and crossword puzzles
+Favorites: I love all kinds of food, being outside, good books and crossword puzzles.  
+
+-----
 
 ## Gregory St. Fort
 
@@ -72,3 +80,28 @@ Favorites: I love all kinds of food, being outside, good books and crossword puz
 * Company: 100state, LetsKeepBuilding
 
 Gregory St. Fort is an entrepreneur that specializes in team building, marketing, web design and event production. He is the founder of LetsKeepBuilding, also known as LKB. LKB is a entrepreneurship community and marketing company. We provide marketing services for entrepreneurs and small businesses by creating collaborative projects and events. We also provide consultation to small businesses helping them build their company culture.
+
+![LetsKeepBuilding logo](https://github.com/adorableio/YWebCA/wiki/images/lkb.jpg)
+
+LetsKeepBuilding Inc is a entrepreneurship community and marketing company. 
+
+We market entrepreneurs and small businesses by creating collaborative social media campaigns, projects and events.  
+
+-----
+
+## Bob Samuels
+
+![Bob Samuels headshot](https://github.com/adorableio/YWebCA/wiki/images/samuels.jpg)
+
+* Title: Sr/Lead Developer and Technical Product Owner
+* Company: Widen Enterprise
+
+Basically I help to lead a team of really smart people who really don't lead leadership because everyone's so interested in their jobs.  I help to prioritize the work we do for our customers, based on their needs/desires, and help to make sure we keep innovating using new (but stable) technologies to provide value to those customers.
+
+Widen enterprises is a marketing technology company.  What does that mean?  We focus on delivering software to help marketing (or marketing oriented) groups including digital asset management and very focused technology tools that facilitate that.  Here are a few of our products:
+
+* <http://www.widen.com/digital-asset-management-software>
+* <http://www.smartimage.com>
+* <http://fineuploader.com>
+
+Flavor... hmm... well, I've been doing development for about 11 years now, ranging from REALLY dry backend development on payroll software to pretty wicked front end development (at Widen).  I'm always interested in learning more... improving myself and helping others, and love getting geeked out about new technology.
