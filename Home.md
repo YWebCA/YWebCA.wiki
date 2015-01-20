@@ -49,6 +49,7 @@ Kevin will pontificate on some more of the *why* of command line.
 
 * [`touch`](https://github.com/adorableio/YWebCA/wiki/touch)
 * [`cp`](https://github.com/adorableio/YWebCA/wiki/cp)
+* [`mv`](https://github.com/adorableio/YWebCA/wiki/worksheets/mv.md)
 
 ### Nice to Know
 
