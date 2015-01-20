@@ -21,6 +21,8 @@ This module takes a break from hard skills to focus on *slightly* softer, tech-s
 
 * [The Command Line Crash Course](http://cli.learncodethehardway.org/book/)
 * [Worksheet: `pushd` and `popd`](https://github.com/adorableio/YWebCA/wiki/pushd-popd)
+* [Worksheet: `touch`](https://github.com/adorableio/YWebCA/wiki/touch)
+* [Worksheet: `cp`](https://github.com/adorableio/YWebCA/wiki/cp)
 
 #### Later on...
 

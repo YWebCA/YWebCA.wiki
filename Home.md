@@ -39,6 +39,9 @@ N/A
 
 [The Rules](https://github.com/adorableio/YWebCA/wiki/star-warr)
 
+* [`touch`](https://github.com/adorableio/YWebCA/wiki/touch)
+* [`cp`](https://github.com/adorableio/YWebCA/wiki/cp)
+
 ### Nice to Know
 
 N/A
