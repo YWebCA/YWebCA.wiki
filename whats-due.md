@@ -23,10 +23,11 @@
     <tr>
         <th>Carlos</th>
         <td>Mood board</td>
+        <td>extra credit proposal or check-in</td>
     </tr>
     <tr>
         <th>Cesar</th>
-        <td>:)</td>
+        <td>extra credit proposal or check-in</td>
     </tr>
     <tr>
         <th>Clayton</th>
@@ -67,13 +68,13 @@
     <tr>
         <th>La'Shawna</th>
         <td>#Hypebrrnation talk</td>
+        <td>extra credit proposal or check-in</td>
     </tr>
     <tr>
         <th>Mashanti</th>
         <td>Mood board</td>
     </tr>
         <th>Valorie</th>
-        <td>Mood board</td>
         <td>extra credit proposal or check-in</td>
     </tr>
     <tr>

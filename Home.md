@@ -33,7 +33,15 @@ There will be no class on Monday 19 January 2015. Instead, many of our classmate
 
 ### Today's Content
 
-N/A
+Lots of visitors today!
+
+1. Ryland
+2. Kevin
+3. Scott
+
+Annalise will demo the fun of old-school command line games.
+
+Kevin will pontificate on some more of the *why* of command line.
 
 #### STAR WARR
 
