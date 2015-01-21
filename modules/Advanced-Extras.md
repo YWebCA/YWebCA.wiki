@@ -1,14 +1,14 @@
-## Advanced Extras
+# Advanced Extras
 
 These are tools that use the synergy of HTML, CSS, and JavaScript to do advanced things on web pages.
 
-### Learn
+## Learn
 
-#### Code School
+### Code School
 
-* Discover Dev Tools
+#### Discover Dev Tools
 
-#### Mozilla Developer Network
+### Mozilla Developer Network
 
 * [MDN - HTML Forms Guide](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Forms)
     * [My First HTML Form](https://developer.mozilla.org/en-US/docs/HTML/Forms/My_first_HTML_form)
@@ -28,8 +28,8 @@ These are tools that use the synergy of HTML, CSS, and JavaScript to do advanced
 * [MDN - Using Data Attributes](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_data_attributes)
 * [MDN - Canvas Tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial)
 
-### Bonus
+## Bonus
 
-#### Code School
+### Code School
 
-##### Assembling Sass
+#### Assembling Sass

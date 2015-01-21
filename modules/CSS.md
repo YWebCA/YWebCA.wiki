@@ -70,10 +70,13 @@
     * Part 1
     * Part 2
 
-
 #### Blasting Off with Bootstrap
 
-**Coming Soon**
+* Level 1: Lift Off
+* Level 2: Designing in Grids
+* Level 3: Typography
+* Level 4: Enough CSS to be Dangerous
+* Level 5: JavaScript Components
 
 #### Screencasts
 
@@ -141,4 +144,4 @@
 
 ### Bonus Projects
 * CSS Your Way out of a (Bootstrap) Paper Bag
-* Complex responsiveness with media queries
+* Make your portfolio page responsive
