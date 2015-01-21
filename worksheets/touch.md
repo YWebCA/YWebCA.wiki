@@ -4,7 +4,7 @@
 
 More command line!
 
-So we don't get super confused, let's delete the `temp` directory from our home folders.
+So we don't get super confused, let's delete the `temp` directory from our home folders. You can do this in the Finder.
 
 Open Bash and go home.
 
