@@ -22,6 +22,16 @@ Open `three.txt` in Sublime. What's going on? Type some more stuff, save, and cl
 
 *Additional notes:*  
 
+### Be careful...
+
+Try this...
+
+	$ cp three.txt one.txt
+
+What happened?
+
+*Additional notes:*  
+
 -----
 
 ## The `-r` switch
