@@ -14,10 +14,6 @@ The pseudo-selector bounty has been claimed by Victoria and Erica.
 > When: Friday 20 February 2015, doors at 6:30, first speaker at 7pm, goes until 11:30
 > Where: Tripp Commons @ the Memorial Union
 
-### Happy Martin Luther King Jr. Day!
-
-There will be no class on Monday 19 January 2015. Instead, many of our classmates are going to see "Selma" at the Sundance 608 theater at 7pm. Get tickets in advance&mdash;it will probably sell out!
-
 -----
 
 ## Week 10 (20 - 22 January 2015)
@@ -33,27 +29,23 @@ There will be no class on Monday 19 January 2015. Instead, many of our classmate
 
 ### Today's Content
 
-Lots of visitors today!
-
-1. Ryland
-2. Kevin
-3. Scott
-
-Annalise will demo the fun of old-school command line games.
-
-Kevin will pontificate on some more of the *why* of command line.
+[To Park or Not to Park](http://priceonomics.com/a-designers-war-on-misleading-parking-signs/) &ndash; a parable about user experience and graphic design in action.
 
 #### STAR WARR
 
 [The Rules](https://github.com/adorableio/YWebCA/wiki/star-warr)
 
-* [`touch`](https://github.com/adorableio/YWebCA/wiki/touch)
 * [`cp`](https://github.com/adorableio/YWebCA/wiki/cp)
-* [`mv`](https://github.com/adorableio/YWebCA/wiki/worksheets/mv.md)
+* [`mv`](https://github.com/adorableio/YWebCA/wiki/mv)
+* [`less`, `more`, and `cat`](https://github.com/adorableio/YWebCA/wiki/less-more-cat)
 
 ### Nice to Know
 
-N/A
+Want to play NetHack? There's an [installation and getting started guide](https://github.com/adorableio/YWebCA/wiki/nethack). 
+
+[A more concrete explanation of extracurricular projects and how they work.](https://github.com/adorableio/YWebCA/wiki/projects)
+
+Code School's "Blasting off with Bootstrap" course has launched, so you can now do that to finish up the CSS module.
 
 ### Free Study Time To-do List
 
@@ -61,7 +53,8 @@ N/A
     1. [Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
     2. [Markdown](https://github.com/adorableio/YWebCA/wiki/markdown)
     3. [`pushd` and `popd`](https://github.com/adorableio/YWebCA/wiki/pushd-popd)
-2. Be caught up on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) [Command Line Crash Course](http://cli.learncodethehardway.org/book/) so that we can continue. We have finished `pushd` and `popd`.
+    4. [`touch`](https://github.com/adorableio/YWebCA/wiki/touch)
+2. Be caught up on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) [Command Line Crash Course](http://cli.learncodethehardway.org/book/) so that we can continue. We have finished `touch`.
 2. Portfolio Sites
     * Your mood boards should be done and sent to me. Even if you miss the deadline, late is better than never.
     * Wireframes and skeletons should be finished.
