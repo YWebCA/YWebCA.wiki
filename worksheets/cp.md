@@ -65,7 +65,9 @@ Try moving around and using `cp -r` on different things, files *and* directories
 
 Describe what the `-r` switch does:
 
-So our syntax is the following:
+-----
+
+So if our syntax is the following...
 
 	$ cp -r source destination
 
@@ -79,3 +81,18 @@ What if...
 	2. `destination` is a directory?
 
 How does using a terminating slash (i.e. `source/` or `destination/`) with directories help or hurt you with these situations?
+
+-----
+
+### The big takeaway:
+
+**If** you do
+
+	$ cp -r source/ destination
+
+**and**
+
+1. `source` exists and is a directory
+2. `destination` exists and is a directory
+
+**then** the *contents* of `source` are *added* into `destination`. Essentially the folders are *merged* into the destination.
