@@ -67,32 +67,41 @@ Describe what the `-r` switch does:
 
 -----
 
-So if our syntax is the following...
+## Let's Play
 
-	$ cp -r source destination
+Set up each of these cases...
 
-What if...
-
-1. `source` is a file and
+1. `source` does not exist?
+2. `source` is a file and
 	1. `destination` is a file?
 	2. `destination` is a directory?
-2. `source` is a directory and
+	3. `destination` does not exist?
+3. `source` is a directory and
 	1. `destination` is a file?
 	2. `destination` is a directory?
+	3. `destination` does not exist?
 
-How does using a terminating slash (i.e. `source/` or `destination/`) with directories help or hurt you with these situations?
+And, for each of them, try all of these things:
+
+1. `$ cp source destination`
+2. `$ cp source/ destination`
+3. `$ cp source destination/`
+4. `$ cp source/ destination/`
+5. `$ cp -r source destination`
+6. `$ cp -r source/ destination`
+7. `$ cp -r source destination/`
+8. `$ cp -r source/ destination/`
+
+### My Answers
 
 -----
 
-### The big takeaway:
+## The Big Takeaway
 
-**If** you do
+So now you know how to copy things into other things. But there are some weird edge cases that you may have discovered above.
 
-	$ cp -r source/ destination
+1. What's the subtle difference between copying a file to the working directory with a new name versus copying it into a directory while keeping its name?
 
-**and**
+2. Did you figure out how to merge directories?
 
-1. `source` exists and is a directory
-2. `destination` exists and is a directory
-
-**then** the *contents* of `source` are *added* into `destination`. Essentially the folders are *merged* into the destination.
+*Additional notes:*
