@@ -44,6 +44,10 @@ This module takes a break from hard skills to focus on *slightly* softer, tech-s
 
 #### Mastering GitHub
 
+### Articles
+
+* [To Park or Not to Park](http://priceonomics.com/a-designers-war-on-misleading-parking-signs/) &ndash; a parable about user experience, user testing, and design in action.
+
 ---
 
 ## Project

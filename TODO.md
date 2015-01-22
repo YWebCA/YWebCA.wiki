@@ -1,4 +1,4 @@
-* Finish install guide
+* Finish install guide - turn into worksheets
     * Mac onboarding
         * That screwy trackpad
         * The command key
@@ -8,9 +8,10 @@
 * Accounts
     * Facebook group
 * Misc
-    * Teams page
     * Readme
     * Industry Venn Diagram (i.e. what's the difference between a web developer and a web designer?)
+    * Curriculum skill tree
+    * Break out a separate design module (mood boards, wireframing, typography, googling for layouts, copyright, color theory, color science, RGB/CMYK, elements and principles of design)
 * Career Preparedness
     * Instructions
 * HTML
@@ -32,10 +33,15 @@
         * Drill vocabulary (rule, selector, declaration, property, value)
         * Comments & documentation
     * Explain how the parse tree turns into the DOM tree
-    * Add Code School resources
-    * Journey into Mobile
-    * The designy one
-* Glossary
+    * Fundamentals of Design
+* Bridge
+    * Things we missed
+        * More Why
+    * Command Line
+        * Reorder worksheets
+        * Worksheets for earlier concepts
+        * More why
+* Glossary/Flash cards
     * syntax
     * syntactical vs semantical
     * token

@@ -29,23 +29,15 @@ The pseudo-selector bounty has been claimed by Victoria and Erica.
 
 ### Today's Content
 
-[To Park or Not to Park](http://priceonomics.com/a-designers-war-on-misleading-parking-signs/) &ndash; a parable about user experience and graphic design in action.
+Visitors:
 
-#### STAR WARR
-
-[The Rules](https://github.com/adorableio/YWebCA/wiki/star-warr)
-
-* [`cp`](https://github.com/adorableio/YWebCA/wiki/cp)
-* [`mv`](https://github.com/adorableio/YWebCA/wiki/mv)
-* [`less`, `more`, and `cat`](https://github.com/adorableio/YWebCA/wiki/less-more-cat)
+* Speaker: Gregory St. Fort from LetsKeepBuilding
+* Workshop: Kristen will be doing resume one-on-ones.
+* Volunteer: Zachery is here to help.
 
 ### Nice to Know
 
-Want to play NetHack? There's an [installation and getting started guide](https://github.com/adorableio/YWebCA/wiki/nethack). 
-
-[A more concrete explanation of extracurricular projects and how they work.](https://github.com/adorableio/YWebCA/wiki/projects)
-
-Code School's "Blasting off with Bootstrap" course has launched, so you can now do that to finish up the CSS module.
+The [Command Line `cp` worksheet](https://github.com/adorableio/YWebCA/wiki/cp) has been tweaked to be less confusing.
 
 ### Free Study Time To-do List
 
@@ -54,7 +46,9 @@ Code School's "Blasting off with Bootstrap" course has launched, so you can now 
     2. [Markdown](https://github.com/adorableio/YWebCA/wiki/markdown)
     3. [`pushd` and `popd`](https://github.com/adorableio/YWebCA/wiki/pushd-popd)
     4. [`touch`](https://github.com/adorableio/YWebCA/wiki/touch)
-2. Be caught up on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) [Command Line Crash Course](http://cli.learncodethehardway.org/book/) so that we can continue. We have finished `touch`.
+    5. [`cp`](https://github.com/adorableio/YWebCA/wiki/cp)
+    6. [`mv`](https://github.com/adorableio/YWebCA/wiki/mv)
+2. Be caught up on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) [Command Line Crash Course](http://cli.learncodethehardway.org/book/) so that we can continue. We have finished `mv`.
 2. Portfolio Sites
     * Your mood boards should be done and sent to me. Even if you miss the deadline, late is better than never.
     * Wireframes and skeletons should be finished.
@@ -139,3 +133,4 @@ We will let you know here and in class as we work to incorporate this wishlist i
 
 * [Instructor Corner](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner)
 * [External Opportunities](https://github.com/adorableio/YWebCA/wiki/External-Opportunities)
+* [Just for Fun](https://github.com/adorableio/YWebCA/wiki/just-for-fun)
