@@ -65,10 +65,17 @@ Try moving around and using `cp -r` on different things, files *and* directories
 
 Describe what the `-r` switch does:
 
-Imagine the following:
+So our syntax is the following:
 
-	$ cp -r sourceFolder destinationFolder
+	$ cp -r source destination
 
-What happens when I type `sourceFolder/` (*with* the terminating slash)?
+What if...
 
-What happens when I type `destinationFolder/` (*with* the terminating slash)?
+1. `source` is a file and
+	1. `destination` is a file?
+	2. `destination` is a directory?
+2. `source` is a directory and
+	1. `destination` is a file?
+	2. `destination` is a directory?
+
+How does using a terminating slash (i.e. `source/` or `destination/`) with directories help or hurt you with these situations?
