@@ -22,7 +22,7 @@ The pseudo-selector bounty has been claimed by Victoria and Erica.
 
 * It's catch-up week!
 * If you have not turned in your mood board, it is late. Get it in!
-* You have the week to get your portfolio site totally finished (minus content). The **real** Demo Day is the second half of class on Thursday.
+* You have the week to get your portfolio site totally finished (minus content). The **real** Demo Day is the second half of class on Thursday. If you're going to be absent Thursday, you *must* request an extension or your will *not* get credit for the demo.
 
 #### [What's due for you?](https://github.com/adorableio/YWebCA/wiki/whats-due)
 
@@ -57,8 +57,8 @@ Scott Hasse wants to show us some cool stuff with Arduino while we're at Sector6
 2. Portfolio Sites
     * Your mood boards should be done and sent to me. Even if you miss the deadline, late is better than never.
     * Wireframes and skeletons should be finished.
-    * It's CSS week! Get those skeletons spiffed up with style.
     * Remember to respect copyright law when choosing art and photos for your site!
+    * **DEMO DAY is Thursday.** If you are going to be absent, request an extension *before* Thursday.
 3. Finish the [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS):
     * I am filling out the instructor notes for [Fundamentals of Design](https://github.com/adorableio/YWebCA/wiki/CSS#fundamentals-of-design). Don't miss them if you're already past this point.
     * Coming soon: [Screencasts](https://github.com/adorableio/YWebCA/wiki/CSS#screencasts)
@@ -98,9 +98,9 @@ The other day we identified a number of things that we could do to improve the c
 1. Child care during class - **In progress**
 2. <del>Access to a printer in the classroom</del> - **DONE**
     * Making printer available over Google Print - **In progress**
-3. More volunteers in class every day - **In progress**
+3. More volunteers in class every day - **Incoming!**
 4. Better Internet - **In progress**
-5. Internet at home - **Proposal pending**
+5. Internet at home - **Progress being made**
 6. Social outings outside of class time
 7. Scheduled Google Hangouts outside of class time
 
