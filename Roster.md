@@ -47,13 +47,13 @@
 #### JavaScript Club (formerly within TechAnonymous)
 
 * Francisco
-* Jonathan
+* <del>Jonathan</del>
 * <del>Tiffany</del>
 
 ### Walking Code
 
 * Alice (formerly of Motherboard)
-* Carlos (formerly of Quad P.O.D.)
+* </del>Carlos (formerly of Quad P.O.D.)</del>
 * Dawn (formerly of Motherboard)
 * Mashanti (formerly of the Blue Jays)
 
@@ -62,7 +62,7 @@
 * Motherboard &ndash; Alice, Clayton, Dawn
 * Blue Jays &ndash; Cesar, Dakotah, Katrina, Mashanti
 * The IT Girls &ndash; Erica, <del>Lisa</del>, Valorie
-* Quad P.O.D. &ndash; Ambrea, Carlos, <del>Duane</del>, Victoria
+* Quad P.O.D. &ndash; Ambrea, <del>Carlos</del>, <del>Duane</del>, Victoria
 * TechAnonymous
-	* JavaScript Club
+	* JavaScript Club (acquired)
 	* Pocket Aces &ndash; Byron, <del>Jermaine</del>, <del>Osamah</del>

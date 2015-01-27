@@ -4,7 +4,7 @@ YWeb Career Academy (YWebCA) targets women and people of color, who are underrep
 
 Instruction for the course takes a "flipped classroom" approach where students, in conjunction with classroom instructors and industry experts, work at their own pace through online coursework. Instructors and volunteers are available to provide instructional materials and background information, answer questions, troubleshoot issues, provide additional content, and generally direct the class.
 
-Each lab day begins with a "standup" discussion in which students identify challenges they’ve experienced during the class and make co-learning plans for the day with their work groups. We then have two "sprints" of largely uninterrupted work time broken up by office yoga and a snack break. The class ends with another standup to discuss what was learned in the class that day.
+Each lab day consists of two activities separated by a yoga and snack break and a "standup" discussion in which students share news, identify challenges they’ve experienced during the class, and make co-learning plans for the day with their work groups. Our activities range from hearing guest speakers to demoing projects to pairing on worksheets, with the default activity being uninterrupted work time.
 
 We currently have a "hot room" and "cold room" where teams can work in a noisy or quiet environment respectively.
 
