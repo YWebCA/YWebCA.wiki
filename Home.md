@@ -16,12 +16,12 @@ The pseudo-selector bounty has been claimed by Victoria and Erica.
 
 -----
 
-## Week 10 (20 - 22 January 2015)
+## Week 11 (26&ndash;29 January 2015)
 
 ### What's Due?
 
+* It's catch-up week!
 * If you have not turned in your mood board, it is late. Get it in!
-* **DEMO DAY** for our portfolio sites has been moved to Monday 26 January 2015.
 
 #### [What's due for you?](https://github.com/adorableio/YWebCA/wiki/whats-due)
 
@@ -29,15 +29,9 @@ The pseudo-selector bounty has been claimed by Victoria and Erica.
 
 ### Today's Content
 
-Visitors:
-
-* Speaker: Gregory St. Fort from LetsKeepBuilding
-* Workshop: Kristen will be doing resume one-on-ones.
-* Volunteer: Zachery is here to help.
+* **DEMO DAY** is in the second half of class today.
 
 ### Nice to Know
-
-The [Command Line `cp` worksheet](https://github.com/adorableio/YWebCA/wiki/cp) has been tweaked to be less confusing.
 
 ### Free Study Time To-do List
 
@@ -76,13 +70,13 @@ The [Command Line `cp` worksheet](https://github.com/adorableio/YWebCA/wiki/cp) 
 4. Put your portfolio site on the YWebCA repo
 5. Start on JavaScript or take a detour to learn Sass.
 
-## Week 11 and On
+## Week 12 and On
 
-* Week 11
+* Week 13
     * Everyone: Git!
     * Catching up on CSS and the Command Line Crash Course
-* Week 12 - More Git
-* Week 13? - Everyone starts JavaScript.
+* Week 14 - More Git
+* Week 15? - Everyone starts JavaScript.
 
 -----
 

@@ -1,19 +1,19 @@
 ## Daily Schedule
 
 * <1700 &ndash; Social time
-* 1700-1730 &ndash; Work time
-* 1730-1745 &ndash; Standup
-* 1745-1900 &ndash; Activity One
-    * Lecture
+* 1700&ndash;1800 &ndash; Work time
+* 1800&ndash;1900 &ndash; Activity One
     * Guest speaker
     * Soft skills workshop
     * Default: Sprint
-* 1900-1915 &ndash; Yoga and snack break
-* 1915 &ndash; Discussion
-* 1930-2045 &ndash; Activity Two
-    * Demo / Teach the Class Something
+* 1900&ndash;1915 &ndash; Yoga and snack break
+* 1915 &ndash; Standup
+* 1930&ndash;2100 &ndash; Activity Two
+    * Demo / [Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/teach-the-class-something)
+    * Code School video
+    * [STAR WARR](https://github.com/adorableio/YWebCA/wiki/star-warr) worksheet
     * Default: Sprint
-* 2045 &ndash; Wrapup standup
+* >2100 &ndash; Pack up
 
 ## Lab Diary
 
@@ -259,7 +259,11 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>20</b>
-        <p>N/A</p>
+        <p>
+          Kevin Altman<br/>
+          Scott Hasse<br/>
+          Ryland Herrick
+        </p>
       </td>
       <td>
         <b>21</b>
@@ -268,18 +272,18 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       <td>
         <p><b>22</b></p>
         <p><i>Speaker: Gregory St. Fort - <a href="http://www.letskeepbuilding.com">Let's Keep Building</a></i></p>
-        <p><i>Workshop: Kristen Brock-Petroshius</i></p>
+        <p>Zachery Moneypenny</p>
       </td>
     </tr>
     <tr>
       <td>
         <b>26</b>
         <p><i>DEMO DAY</i></p>
-        <p>TCS: Yeng</p>
       </td>
       <td>
-        <b>27</b>
+        <p><b>27</b></p>
         <p><i>Speaker: Bob Samuels - Widen Enterprises</i></p>
+        <p>TCS: Yeng</p>
       </td>
       <td>
         <b>28</b>
@@ -343,16 +347,18 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     </tr>
     <tr>
       <td>
-        <b>16</b>
+        <p><b>16</b></p>
         <p>TCS: Carlos</p>
+        <p><i>Workshop: Mock Interviews with Zachery</i></p>
       </td>
       <td>
         <b>17</b>
-        <p>N/A</p>
+        <p><i>Workshop: Mock Interviews with Zachery</i></p>
       </td>
       <td>
-        <b>18</b>
+        <p><b>18</b></p>
         <p>TCS: N/A</p>
+        <p><i>Workshop: Mock Interviews with Zachery</i></p>
       </td>
       <td>
         <b>19</b>
