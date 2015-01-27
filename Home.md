@@ -119,6 +119,7 @@ We will let you know here and in class as we work to incorporate this wishlist i
 * [Extreme Weather Policy](https://github.com/adorableio/YWebCA/wiki/Weather-Policy)
 * [Team list and contact information](https://github.com/adorableio/YWebCA/wiki/Roster)
 * [Industry Visitors' Biographical Information](https://github.com/adorableio/YWebCA/wiki/visitors)
+* [Mentorship List](https://github.com/adorableio/YWebCA/wiki/mentor-list)
 
 ### Class Mechanics
 
