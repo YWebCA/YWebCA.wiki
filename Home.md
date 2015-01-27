@@ -44,6 +44,8 @@ Speaker: Bob Samuels of Widen
 
 Scott Hasse wants to show us some cool stuff with Arduino while we're at Sector67, so go ahead and install the Arduino IDE from Google Drive before Wednesday, and bring your laptop on our site visit.
 
+Code School has been acquired by Pluralsight, so now you can get a free trial of their courses. There are a lot!
+
 ### Free Study Time To-do List
 
 1. Do your worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
