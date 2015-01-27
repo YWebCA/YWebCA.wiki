@@ -273,9 +273,9 @@ Absolute positioning gets the `bg` `div` out of the way of any children that may
 
 Please note that the plural forms: *ellipses*, while spelled the same, are pronounced differently.
 
-    ellipse  &rarr; ellipses = [eh-LIPS-es]
+> ellipse  &rarr; ellipses = [eh-LIPS-es]
 
-    ellipsis &rarr; ellipses = [eh-LIPS-EES]
+> ellipsis &rarr; ellipses = [eh-LIPS-EES]
 
 -----
 
