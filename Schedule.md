@@ -282,8 +282,14 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <p><b>27</b></p>
-        <p><i>Speaker: Bob Samuels - Widen Enterprises</i></p>
+        <p><i>Speaker: Bob Samuels &ndash; Widen Enterprises</i></p>
         <p>TCS: Yeng</p>
+        <p>
+          Jen<br/>
+          Ryland<br/>
+          Scott<br/>
+          Nathan Stier &ndash; <a href="http://host.madison.com/">Madison.com</a>
+        </p>
       </td>
       <td>
         <b>28</b>
@@ -291,6 +297,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>29</b>
+        <p><i>DEMO DAY</i></p>
         <p><i>Workshop: Kristen Brock-Petroshius</i></p>
       </td>
     </tr>

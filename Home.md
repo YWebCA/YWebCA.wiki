@@ -22,6 +22,7 @@ The pseudo-selector bounty has been claimed by Victoria and Erica.
 
 * It's catch-up week!
 * If you have not turned in your mood board, it is late. Get it in!
+* You have the week to get your portfolio site totally finished (minus content). The **real** Demo Day is the second half of class on Thursday.
 
 #### [What's due for you?](https://github.com/adorableio/YWebCA/wiki/whats-due)
 
@@ -29,9 +30,19 @@ The pseudo-selector bounty has been claimed by Victoria and Erica.
 
 ### Today's Content
 
-* **DEMO DAY** is in the second half of class today.
+Please take the [curriculum feedback form](https://docs.google.com/forms/d/1GAXugMngT7SvMfqnNqI72S8pJnIBXcCKceB1NJ4REdo/viewform?usp=send_form) as soon as possible so we can change our course course (pardon the pun) as necessary.
+
+Visitors:
+* Jen
+* Ryland
+* Scott
+* Nathan Stier &ndash; <a href="http://host.madison.com/">Madison.com (Capital Newspapers)</a>
+
+Speaker: Bob Samuels of Widen
 
 ### Nice to Know
+
+Scott Hasse wants to show us some cool stuff with Arduino while we're at Sector67, so go ahead and install the Arduino IDE from Google Drive before Wednesday, and bring your laptop on our site visit.
 
 ### Free Study Time To-do List
 
