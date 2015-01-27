@@ -115,6 +115,7 @@
 * [W3C - Collapsing Margins](http://www.w3.org/TR/CSS2/box.html#collapsing-margins)
 * [David Calhoun - When to Base-64 Encode Images (And When Not To)](http://davidbcalhoun.com/2011/when-to-base64-encode-images-and-when-not-to/)
 * [CSS-Tricks - Pseudo Elements](http://css-tricks.com/pseudo-element-roundup/)
+* [Froont - Positioning in Web Design](http://blog.froont.com/positioning-in-web-design/)
 
 -----
 
