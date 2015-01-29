@@ -4,12 +4,6 @@ This is our portal to everything there is to know about our class!
 
 ## Announcements and Reminders
 
-***Please remember that everything you need to know material-wise and everything you need to do project-wise is in the [curriculum](https://github.com/adorableio/YWebCA/wiki/Curriculum).***
-
-Don't have the most recent information on your wiki home page? **REFRESH YOUR BROWSER**
-
-The pseudo-selector bounty has been claimed by Victoria and Erica.
-
 \#Hypebrrnation details are *tentatively*:
 > When: Friday 20 February 2015, doors at 6:30, first speaker at 7pm, goes until 11:30
 > Where: Tripp Commons @ the Memorial Union
@@ -21,8 +15,6 @@ The pseudo-selector bounty has been claimed by Victoria and Erica.
 ### What's Due?
 
 * It's catch-up week!
-* If you have not turned in your mood board, it is late. Get it in!
-* You have the week to get your portfolio site totally finished (minus content). The **real** Demo Day is the second half of class on Thursday. If you're going to be absent Thursday, you *must* request an extension or your will *not* get credit for the demo.
 * Please take the [curriculum feedback form](https://docs.google.com/forms/d/1GAXugMngT7SvMfqnNqI72S8pJnIBXcCKceB1NJ4REdo/viewform?usp=send_form) as soon as possible so we can change our course course (pardon the pun) as necessary.
 
 #### [What's due for you?](https://github.com/adorableio/YWebCA/wiki/whats-due)
@@ -31,13 +23,10 @@ The pseudo-selector bounty has been claimed by Victoria and Erica.
 
 ### Today's Content
 
-***SITE VISIT:***
+* Standup at 6pm
+* DEMO DAY! at 7pm
 
-Sector67<br/>
-2100 Winnebago Street<br/>
-Madison, WI 53704
-
-We will probably not return to the YEC after our visit, so do not plan on it.
+#### Nice to Know
 
 Code School has been acquired by Pluralsight, so now you can get a free trial of their courses. There are a lot!
 
