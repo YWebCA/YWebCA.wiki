@@ -16,6 +16,7 @@
         <th>Bryan</th>
         <td>Mood board</td>
         <td>Curriculum feedback survey</td>
+        <td>extra credit proposal or check-in</td>
     </tr>
     <tr>
         <th>Byron</th>

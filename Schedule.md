@@ -281,9 +281,8 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
         <p><i>DEMO DAY</i></p>
       </td>
       <td>
-        <p><b>27</b></p>
+        <b>27</b>
         <p><i>Speaker: Bob Samuels &ndash; Widen Enterprises</i></p>
-        <p>TCS: Yeng</p>
         <p>
           Jen<br/>
           Ryland<br/>
@@ -293,12 +292,13 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>28</b>
-        <p><i>SITE VISIT: <a href="http://www.sector67.org/blog/">Sector 67</a>?</i></p>
+        <p><i>SITE VISIT: <a href="http://www.sector67.org/blog/">Sector 67</a></i></p>
       </td>
       <td>
         <b>29</b>
         <p><i>DEMO DAY</i></p>
         <p><i>Workshop: Kristen Brock-Petroshius</i></p>
+        <p>TCS: Yeng</p>
       </td>
     </tr>
   </tbody>

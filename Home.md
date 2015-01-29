@@ -23,6 +23,7 @@ The pseudo-selector bounty has been claimed by Victoria and Erica.
 * It's catch-up week!
 * If you have not turned in your mood board, it is late. Get it in!
 * You have the week to get your portfolio site totally finished (minus content). The **real** Demo Day is the second half of class on Thursday. If you're going to be absent Thursday, you *must* request an extension or your will *not* get credit for the demo.
+* Please take the [curriculum feedback form](https://docs.google.com/forms/d/1GAXugMngT7SvMfqnNqI72S8pJnIBXcCKceB1NJ4REdo/viewform?usp=send_form) as soon as possible so we can change our course course (pardon the pun) as necessary.
 
 #### [What's due for you?](https://github.com/adorableio/YWebCA/wiki/whats-due)
 
@@ -30,19 +31,13 @@ The pseudo-selector bounty has been claimed by Victoria and Erica.
 
 ### Today's Content
 
-Please take the [curriculum feedback form](https://docs.google.com/forms/d/1GAXugMngT7SvMfqnNqI72S8pJnIBXcCKceB1NJ4REdo/viewform?usp=send_form) as soon as possible so we can change our course course (pardon the pun) as necessary.
+***SITE VISIT:***
 
-Visitors:
-* Jen
-* Ryland
-* Scott
-* Nathan Stier &ndash; <a href="http://host.madison.com/">Madison.com (Capital Newspapers)</a>
+Sector67<br/>
+2100 Winnebago Street<br/>
+Madison, WI 53704
 
-Speaker: Bob Samuels of Widen
-
-### Nice to Know
-
-Scott Hasse wants to show us some cool stuff with Arduino while we're at Sector67, so go ahead and install the Arduino IDE from Google Drive before Wednesday, and bring your laptop on our site visit.
+We will probably not return to the YEC after our visit, so do not plan on it.
 
 Code School has been acquired by Pluralsight, so now you can get a free trial of their courses. There are a lot!
 
@@ -57,8 +52,6 @@ Code School has been acquired by Pluralsight, so now you can get a free trial of
     6. [`mv`](https://github.com/adorableio/YWebCA/wiki/mv)
 2. Be caught up on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) [Command Line Crash Course](http://cli.learncodethehardway.org/book/) so that we can continue. We have finished `mv`.
 2. Portfolio Sites
-    * Your mood boards should be done and sent to me. Even if you miss the deadline, late is better than never.
-    * Wireframes and skeletons should be finished.
     * Remember to respect copyright law when choosing art and photos for your site!
     * **DEMO DAY is Thursday.** If you are going to be absent, request an extension *before* Thursday.
 3. Finish the [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS):
@@ -85,10 +78,10 @@ Code School has been acquired by Pluralsight, so now you can get a free trial of
 
 ## Week 12 and On
 
-* Week 13
-    * Everyone: Git!
+* Week 12 - 13
     * Catching up on CSS and the Command Line Crash Course
-* Week 14 - More Git
+    * Others can forge ahead or create new projects
+* Week 14 - Everyone Git!
 * Week 15? - Everyone starts JavaScript.
 
 -----
