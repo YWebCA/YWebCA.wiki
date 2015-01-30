@@ -14,42 +14,50 @@ This is our portal to everything there is to know about our class!
 
 ### What's Due?
 
-* It's catch-up week!
-* Please take the [curriculum feedback form](https://docs.google.com/forms/d/1GAXugMngT7SvMfqnNqI72S8pJnIBXcCKceB1NJ4REdo/viewform?usp=send_form) as soon as possible so we can change our course course (pardon the pun) as necessary.
-
 #### [What's due for you?](https://github.com/adorableio/YWebCA/wiki/whats-due)
+
+* Please take the [curriculum feedback form](https://docs.google.com/forms/d/1GAXugMngT7SvMfqnNqI72S8pJnIBXcCKceB1NJ4REdo/viewform?usp=send_form) as soon as possible so we can change our course course (pardon the pun) as necessary.
 
 #### [Extracurricular Projects Status](https://github.com/adorableio/YWebCA/wiki/projects)
 
 ### Today's Content
 
-* Standup at 6pm
-* DEMO DAY! at 7pm
+* 5&ndash;6 &ndash; solo work
+* 6 &ndash; break
+* 6:15 &ndash; standup
 
 #### Nice to Know
 
 Code School has been acquired by Pluralsight, so now you can get a free trial of their courses. There are a lot!
 
+##### Computer Science Career Expo
+
+* When: February 9th, 5:30 - 6:30pm
+* Where: Herzing University Campus
+* Bring:
+    * Your 30 second elevator speech
+    * Business professional attire
+    * Professional Portfolio Pieces
+    * Resumes, References, Letters of Recommendation
+
 ### Free Study Time To-do List
 
-1. Do your worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
-    1. [Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
-    2. [Markdown](https://github.com/adorableio/YWebCA/wiki/markdown)
-    3. [`pushd` and `popd`](https://github.com/adorableio/YWebCA/wiki/pushd-popd)
-    4. [`touch`](https://github.com/adorableio/YWebCA/wiki/touch)
-    5. [`cp`](https://github.com/adorableio/YWebCA/wiki/cp)
-    6. [`mv`](https://github.com/adorableio/YWebCA/wiki/mv)
-2. Be caught up on the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge) [Command Line Crash Course](http://cli.learncodethehardway.org/book/) so that we can continue. We have finished `mv`.
-2. Portfolio Sites
-    * Remember to respect copyright law when choosing art and photos for your site!
-    * **DEMO DAY is Thursday.** If you are going to be absent, request an extension *before* Thursday.
-3. Finish the [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS):
-    * I am filling out the instructor notes for [Fundamentals of Design](https://github.com/adorableio/YWebCA/wiki/CSS#fundamentals-of-design). Don't miss them if you're already past this point.
-    * Coming soon: [Screencasts](https://github.com/adorableio/YWebCA/wiki/CSS#screencasts)
-4. Don't forget to [blog](https://github.com/adorableio/YWebCA/wiki/Career-Blog)!
-5. Extra credit projects. Make sure you check in weekly with a sign of life, a proposal, or an hours log.
-6. Check [the schedule](https://github.com/adorableio/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
-7. #Hypebrrnation preparations
+1. "Last semester" catch up (**optional**)
+    1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
+        1. [Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
+        2. [Markdown](https://github.com/adorableio/YWebCA/wiki/markdown)
+        3. [`pushd` and `popd`](https://github.com/adorableio/YWebCA/wiki/pushd-popd)
+        4. [`touch`](https://github.com/adorableio/YWebCA/wiki/touch)
+        5. [`cp`](https://github.com/adorableio/YWebCA/wiki/cp)
+        6. [`mv`](https://github.com/adorableio/YWebCA/wiki/mv)
+    2. [Command Line Crash Course](http://cli.learncodethehardway.org/book/) up through `mv`.
+    3. [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS):
+        * I am filling out the instructor notes for [Fundamentals of Design](https://github.com/adorableio/YWebCA/wiki/CSS#fundamentals-of-design). Don't miss them if you're already past this point.
+        * Coming soon: [Screencasts](https://github.com/adorableio/YWebCA/wiki/CSS#screencasts)
+2. Don't forget to [blog](https://github.com/adorableio/YWebCA/wiki/Career-Blog)!
+3. Extra credit projects. Make sure you check in weekly with a sign of life, a proposal, or an hours log.
+4. Check [the schedule](https://github.com/adorableio/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
+5. #Hypebrrnation preparations
     * 10-15 minutes. Short is fine, but don't go over.
     * See [Francisco's big list of talking points](https://docs.google.com/document/d/1k31E9pmowtTygafitUnrqsutJLovgZdreKrGix6hjvI/edit) for ideas.
     * Everyone is welcome to come. Be prepared to be asked questions similar to the speakers. How did you get into YWeb and why? What's your takeaway?

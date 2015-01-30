@@ -3,7 +3,7 @@
 <table>
     <tr>
         <th>Alice</th>
-        <td>Curriculum feedback survey</td>
+        <td>:)</td>
     </tr>
     <tr>
         <th>Ambrea</th>
@@ -22,16 +22,16 @@
         <th>Byron</th>
         <td>extra credit hours log</td>
         <td>#Hypebrrnation talk</td>
-        <td>Curriculum feedback survey</td>
     </tr>
     <tr>
         <th>Cesar</th>
         <td>extra credit proposal or check-in</td>
         <td>Curriculum feedback survey</td>
+        <td>portfolio site demo make-up</td>
     </tr>
     <tr>
         <th>Clayton</th>
-        <td>Curriculum feedback survey</td>
+        <td>:)</td>
     </tr>
     <tr>
         <th>Dakotah</th>
@@ -42,7 +42,6 @@
     <tr>
         <th>Dawn</th>
         <td>#Hypebrrnation talk</td>
-        <td>Curriculum feedback survey</td>
     </tr>
     <tr>
         <th>Elizabeth</th>
@@ -53,7 +52,6 @@
     <tr>
         <th>Erica</th>
         <td>#Hypebrrnation talk</td>
-        <td>Curriculum feedback survey</td>
     </tr>
     <tr>
         <th>Francisco</th>
@@ -68,7 +66,6 @@
         <th>La'Shawna</th>
         <td>#Hypebrrnation talk</td>
         <td>extra credit proposal or check-in</td>
-        <td>Curriculum feedback survey</td>
     </tr>
     <tr>
         <th>Mashanti</th>
@@ -84,11 +81,12 @@
         <td>Mood board</td>
         <td>extra credit proposal or check-in</td>
         <td>Curriculum feedback survey</td>
+        <td>portfolio site demo make-up</td>
     </tr>
     <tr>
         <th>Yeng</th>
         <td>extra credit proposal or check-in</td>
-        <td>Teach the Class Something: 26 Jan</td>
+        <td>Pack up your TCS presentation for Annalise (and also put it on your portfolio)</td>
         <td>#Hypebrrnation talk</td>
         <td>Curriculum feedback survey</td>
     </tr>
