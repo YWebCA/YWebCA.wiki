@@ -32,12 +32,14 @@ Visitors:
 * 6 &ndash; mini break
 * 6:10
     * Standup
+    * Jen & Jim's #HypeBrr update
     * Good news, everyone!
     * Lecture activity
 * 7 &ndash; break
 * 7:15+
+    * Alice presents her portfolio website
     * Erica Teaches the Class Something
-    * ???
+    * Lecture activity
 
 #### Nice to Know
 
