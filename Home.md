@@ -32,6 +32,7 @@ Visitors:
 * 6 &ndash; mini break
 * 6:10
     * Standup
+    * Good news, everyone!
     * Lecture activity
 * 7 &ndash; break
 * 7:15+

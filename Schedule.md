@@ -175,7 +175,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>11</b>
-        <p><i>SITE VISIT: <a href="http://www.hardindd.com/">Hardin Design & Development</a></i></p>
+        <p><i>SITE VISIT: <a href="http://www.hardindd.com/">Hardin Design &amp; Development</a></i></p>
       </td>
     </tr>
     <tr>
@@ -412,7 +412,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     <tr>
       <td>
         <b>2</b>
-        <p>TCS: N/A</p>
+        <p>TCS: Francisco</p>
       </td>
       <td>
         <b>3</b>
