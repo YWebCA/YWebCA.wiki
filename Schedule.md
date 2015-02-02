@@ -330,7 +330,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>5</b>
-        <p><i>Speaker: Rachel Krinsky - YWCA Madison</i></p>
+        <p><i>Speaker: Rachel Krinsky &ndash; YWCA Madison</i></p>
       </td>
     </tr>
     <tr>

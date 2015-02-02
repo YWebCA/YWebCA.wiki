@@ -10,7 +10,7 @@ This is our portal to everything there is to know about our class!
 
 -----
 
-## Week 11 (26&ndash;29 January 2015)
+## Week 12 (2&ndash;5 February 2015)
 
 ### What's Due?
 
@@ -22,11 +22,25 @@ This is our portal to everything there is to know about our class!
 
 ### Today's Content
 
+Visitors:
+
+* Nathan
+* Jim
+* Jen
+
 * 5&ndash;6 &ndash; solo work
-* 6 &ndash; break
-* 6:15 &ndash; standup
+* 6 &ndash; mini break
+* 6:10
+    * Standup
+    * Lecture activity
+* 7 &ndash; break
+* 7:15+
+    * Erica Teaches the Class Something
+    * ???
 
 #### Nice to Know
+
+\#HypeBrr photo opportunity with Julie.
 
 Code School has been acquired by Pluralsight, so now you can get a free trial of their courses. There are a lot!
 
