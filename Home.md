@@ -28,6 +28,8 @@ Visitors:
 * Jim
 * Jen
 
+Schedule:
+
 * 5&ndash;6 &ndash; solo work
 * 6 &ndash; mini break
 * 6:10

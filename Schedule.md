@@ -322,7 +322,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>3</b>
-        <p>N/A</p>
+        <p>Cesar's portfolio presentation</p>
       </td>
       <td>
         <b>4</b>
