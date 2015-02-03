@@ -131,6 +131,7 @@
 * [Normalize.css](http://necolas.github.io/normalize.css/)
 * [SpriteCow](http://www.spritecow.com/) &ndash; as tool for grabbing CSS from a sprite sheet
 * [Easings.net](http://easings.net) &ndash; Timing function cheat sheet (currently down, see Annalise for a local demo)
+* [Codrops' CSS Reference](http://tympanus.net/codrops/css_reference/)
 
 ## Project
 

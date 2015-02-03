@@ -24,23 +24,17 @@ This is our portal to everything there is to know about our class!
 
 Visitors:
 
-* Nathan
-* Jim
-* Jen
-
 Schedule:
 
 * 5&ndash;6 &ndash; solo work
 * 6 &ndash; mini break
 * 6:10
     * Standup
-    * Jen & Jim's #HypeBrr update
-    * Good news, everyone!
+    * Jeopardy!
     * Lecture activity
 * 7 &ndash; break
 * 7:15+
-    * Alice presents her portfolio website
-    * Erica Teaches the Class Something
+    * Cesar presents his portfolio website
     * Lecture activity
 
 #### Nice to Know
@@ -61,7 +55,9 @@ Code School has been acquired by Pluralsight, so now you can get a free trial of
 
 ### Free Study Time To-do List
 
-1. "Last semester" catch up (**optional**)
+1. Code School &ndash; JavaScript Roadtrip
+    1. Level 1: The Cliffs of Value
+2. "Last semester" catch up (**optional**)
     1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
         1. [Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
         2. [Markdown](https://github.com/adorableio/YWebCA/wiki/markdown)

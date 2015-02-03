@@ -82,12 +82,16 @@ Some ideas include:
             <td colspan="2">Undecided</td>
         </tr>
         <tr>
-            <th rowspan="2">Katrina</th>
+            <th rowspan="3">Katrina</th>
             <td>Overdrive band web page</td>
-            <td>Planning</td>
+            <td>???</td>
         </tr>
         <tr>
             <td>Photography promotion site</td>
+            <td>Iceboxed</td>
+        </tr>
+        <tr>
+            <td>Friend's website</td>
             <td>Planning</td>
         </tr>
         <tr>
