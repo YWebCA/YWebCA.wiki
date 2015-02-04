@@ -33,19 +33,19 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
   <tbody>
     <tr>
       <td>
-        <b>27</b>
+        <p><b>27</b></p>
         <p>N/A</p>
       </td>
       <td>
-        <b>28</b>
+        <p><b>28</b></p>
         <p>N/A</p>
       </td>
       <td>
-        <b>29</b>
+        <p><b>29</b></p>
         <p>Jen Remsik - <a href="src=http://www.adorable.io">Adorable IO</a></p>
       </td>
       <td>
-        <b>30</b>
+        <p><b>30</b></p>
         <p>Jim Remsik - <a href="src=http://www.adorable.io">Adorable IO</a></p>
       </td>
     </tr>
@@ -66,55 +66,55 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
   <tbody>
     <tr>
       <td>
-        <b>3</b>
+        <p><b>3</b></p>
         <p>N/A</p>
       </td>
       <td>
-        <b>4</b>
+        <p><b>4</b></p>
         <p>N/A</p>
       </td>
       <td>
-        <b>5</b>
+        <p><b>5</b></p>
         <p>N/A</p>
       </td>
       <td>
-        <b>6</b>
+        <p><b>6</b></p>
         <p>N/A</p>
       </td>
     </tr>
     <tr>
       <td>
-        <b>10</b>
+        <p><b>10</b></p>
         <p>Jim Remsik</p>
       </td>
       <td>
-        <b>11</b>
+        <p><b>11</b></p>
         <p>N/A</p>
       </td>
       <td>
-        <b>12</b>
+        <p><b>12</b></p>
         <p>N/A</p>
       </td>
       <td>
-        <b>13</b>
+        <p><b>13</b></p>
         <p><em>Soft Skills Activity: Team Building</em</p>
       </td>
     </tr>
     <tr>
       <td>
-        <b>17</b>
+        <p><b>17</b></p>
         <p>N/A</p>
       </td>
       <td>
-        <b>18</b>
+        <p><b>18</b></p>
         <p>Ryland Herrick - <a href="http://adorable.io">Adorable IO</a></p>
       </td>
       <td>
-        <b>19</b>
+        <p><b>19</b></p>
         <p>N/A</p>
       </td>
       <td>
-        <b>20</b>
+        <p><b>20</b></p>
         <p><em>CLASS CANCELED</em></p>
       </td>
     </tr>
@@ -140,11 +140,11 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
         <p><i>POTLUCK</i></p>
       </td>
       <td>
-        <b>2</b>
+        <p><b>2</b></p>
         <p>Ryland Herrick</p>
       </td>
       <td>
-        <b>3</b>
+        <p><b>3</b></p>
         <p><em>Makeup Day</em></p>
       </td>
       <td>
@@ -155,7 +155,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     </tr>
     <tr>
       <td>
-        <b>8</b>
+        <p><b>8</b></p>
         <p>
             Kevin Altman - <a href="http://www.adorable.io">Adorable IO</a><br />
             Jim Remsik
@@ -170,17 +170,17 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
         </p>
       </td>
       <td>
-        <b>10</b>
+        <p><b>10</b></p>
         <p>N/A</p>
       </td>
       <td>
-        <b>11</b>
+        <p><b>11</b></p>
         <p><i>SITE VISIT: <a href="http://www.hardindd.com/">Hardin Design &amp; Development</a></i></p>
       </td>
     </tr>
     <tr>
       <td>
-        <b>15</b>
+        <p><b>15</b></p>
         <p><i>Speaker: Kelly Rauwerdink - Bendyworks</i></p>
       </td>
       <td>
@@ -201,8 +201,6 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
   </tbody>
 </table>
 
-* Out-of-class mood board chats: Katrina, Clayton, Jonathan, Francisco, Lisa, Elizabeth, Briana, Valorie, Dakotah
-
 ### January
 
 <table>
@@ -217,29 +215,29 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
   <tbody>
     <tr>
       <td>
-        <b>5</b>
+        <p><b>5</b></p>
         <p><del>TCS: Ambrea</del></p>
       </td>
       <td>
-        <b>6</b>
+        <p><b>6</b></p>
         <p>N/A</p>
       </td>
       <td>
-        <b>7</b>
+        <p><b>7</b></p>
         <p><i>CLASS CANCELED</i></p>
       </td>
       <td>
-        <b>8</b>
+        <p><b>8</b></p>
         <p><i>CLASS CANCELED</i></p>
       </td>
     </tr>
     <tr>
       <td>
-        <b>12</b>
+        <p><b>12</b></p>
         <p>N/A</p>
       </td>
       <td>
-        <b>13</b>
+        <p><b>13</b></p>
         <p>Scott Hasse - <a href="http://flexion.us">Flexion</a></p>
       </td>
       <td>
@@ -248,17 +246,17 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
         <p>TCS: N/A</p>
       </td>
       <td>
-        <b>15</b>
+        <p><b>15</b></p>
         <p><i>Speaker: Kristen Brock-Petroshius - <a href="http://www.gsafewi.org/">GSafe</a></i></p>
       </td>
     </tr>
     <tr>
       <td>
-        <b>19</b>
-        <p>MARTIN LUTHER KING JR. DAY &ndash; NO CLASS</p>
+        <p><b>19</b></p>
+        <p><i>MARTIN LUTHER KING JR. DAY &ndash; NO CLASS</i></p>
       </td>
       <td>
-        <b>20</b>
+        <p><b>20</b></p>
         <p>
           Kevin Altman<br/>
           Scott Hasse<br/>
@@ -266,8 +264,8 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
         </p>
       </td>
       <td>
-        <b>21</b>
-        <p>TCS: N/A</p>
+        <p><b>21</b></p>
+        <p>N/A</p>
       </td>
       <td>
         <p><b>22</b></p>
@@ -277,25 +275,25 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     </tr>
     <tr>
       <td>
-        <b>26</b>
+        <p><b>26</b></p>
         <p><i>DEMO DAY</i></p>
       </td>
       <td>
-        <b>27</b>
+        <p><b>27</b></p>
         <p><i>Speaker: Bob Samuels &ndash; Widen Enterprises</i></p>
         <p>
-          Jen<br/>
-          Ryland<br/>
-          Scott<br/>
+          Jen Remsik<br/>
+          Ryland Herrick<br/>
+          Scott Hasse<br/>
           Nathan Stier &ndash; <a href="http://host.madison.com/">Madison.com</a>
         </p>
       </td>
       <td>
-        <b>28</b>
+        <p><b>28</b></p>
         <p><i>SITE VISIT: <a href="http://www.sector67.org/blog/">Sector 67</a></i></p>
       </td>
       <td>
-        <b>29</b>
+        <p><b>29</b></p>
         <p><i>DEMO DAY</i></p>
         <p>TCS: Yeng &ndash; CSS animation with JQuery</p>
       </td>
@@ -320,9 +318,9 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
         <p><b>2</b></p>
         <p>TCS: Erica &ndash; The Why (and a Little How) of Blogging</p>
         <p>
-          Nate<br/>
-          Jen<br/>
-          Jim<br/></p>
+          Nathan Stier<br/>
+          Jen Remsik<br/>
+          Jim Remsik<br/></p>
       </td>
       <td>
         <b>3</b>
@@ -330,7 +328,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <p><b>4</b></p>
-        <p><i>CLASS CANCELED</i></p>
+        <p><i>CLASS OPTIONAL</i></p>
         <p><del>TCS: La'Shawna</del></p>
         <p><del>Mic Funk &ndash; Bendyworks</del></p>
       </td>

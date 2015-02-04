@@ -10,7 +10,7 @@ This is our portal to everything there is to know about our class!
 
 ### EXTREME WEATHER ANNOUNCEMENT
 
-Class is **optional** today. Class is **canceled tomorrow**.
+Class is **optional** today, Wednesday 4 February 2015.
 
 -----
 
@@ -34,12 +34,11 @@ Schedule:
 * 6 &ndash; mini break
 * 6:10
     * Standup
-    * Jeopardy!
-    * Lecture activity
+    * Pair work
 * 7 &ndash; break
 * 7:15+
     * Cesar presents his portfolio website
-    * Lecture activity
+    * Pair work
 
 #### Nice to Know
 
