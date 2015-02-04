@@ -326,12 +326,13 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>3</b>
-        <p>N/A</p>
+        <p><i>CLASS OPTIONAL</i></p>
       </td>
       <td>
         <p><b>4</b></p>
-        <p>TCS: La'Shawna</p>
-        <p>Mic Funk &ndash; Bendyworks</p>
+        <p><i>CLASS CANCELED</i></p>
+        <p><del>TCS: La'Shawna</del></p>
+        <p><del>Mic Funk &ndash; Bendyworks</del></p>
       </td>
       <td>
         <p><b>5</b></p>
@@ -347,7 +348,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>10</b>
-        <p>N/A</p>
+        <p>Tiff Kim &ndash; Epic</p>
       </td>
       <td>
         <b>11</b>

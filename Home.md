@@ -8,6 +8,10 @@ This is our portal to everything there is to know about our class!
 > When: Friday 20 February 2015, doors at 6:30, first speaker at 7pm, goes until 11:30
 > Where: Tripp Commons @ the Memorial Union
 
+### EXTREME WEATHER ANNOUNCEMENT
+
+Class is **optional** today. Class is **canceled tomorrow**.
+
 -----
 
 ## Week 12 (2&ndash;5 February 2015)
