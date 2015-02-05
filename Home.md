@@ -8,7 +8,11 @@ This is our portal to everything there is to know about our class!
 > When: Friday 20 February 2015, doors at 6:30, first speaker at 7pm, goes until 11:30
 > Where: Tripp Commons @ the Memorial Union
 
+<br />
+
 -----
+
+<br />
 
 ## Week 12 (2&ndash;5 February 2015)
 
@@ -95,15 +99,11 @@ Code School has been acquired by Pluralsight, so now you can get a free trial of
 4. Put your portfolio site on the YWebCA repo
 5. Start on JavaScript or take a detour to learn Sass.
 
-## Week 12 and On
-
-* Week 12 - 13
-    * Catching up on CSS and the Command Line Crash Course
-    * Others can forge ahead or create new projects
-* Week 14 - Everyone Git!
-* Week 15? - Everyone starts JavaScript.
+<br />
 
 -----
+
+<br />
 
 ## Current state of the Class Betterment Project
 
@@ -120,7 +120,11 @@ The other day we identified a number of things that we could do to improve the c
 
 We will let you know here and in class as we work to incorporate this wishlist into our class infrastructure.
 
+<br />
+
 -----
+
+<br />
 
 ## Everything Else
 
