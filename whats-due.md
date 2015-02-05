@@ -59,6 +59,19 @@
         <td>#Hypebrrnation talk</td>
     </tr>
     <tr>
+        <th>Jonathan</th>
+        <td>Re-onboarding</td>
+        <td>Extracurricular hours log</td>
+        <td>Extra credit proposal or check-in</td>
+        <td>
+            Mood board<br/>
+            Wireframe<br/>
+            Skeleton<br/>
+            CSS<br/>
+            Presentation
+        </td>
+    </tr>
+    <tr>
         <th>Katrina</th>
         <td>#Hypebrrnation talk</td>
     </tr>
@@ -66,6 +79,7 @@
         <th>La'Shawna</th>
         <td>#Hypebrrnation talk</td>
         <td>extra credit proposal or check-in</td>
+        <td>Pick new date for TCS</td>
     </tr>
     <tr>
         <th>Mashanti</th>

@@ -28,17 +28,22 @@ Class is **optional** today, Wednesday 4 February 2015.
 
 Visitors:
 
+* Speaker: Rachel Krinsky &ndash; YWCA Madison
+
 Schedule:
 
 * 5&ndash;6 &ndash; solo work
 * 6 &ndash; mini break
 * 6:10
     * Standup
+    * Speaker: Rachel Krinsky
     * Pair work
 * 7 &ndash; break
-* 7:15+
+* 7:15
     * Cesar presents his portfolio website
     * Pair work
+* 8 &ndash; mini break
+* 8:10 &ndash; pair work
 
 #### Nice to Know
 
@@ -59,7 +64,9 @@ Code School has been acquired by Pluralsight, so now you can get a free trial of
 ### Free Study Time To-do List
 
 1. Code School &ndash; JavaScript Roadtrip
-    1. Level 1: The Cliffs of Value
+    * Level 1: Cliffs of Value
+        * 1.1 Booleans, The True Path&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/1/challenges/1)
+        * 1.7 Strings on Signs&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/1/challenges/7)
 2. "Last semester" catch up (**optional**)
     1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
         1. [Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
