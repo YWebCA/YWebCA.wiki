@@ -22,7 +22,11 @@ This is our portal to everything there is to know about our class!
 
 * Please take the [curriculum feedback form](https://docs.google.com/forms/d/1GAXugMngT7SvMfqnNqI72S8pJnIBXcCKceB1NJ4REdo/viewform?usp=send_form) as soon as possible so we can change our course course (pardon the pun) as necessary.
 
+<br />
+
 #### [Extracurricular Projects Status](https://github.com/adorableio/YWebCA/wiki/projects)
+
+<br />
 
 ### Today's Content
 
@@ -46,6 +50,8 @@ Schedule:
 * 8 &ndash; mini break
 * 8:10 &ndash; pair work
 
+<br />
+
 #### Nice to Know
 
 \#HypeBrr photo opportunity with Julie.
@@ -61,6 +67,8 @@ Code School has been acquired by Pluralsight, so now you can get a free trial of
     * Business professional attire
     * Professional Portfolio Pieces
     * Resumes, References, Letters of Recommendation
+
+<br />
 
 ### Free Study Time To-do List
 
@@ -87,6 +95,8 @@ Code School has been acquired by Pluralsight, so now you can get a free trial of
     * 10-15 minutes. Short is fine, but don't go over.
     * See [Francisco's big list of talking points](https://docs.google.com/document/d/1k31E9pmowtTygafitUnrqsutJLovgZdreKrGix6hjvI/edit) for ideas.
     * Everyone is welcome to come. Be prepared to be asked questions similar to the speakers. How did you get into YWeb and why? What's your takeaway?
+
+<br />
 
 ### Want to get ahead?
 
