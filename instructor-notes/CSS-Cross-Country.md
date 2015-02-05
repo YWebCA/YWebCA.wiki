@@ -1,12 +1,32 @@
-# Level 1: Frost-Proof Fundamentals
+# Code School: CSS Cross-Country
 
-## Errata
+###### Table of Contents
+
+* Level 1: Frost-Proof Fundamentals&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/1)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-1-frost-proof-fundamentals)
+* Level 2: Clear Carving&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/2)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-2-clear-carving)
+* Level 3: Box Bindings&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/3)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-3-box-bindings)
+* Level 4: Grooming Your Code&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/4)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-4-grooming-your-code)
+* Level 5: CSS Safety&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/5)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-5-css-safety)
+* Level 6: Image Issues&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/6)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-6-image-issues)
+* Level 7: Sprightly Slaloms&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/7)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-7-sprightly-slaloms)
+* Level 8: Pseudo Sitzmark&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/8)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-8-pseudo-sitzmark)
+* Wrapup&emsp;&bull;&emsp;[video](https://www.codeschool.com/account/courses/css-cross-country)
+
+<br/>
+
+## Level 1: Frost-Proof Fundamentals
+
+[Watch the video.](http://cssxcountry.codeschool.com/levels/1)
+
+<br/>
+
+### Errata
 
 At 3:12 the supplemental text reads *the second color definition for <strong>.downhill</strong> overrides the first*. Here, *.downhill* should read *.intro*.
 
------
+<br/>
 
-## Refactoring
+### Refactoring
 
 **Refactor** is a word you're going to hear *a lot*. It means to restructure your code to make it
 
@@ -20,9 +40,9 @@ Refactoring is intended to clean up the internal structure of your code but not 
 
 If you accidentally introduce bugs or break your code in a refactor, you might hear some cheeky developers call this "refucktoring." Like a lot of old-school programming jargon, it's probably best not to use this one in polite company. ;)
 
------
+<br/>
 
-## Compound Selectors
+### Compound Selectors
 
 Remember this from our [discussion of ID and class selectors](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#ids-and-classes)?
 
@@ -43,11 +63,15 @@ These sorts of selectors have a name: **compound selectors**. The above example 
     .apples.oranges { ... }    /* blue             */
     .oranges.apples { ... }    /* blue             */
 
------
+<br/>
 
-# Level 2: Clear Carving
+## Level 2: Clear Carving
 
-## Clearfix Boilerplate
+[Watch the video.](http://cssxcountry.codeschool.com/levels/2)
+
+<br/>
+
+### Clearfix Boilerplate
 
     .clearfix:before,
     .clearfix:after {
@@ -57,17 +81,21 @@ These sorts of selectors have a name: **compound selectors**. The above example 
     .clearfix:after { clear: both; }
     .clearfix { zoom: 1; }  /* IE6&7 */
 
------
+<br/>
 
-# Level 3: Box Bindings
+## Level 3: Box Bindings
 
-## Box Sizing
+[Watch the video.](http://cssxcountry.codeschool.com/levels/3)
+
+<br/>
+
+### Box Sizing
 
 Remember that the browser's default `box-sizing` is `content-box`. `border-box` is supported by all modern browers, but only Firefox supports `padding-box` as a possible value. The new CSS3 `box-sizing` attribute is super handy, but you should know how to use the default setup well because older browers don't support `border-box`. This video assumes `content-box`, the default.
 
------
+<br/>
 
-## A First Look at Scoping
+### A First Look at Scoping
 
 As we learned in the video, positioning an element as `absolute` makes it use the frame of reference of the nearest positioned ancestor. Now this is "near" in terms of ancestry&mdash;that is, a parent is "closer" than a grandparent. And, again, "positioned" means given a `position` *other than* `static`.
 
@@ -87,9 +115,9 @@ If I select `main` with CSS, the changes I make are inherited by its descendents
 
 Positioning an element absolutely does not change its scope in terms of CSS, but it does change its scope in terms of positioning. The element is removed from the normal flow. Its new positioning scope will be that of the closest related ancestor that is also positioned. If it doesn't have positioned ancestors, the scope will be the document, which is to say: the `html` element (*not* the `body` element, which, by default, is not positioned).
 
------
+<br/>
 
-## Z-Indexing
+### Z-Indexing
 
 So why is this thing called "z-index"? So far we've done a little bit of thinking about the browser window (really, the `html` element) having coordinates. The upper left corner of the element is the origin (0,0); to move to the right is the positive *x* direction; to move down is the positive *y* direction. Thus, left is negative *x* and up is negative *y*. This means that *z* is the space between the "front" and the "back" of the screen, all smooshed into one layer.
 
@@ -113,11 +141,15 @@ It's important to note that `z-index` has the same scoping as `position`. If an 
     child1 { z-index: 1;         }  /* underneath child2   */
     child2 { z-index: 2;         }  /* top of the stack    */
 
------
+<br/>
 
-# Level 4: Grooming Your Code
+## Level 4: Grooming Your Code
 
-## CSS Property Shorthands
+[Watch the video.](http://cssxcountry.codeschool.com/levels/4)
+
+<br/>
+
+### CSS Property Shorthands
 
     font: 16px/18px bold italic sans-serif;
     /* size/line-height weight style family */
@@ -146,9 +178,9 @@ Border also has its own shorthand for setting all four sides the same:
     border: 3px solid #ccc;
     /* width style color */
 
------
+<br/>
 
-## Centering Arbitrary Things
+### Centering Arbitrary Things
 
 We've seen a few times now that if you want to center things, there are different techniques to use based on what that thing is. Did you know you can center things vertically, too?
 
@@ -156,11 +188,15 @@ We've seen a few times now that if you want to center things, there are differen
 
 While you're at it, you might acquaint yourself with the [Flexible Box Layout Module](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Flexible_boxes)) which is amazing but [pretty new (and not supported in older browsers)](http://caniuse.com/#search=flex).
 
------
+<br/>
 
-# Level 5: CSS Safety
+## Level 5: CSS Safety
 
-## Design Themes
+[Watch the video.](http://cssxcountry.codeschool.com/levels/5)
+
+<br/>
+
+### Design Themes
 
 Burried in this brief chat about specificity lies a very important point. Any time you are building CSS (this is easier to do from scratch), you want to work from general to specific. Write "default" styles for basic elements like headlines, paragraphs, links, list items, blockquotes, i/b/em/strong, etc. Even before you do that, create a default background and copy styling for your body.
 
@@ -168,11 +204,15 @@ Once your basic defaults are in place, start building large "widgets." Make the 
 
 Now it's time for the nitty-gritty. Styling specifics, like how a particular list looks in a particular section, should be overrides of the default styles. Special states like "active" or "featured" should be classes that can be applied to different kinds of elements. Here, it's okay to use selectors like `aside li.featured`, but definitely save these things for last, when you know why and how to visually offset that featured list item in the context of an aside.
 
------
+<br/>
 
-# Level 6: Image Issues
+## Level 6: Image Issues
 
-## What's a CMS?
+[Watch the video.](http://cssxcountry.codeschool.com/levels/6)
+
+<br/>
+
+### What's a CMS?
 
 CMS stands for Content Management System.
 
@@ -186,20 +226,24 @@ There are thousands of CMSes out there, written in any language you can imagine.
 
 [900dpi](http://900dpi.com/) is a hosted CMS, managed through Dropbox, built for web-savvy designers. As this is a front-end course, 900dpi seems a great way to get your feet wet with a CMS with the added bonus of Dropbox's version control.
 
------
+<br/>
 
-# Level 7: Sprightly Slaloms
+## Level 7: Sprightly Slaloms
 
-## Text Replacement
+[Watch the video.](http://cssxcountry.codeschool.com/levels/7)
+
+<br/>
+
+### Text Replacement
 
 Okay, so I am not a fan of `text-indent` as a solution for this problem. First of all, the text still affects the size of the container. Second, this sort of thing is technically against Google's recommendations and could be subject to blacklisting. I mentioned this fix in [Front-End Foundations 4.1](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#41---content-images):
 
-### HTML
+#### HTML
     <header>
         <h1>Super awesome searchable title with keywords</h1>
     </header>
 
-### CSS
+#### CSS
     header { background-image: url('images/site-logo.png'); }
     h1 { 
         position: absolute;
@@ -208,9 +252,9 @@ Okay, so I am not a fan of `text-indent` as a solution for this problem. First o
 
 Your mileage may vary.
 
------
+<br/>
 
-## Sprites and Animation
+### Sprites and Animation
 
 Sprites are a bit new to web design, but did you know that they're one of the oldest methods of animating computer graphics?
 
@@ -222,9 +266,9 @@ CSS animation and the 3D stuff we normally think of as animation functions in mu
 
 Check out [easings.net](http://easings.net) for a cool timing function cheat sheet.
 
------
+<br/>
 
-## Placeholder URLs
+### Placeholder URLs
 
 In this lesson and elsewhere you may have seen something like this:
 
@@ -262,11 +306,15 @@ To take it one step further, let's turn that absolute path into a relative one. 
 
 (If you were to actually click it, it would just take you to the top of the page.)
 
------
+<br/>
 
-# Level 8: Pseudo Sitzmark
+## Level 8: Pseudo Sitzmark
 
-## Algebra
+[Watch the video.](http://cssxcountry.codeschool.com/levels/8)
+
+<br/>
+
+### Algebra
 
 We warned you that there would be math. Well, here it is. the `nth` pseudo-selectors take functions that specify which elements to select, in the form
 
@@ -284,7 +332,7 @@ This function describes operations that are applied to integer values of <i>n</i
 An easy example is targeting all the even elements with the function `2n`:
 
      n     2n + 0     2n
-    ---  ----------  ----
+    ---  ----------------
      0    2(0) + 0    0
      1    2(1) + 0    2
      2    2(2) + 0    4
@@ -293,7 +341,7 @@ An easy example is targeting all the even elements with the function `2n`:
 As you can see, `:nth-of-type(2n)` would target the second, fourth, and sixth elements, etc. What about the odd ones?
 
      n     2n + 1     =
-    ---  ----------  ---
+    ---  ---------------
      0    2(0) + 1    1
      1    2(1) + 1    3
      2    2(2) + 1    5
@@ -302,7 +350,7 @@ As you can see, `:nth-of-type(2n)` would target the second, fourth, and sixth el
 You can create any linear function using integers for <i>a</i> and <i>b</i>. The following one targets the first three elements:
 
      n     -1n + 3     =
-    ---  -----------  ---
+    ---  ----------------
      0    -1(0) + 3    3
      1    -1(1) + 3    2
      2    -1(2) + 3    1

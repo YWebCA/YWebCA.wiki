@@ -1,8 +1,39 @@
-# Level 1 - HTML
+# Code School: Front-End Foundations
+
+###### Table of Contents
+
+* Level 1: HTML
+    * [video 1.1 HTML Tags](http://campus.codeschool.com/courses/front-end-foundations/level/1/section/1/video/1)
+    * [video 1.8 HTML Links](http://campus.codeschool.com/courses/front-end-foundations/level/1/section/2/video/1)
+    * [notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#level-1---html)
+* Level 2: CSS
+    * 2.1 CSS Selectors&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/1/video/1)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#21---css-selectors)
+    * 2.3 Hexadecimal Color&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/2/video/1)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#23---hexadecimal-color)
+    * 2.7 The Box Model&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/3/video/1)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#27---the-box-model)
+* Level 3: Classes and Layout
+    * 3.1 CSS Selectors&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/1/video/1)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#31---css-selectors)
+    * 3.5 divs and Layout&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/2/video/1)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#35---divs-and-layout)
+* Level 4: Images
+    * 4.1 Content Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/1/video/1)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#41---content-images)
+    * 4.10 Background Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/2/video/1)
+    * 4.15 Floating Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/3/video/1)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#415---floating-images)
+* Level 5: Fonts and Forms
+    * 5.1 Adjusting Font Styles&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/5/section/1/video/1)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#51---adjusting-font-styles)
+    * 5.8 Creating Web Forms&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/5/section/2/video/1)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#58---creating-web-forms)
+
+<br />
+
+-----
+
+<br />
+
+## Level 1 - HTML
 
 Please note that this course covers HTML4 content, not HTML5 standards.
 
-## The Smallest Possible HTML5 Document
+<br />
+
+### The Smallest Possible HTML5 Document
 
     <!DOCTYPE html>
     <html>
@@ -17,11 +48,15 @@ Please note that this course covers HTML4 content, not HTML5 standards.
 
 This is called "boilerplate."
 
-## The Anatomy of an Element Tag
+<br />
+
+### The Anatomy of an Element Tag
 
 ![Element Tag Diagram](https://github.com/adorableio/YWebCA/wiki/images/tag-diagram.jpg)
 
-## The Anchor Tag
+<br />
+
+### The Anchor Tag
 
 Fun fact: the `<a>` tag can be used to link to elements within a page. For example, in `index.html` you could have
 
@@ -39,15 +74,25 @@ from somewhere else in `index.html`. The relative path from a different page is
 
 ![The Power of Anchors](https://github.com/adorableio/YWebCA/wiki/images/anchor-link2.jpg)
 
+<br />
+
 -----
 
-# Level 2 - CSS
+<br />
 
-## 2.1 - CSS Selectors
+## Level 2 - CSS
 
-### Curious about what the DOM is and how it works? Check out [this sweet Wikipedia article](http://en.wikipedia.org/wiki/Document_Object_Model).
+### 2.1 - CSS Selectors
 
-### Important vocabulary:
+[Watch the video.](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/1/video/1)
+
+<br />
+
+#### Curious about what the DOM is and how it works? Check out [this sweet Wikipedia article](http://en.wikipedia.org/wiki/Document_Object_Model).
+
+<br />
+
+#### Important vocabulary:
 
 This is a "rule":
 
@@ -55,19 +100,29 @@ This is a "rule":
         property: value;    /* This line is called a "declaration" */
     }
 
-### Pseudo-selectors
+<br />
+
+#### Pseudo-selectors
 
 **Pseudo-selectors**, or **pseudo-class selectors**, are sufixes you can add to selectors to specify particular states or sequences of the elements you're selecting. They use the syntax
 
     selector:suffix { ... }
 
-### Please see [this MDN artcile](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Selectors) for a great explanation of everything to do with selectors.
+<br />
 
+#### Please see [this MDN artcile](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/Selectors) for a great explanation of everything to do with selectors.
+
+<br />
 -----
+<br />
 
-## 2.3 - Hexadecimal Color
+### 2.3 - Hexadecimal Color
 
-### Counting in Binary
+[Watch the video.](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/2/video/1)
+
+<br />
+
+#### Counting in Binary
 
 The everyday number system we use is called "decimal," which means "base ten." This means that every digit can hold ten values: zero through ten. The decimal places should be familiar to you:
 
@@ -128,9 +183,9 @@ In HTML and CSS, we only use hexadecimal for colors, and all colors begin with a
 
 Using what you learned here, can you count in *octal*?
 
------
+<br />
 
-### Basic Color Theory
+#### Basic Color Theory
 
 You've been mixing colors your entire life. You know that the primary colors are red, yellow, and blue. You mix red and yellow to get orange, yellow and blue make green, and red and blue make purple. Using red, yellow, and blue, you can make any color, even black.
 
@@ -148,7 +203,9 @@ I know it's confusing, so here are some pictures.
 
 You don't have to memorize this stuff to use colors in web design, but I hope it demystifies how RGB color space works as opposed to the color wheel you're probably more accustomed to.
 
-##### Short Hex Colors
+<br />
+
+#### Short Hex Colors
 
 In other people's code you may come across colors that look like `#000` or `#fff`&mdash;three-digit hex colors instead of six-digit hex colors. These work the same way except with one digit per red, green, and blue channels instead of two. This means that you can only define 1/16th of the colors you could define with a six-digit hex code.
 
@@ -156,23 +213,37 @@ To translate a three-digit hex color to a six-digit hex color, you "clone" the v
 
 Why do people do this? Probably for laziness. We don't recommend three-digit hex colors just for the fact that they don't work in all browsers.
 
+<br />
 -----
+<br />
 
-## 2.7 - The Box Model
+### 2.7 - The Box Model
 
-### Display: Block / Inline / Inline-block
+[Watch the video.](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/3/video/1)
+
+<br />
+
+#### Display: Block / Inline / Inline-block
 
 As you know, block elements automatically take up all the width they're given and push things down the page. Inline elements only take up the space they need and push things down the line.
 
 An inline-block element is a hybrid: it acts like an inline element, but it has a static width and height. Inline elements' dimensions are computed by the browser for rendering purposes, but block and inline-block elements "know" how big they are. This means that, later on, when we're manipulating elements with JavaScript, you can ask the DOM how big block and inline-block elements are. Inline elements have "undefined" dimensions if you ask them.
 
+<br />
+
 -----
 
-# Level 3 - Classes and Layout
+<br />
 
-## 3.1 - CSS Selectors
+## Level 3 - Classes and Layout
 
-### IDs and Classes
+### 3.1 - CSS Selectors
+
+[Watch the video.](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/1/video/1)
+
+<br />
+
+#### IDs and Classes
 
 `id`s and `class`es are used to label elements. You can assign an `id` or `class` as attributes, like this:
 
@@ -226,9 +297,9 @@ Answer: all tag elements &rarr; all descendents &rarr; elements with the class "
 
 ![Venn Diagram of Answer](https://github.com/adorableio/YWebCA/wiki/images/class-selector-ex.jpg)
 
------
+<br />
 
-### Modifiers and Descendants
+#### Modifiers and Descendants
 
 Consider the following CSS:
 
@@ -270,17 +341,23 @@ The same idea is in play when we consider the following:
 
 So watch your whitespace!
 
+<br />
 -----
+<br />
 
-## 3.5 - divs and Layout
+### 3.5 - divs and Layout
 
-### div.class versus Semantic Elements
+[Watch the video.](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/2/video/1)
+
+<br />
+
+#### div.class versus Semantic Elements
 
 Please remember that this course teaches HTML 4, not HTML5. All of this material is correct, but bear in mind that, when writing your own pages, you might choose to use semantic elements instead of divs with classes.
 
------
+<br />
 
-### Magic Numbers
+#### Magic Numbers
 
 In computer science, a **magic number** is a "hard coded" number that you choose because it makes the difference between making your code work or breaking it. Consider the example CSS:
 
@@ -322,19 +399,27 @@ It's always good practice to avoid magic numbers as much as humanly possible. If
 
 If you don't understand what the above code means yet, don't panic. We'll talk in-depth about variables and operations when we get to JavaScript.
 
------
+<br />
 
-## 3.9 Researching New Properties
+### 3.9 Researching New Properties
 
 `list-style-type`, what's that? Try looking it up on the [Mozilla Developer Network](https://developer.mozilla.org). Still don't get it? Try Googling the term plus "example" or "tutorial".
 
+<br />
+
 -----
 
-# Level 4 - Images
+<br />
 
-## 4.1 - Content Images
+## Level 4 - Images
 
-### A Note on SEO
+### 4.1 - Content Images
+
+[Watch the video.](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/1/video/1)
+
+<br />
+
+#### A Note on SEO
 
 Search Engine Optimization (or SEO) is something most developers don't want to think about&mdash;they'd rather concentrate on making the site run well. Most designers don't want to think about it either&mdash;they'd rather make the site beautiful. SEO is a marketing thing, right?
 
@@ -350,29 +435,43 @@ In the video, the instructor actually removed the `h1` element and replaced it w
 
 There are a number of strategies for combining good web design and good SEO on this particular issue, but this is my favorite:
 
-#### HTML
+##### HTML
     <header>
         <h1>Super awesome searchable title with keywords</h1>
     </header>
 
-#### CSS
+##### CSS
     header { background-image: url('images/site-logo.png'); }
     h1 { 
         position: absolute;
         color: transparent;
     }
 
------
+<br />
 
-### Centering Inline Elements
+#### Centering Inline Elements
 
 The video is a little misleading: you *can* center inline elements&#8230;by using the `text-align: center` property on the element's *parent*. Obviously, if its parent doesn't have the 'text-align' property, you can't do it. And, hopefully equally obviously, doing this will also center all of the siblings of the element you want to center.
 
-----
+<br />
+-----
+<br />
 
-## 4.15 - Floating Images
+### 4.10 - Background Images
 
-### Floats versus Inline Blocks
+[Watch the video.](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/2/video/1)
+
+<br />
+-----
+<br />
+
+### 4.15 - Floating Images
+
+[Watch the video.](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/3/video/1)
+
+<br />
+
+#### Floats versus Inline Blocks
 
 Don't get me wrong: floating things is super important and you will be doing it a lot. However, the problem that the instructor poses has another solution.
 
@@ -405,21 +504,29 @@ First he tries wrapping the image and the text in their own divs and setting tho
 
 Some food for thought. Floats are annoying, so it's nice to have alternatives.
 
+<br />
+
 -----
 
-# Level 5: Fonts and Forms
+<br />
 
-## 5.1 Adjusting Font Styles
+## Level 5: Fonts and Forms
 
-### Typography Preview
+### 5.1 Adjusting Font Styles
 
-#### What's an Em?
+[Watch the video.](http://campus.codeschool.com/courses/front-end-foundations/level/5/section/1/video/1)
+
+<br />
+
+#### Typography Preview
+
+##### What's an Em?
 
 We'll get more into typography later, but an **em** is a typographic term that specifies a unit of measure relative to the width a font's capital letter "M". So 1em is the width of the letter "M" in the font we're currently using. 0.5em is half of the width of a capital "M", which is also called an **en** (whether or not it is actually the width of a capital "N").
 
 Because ems are dependent on the font in use (and its size), it's a relative value (like percentages) rather than a fixed value (e.g. pixels and points). And also because ems are dependent on font, ems are great to use when styling copy (especially in deciding how much padding and margins need to happen to balance headlines and paragraphs). Alter the font or the font size and all your em-defined styles will scale appropriately.
 
-#### Line Height
+##### Line Height
 
 `line-height` is a CSS property that is equivalent to the typographic concept of **leading** (pronounced LED-ding), which gets its name from the days when small type was made out of lead. Physical leading is thin strips of lead that are used to add space between lines of type. Leading is measured by the distance from the baseline of one line of type to the baseline of the next, in picas (1/6th of an inch) and points (1/12th of a pica or 1/72th of an inch).
 
@@ -436,7 +543,7 @@ Give your type more room by increasing `line-height`. Use "negative leading" (wi
 
 A good rule of thumb for leading is to make sure your `line-height` is 120%-140% larger than your `font-size`.
 
-##### A Pedantic Designer's Blank Canvas
+###### A Pedantic Designer's Blank Canvas
 
     html { font-size: 16px; }
     body {
@@ -446,17 +553,23 @@ A good rule of thumb for leading is to make sure your `line-height` is 120%-140%
 
 We use a percentage here, instead of just saying "10pt," so that if a device's browser globally resizes all the type on a page, our whole layout scales proportionately.
 
-#### Visualize it
+##### Visualize it
 
 ![Whiteboard infographic showing typographic concepts](https://github.com/adorableio/YWebCA/wiki/images/typography.jpg)
 
+<br />
 -----
+<br />
 
-## 5.8 Creating Web Forms
+### 5.8 Creating Web Forms
+
+[Watch the video.](ttp://campus.codeschool.com/courses/front-end-foundations/level/5/section/2/video/1)
 
 Reminder: this course doesn't go into the nitty-gritty of assistive-technology-friendly design. HTML5 also added a lot of new things to consider. We'll cover forms more extensively after we have some understanding of JavaScript, in the [Advanced Extras module](https://github.com/adorableio/YWebCA/wiki/Advanced-Extras).
 
-### Attribute Selectors
+<br />
+
+#### Attribute Selectors
 
 This video introduces a new tool to refine your selectors: attribute selectors.
 

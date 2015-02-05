@@ -1,20 +1,46 @@
-# Level 1 - Overview & Updates
+# Code School: Front-End Formations
 
-## 1.1
+###### Table of Contents
 
-### Overview
+* Level 1: Overview & Updates&emsp;&bull;&emsp;[video 1.1](http://frontend.codeschool.com/levels/1/challenges/1)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#11)
+* Level 2: HTML5 Elements
+    * 2.1 &ndash; Part 1&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/2/challenges/1)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#21)
+    * 2.7 &ndash; Part 2&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/2/challenges/7)
+* Level 3: HTML5 Forms&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/3/challenges/1)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#31)
+* Level 4: CSS3 Styles
+    * 4.1 &ndash; Part 1&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/4/challenges/1)
+    * 4.11 &ndash; Part 2&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/4/challenges/11)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#411)
+* Level 5: Fonts & Interactions&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/5/challenges/1)&emsp;&bull;&emsp;[notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#51)
+
+<br />
+
+-----
+
+<br />
+
+## Level 1 - Overview & Updates
+
+### 1.1
+
+[Watch the video.](http://frontend.codeschool.com/levels/1/challenges/1)
+
+<br />
+
+#### Overview
 
 The instructor pronounces "meta" strangely, so if you're confused about what this "meeta" thing is, he's just saying it weird.
 
 You will also see people disagree about how to pronounce "char" and "charset." Old school programmers are more likely to pronounce it "car" and "car-set" because they know that "char" is short for "character." I think it's more common nowadays to hear it pronounced like "char" as in to blacken or sear (I say "char"), but both ways are fine. Definitely do not try to correct anyone who says "car."
 
------
+<br />
 
-### Doctype
+#### Doctype
 
 	<!DOCTYPE html>
 
 This just means to use the latest version of HTML, which is now HTML5. You probably won't have to use an HTML 4 doctype. If you do, you can just copy it from somewhere (they're long and annoying).
+
+<br />
 
 #### Meta Declaration
 
@@ -32,6 +58,8 @@ The `charset` sets a <i>charset declaration</i>, which is the charset (or <i>cha
 
 UTF-8 stands for <i>Universal Character Set &ndash; Transformation Format &ndash; 8-bit</i>. It uses eight bits&mdash;eight binary places&mdash;to encode characters. That's only 256 characters! (And most of them are invisible characters and system commands.)
 
+<br />
+
 #### Script Tag
 
 The HTML `<script>` element is used to embed or reference an executable script within an HTML or XHTML document.
@@ -46,7 +74,7 @@ HTML5
 
     <script src="file.js"></script>
 
------
+<br />
 
 ### Link Tag
 
@@ -62,13 +90,21 @@ HTML5
 
     <link rel="stylesheet" href="file.css">
 
+<br />
+
 -----
 
-# Level 2 - HTML5 Elements
+<br />
 
-## 2.1
+## Level 2 - HTML5 Elements
 
-### Italic, Bold, Emphasis, & Strong
+### 2.1
+
+[Watch the video.](http://frontend.codeschool.com/levels/2/challenges/1)
+
+<br />
+
+#### Italic, Bold, Emphasis, & Strong
 
 While the italic and emphasis and the bold and strong tags may appear to have the same respective effects, there are important differences. The `<i>` and `<b>` tags represent changes to the *syntax* of your copy. `<em>` and `<strong>` tags represent changes to the *semantics* of your copy. Syntactical changes mean an actual change to the format of the copy. Semantic changes mean a change to the meaning of the copy.
 
@@ -80,9 +116,9 @@ The HTML `<em>` element (or HTML Emphasis Element) marks text that has stress em
 
 The HTML Strong Element (`<strong>`) gives text strong importance. It has the same semantic effect as highlighting a word or phrase. [Read more...](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/strong)
 
------
+<br />
 
-### Classes
+#### Classes
 
 "So, what's a class?" you may wonder, and rightly so, as we haven't covered it yet. `class` is an attribute (that almost any HTML element can have) which you can use to label an element in a meaningful way. You us it like this:
 
@@ -104,25 +140,39 @@ In older versions of HTML and CSS, this was primarily so you could easily select
 
 *For more information see the [instructor notes for Front-End Foundations Level 3.1](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#ids-and-classes).*
 
+<br />
+
+### 2.7
+
+[Watch the video.](http://frontend.codeschool.com/levels/2/challenges/7)
+
+<br />
+
 -----
 
-# Level 3 &ndash; HTML5 Forms
+<br />
 
-## 3.1
+## Level 3 &ndash; HTML5 Forms
 
-### Focus
+### 3.1
+
+[Watch the video.](http://frontend.codeschool.com/levels/3/challenges/1)
+
+<br />
+
+#### Focus
 
 Focus is a word you'll hear a lot, especially in talking about web forms, but, more than likely, no one every told you what this means. The focus means which component of the user interface is active and selected to recieve input. Different windows in your OS's GUI (graphical user interface) can have focus, and different form elements on a web page can have focus. A focused element can receive keyboard input and respond to scrolling and other touchpad gestures.
 
 You're probably already accustomed to changing focus in web forms by clicking into the different input boxes. You can also use the tab key to focus any clickable element on a page, even links.
 
-#### OS X Quirks
+##### OS X Quirks
 
 Normally one changes which window has focus by clicking on or into the window that you want to focus. OS X's menu bar is contextual and will change to reflect whichever application has focus. Remember that windows can be hidden behind each other or in different desktops. Use Missiong Control (three-finger swipe up) to see all your desktops and all windows in them. Command-Tab will allow you to cycle through all open applications.
 
 Did you know: you don't have to focus a component to scroll it. Just position the mouse over the component and scroll away. This is very convenient for scrolling text areas within web pages or quickly scrolling a documentation page while typing in another window.
 
-#### OS X Tools
+##### OS X Tools
 
 [Check out this useful guide to Apple gestures.](http://support.apple.com/en-us/HT4721)
 
@@ -132,9 +182,9 @@ Can't memorize these things? Try [Cheatsheet](http://www.cheatsheetapp.com/Cheat
 
 (You can also try putting hotkeys in your Anki deck.)
 
------
+<br />
 
-### Regular Expressions Preview
+#### Regular Expressions Preview
 
 Regular expressions are sequences of characters that specify search patterns. Regular expressions are a "regular language" and can only search other regular languages. What makes a language regular is difficult to describe succinctly and without a lot of math, but it's useful to understand that regular languages are very simple and there are certain kinds of logic they can't express. By way of example, HTML is way more complex than a regular grammar and cannot be parsed with regular expressions, but regular expressions *can* do things like find every valid telephone number in a document.
 
@@ -148,15 +198,29 @@ Grammars are a very complicated topic in computer science that people have made 
 
 And [a great thread on StackOverflow about whether or not HTML is a context-free language](http://stackoverflow.com/questions/5175840/is-html-a-context-free-language) (spoiler: [it isn't](http://stackoverflow.com/a/1732454)).
 
+<br />
+
 -----
 
-# Level 4 &ndash; CSS3 Styles
+<br />
 
-## 4.11
+## Level 4 &ndash; CSS3 Styles
 
-### RGBa and HSLa
+### 4.1
 
-#### RGB
+[Watch the video.](http://frontend.codeschool.com/levels/4/challenges/1)
+
+<br />
+
+### 4.11
+
+[Watch the video.](http://frontend.codeschool.com/levels/4/challenges/11)
+
+<br />
+
+#### RGBa and HSLa
+
+##### RGB
 
 You should remember how hexadecimal colors work from [Front-End Foundations](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#23---hexadecimal-color). `rgb()` is much the same, except that the components for red, green, and blue channels are specified in *decimal* rather than hexadecimal. Because 0xff equals 255 in the decimal system, white would be
 
@@ -168,7 +232,7 @@ You should remember how hexadecimal colors work from [Front-End Foundations](htt
 
 See the `rgb()` and `rgba()` sections [in this MDN article](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value).
 
-#### HSL
+##### HSL
 
 HSL is a system of defining colors that stands for hue-saturation-lightness. HSL is nice because it's more intuitive than mixing amounts of light (like RGB), and if you're animating with CSS3, you tend to get better-looking color shifts interpolating over HSL space.
 
@@ -182,9 +246,9 @@ Like `rgba()`, `hsla()` adds an alpha channel to represent the opacity of a colo
 
 See the `hsl()` and `hsla()` sections [in this MDN article](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value).
 
------
+<br />
 
-### Opacity Tips and Tricks
+#### Opacity Tips and Tricks
 
 The video gives presents the example of what can happen when you play with the opacity of parent elements and then have the unintended effect of dimming all the children as well.
 
@@ -257,9 +321,9 @@ CSS
 
 Absolute positioning gets the `bg` `div` out of the way of any children that may follow. Relatively positioning the parent keeps the `bg` `div` in place. And make sure the `bg` `div` is the first child of the parent.
 
------
+<br />
 
-### Grammar Warning!
+#### Grammar Warning!
 
 **The video screws this up!**
 
@@ -277,13 +341,21 @@ Please note that the plural forms: *ellipses*, while spelled the same, are prono
 
 > ellipsis &rarr; ellipses = [eh-LIPS-EES]
 
+<br />
+
 -----
 
-# Level 5: Fonts & Interactions
+<br />
 
-## 5.1
+## Level 5: Fonts & Interactions
 
-### `@font-face`
+### 5.1
+
+[Watch the video.](http://frontend.codeschool.com/levels/5/challenges/1)
+
+<br />
+
+#### `@font-face`
 
 Get used to this, because it's going to be where you spend a lot of your CSS-writing time: compatibility issues abound in CSS3. `@font-face` is one of the gnarliest examples (so if you can work with this, normal polyfill will be a breeze).
 
@@ -317,11 +389,11 @@ Want to use multiple custom fonts on a page? You can specify `@font-face` multip
         ...
     }
 
-#### [Smashing Magazine has written a wonderful and very thorough article about the crazy world of web fonts. If you have any questions, look at this.](http://www.smashingmagazine.com/2011/03/02/the-font-face-rule-revisited-and-useful-tricks/)
+##### [Smashing Magazine has written a wonderful and very thorough article about the crazy world of web fonts. If you have any questions, look at this.](http://www.smashingmagazine.com/2011/03/02/the-font-face-rule-revisited-and-useful-tricks/)
 
------
+<br />
 
-### `font-style` and `font-weight`
+#### `font-style` and `font-weight`
 
 The video shows an example of using the custom font OpenSansBold as the bold version of OpenSansRegular by specifying the `font-weight`. What they showed was a little confusing, so here's how it would look all written out in your code:
 
@@ -338,15 +410,15 @@ The video shows an example of using the custom font OpenSansBold as the bold ver
 
 Sort of similarly, if you were using a cursive font like [Leckerli One](http://www.google.com/fonts#QuickUsePlace:quickUse/Family:Leckerli+One), you should specify `font-style: cursive`.
 
------
+<br />
 
-### `transform: scale()`
+#### `transform: scale()`
 
 When the video talks about a "unitless number," what they mean is a percentage. `scale(1.2)` means to scale by 120%. `scale(0.3)` means to scale by 30%. It's not the secret code they make it out to be.
 
------
+<br />
 
-### Fun with Transitions
+#### Fun with Transitions
 
 Three demos using transitions have been [uploaded to the main repository](https://github.com/adorableio/YWebCA/tree/master/css/transitions).
 
@@ -358,7 +430,7 @@ Three demos using transitions have been [uploaded to the main repository](https:
 
 `multiple-transitions.html` shows how you can specify properties to have separate transitions. Carefully timining delays, you can create interesting animated effects.
 
-#### Jargon Note
+##### Jargon Note
 
 All of these demos could be called "prototypes" or "proofs of concept." Tests like these can be thrown together quickly and in an environment where experimenation will not harm a larger project.
 

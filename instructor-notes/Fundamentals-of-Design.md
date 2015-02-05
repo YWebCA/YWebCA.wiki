@@ -1,6 +1,18 @@
-# Instructor Notes for Code School Course: Fundamentals of Design
+# Code School: Fundamentals of Design
+
+###### Table of Contents
+
+<br />
+
+-----
+
+<br />
 
 ## Level 1: Typograpny
+
+[Watch the video.](http://design.codeschool.com/levels/1/challenges/1)
+
+<br />
 
 ### Part 1: Typeface Classifications
 
@@ -12,7 +24,7 @@ So you'll probably hear it in terms of something's "conversion rate"&mdash;for e
 
 Because design is a big part of messaging and marketing, you hear these terms thrown around when talking about the "value" of good design (beyond, of course, its own sake).
 
------
+<br />
 
 #### Do as I say, not as I do
 
@@ -26,7 +38,7 @@ You will learn that there are fonts that have better default kerning pairs than 
 
 And kerning on the web? Well, you can generally give up on it, which means your font choices may be limited to fonts that look good without hand-kerning. Or you can use [lettering.js](http://letteringjs.com/).
 
------
+<br />
 
 #### So why does everyone hate Comic Sans, anyway?
 
@@ -40,7 +52,7 @@ But if you like the friendly, fun feel of comic book style fonts, a nice guy on 
 
 Never want to look at Comic Sans on the web again? Try this [user stylesheet that replaces all Comic Sans with Comic Neue](https://github.com/niutech/comic-sans-replacer).
 
------
+<br />
 
 #### Faces, Families, Fudge
 

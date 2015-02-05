@@ -4,12 +4,10 @@
 
 ### Foundation
 
-* [Programming Languages are for People](https://github.com/adorableio/YWebCA/wiki/Programming-Languages-are-for-People)
-* [How the Internet Works](https://github.com/adorableio/YWebCA/wiki/How-The-Internet-Works)
-
 ### Code School
 
 #### Front-End Foundations - Level 1
+
 * [video 1.1 - HTML Tags](http://campus.codeschool.com/courses/front-end-foundations/level/1/section/1/video/1)
 * [video 1.8 - HTML Links](http://campus.codeschool.com/courses/front-end-foundations/level/1/section/2/video/1)
 * [instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#level-1---html)

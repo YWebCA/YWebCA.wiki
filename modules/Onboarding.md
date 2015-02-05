@@ -54,4 +54,10 @@ TODO
 * Flowdock
 * Code School
 * Facebook
-* Google Plus (optional)
+* Google Plus -> Google Hangouts
+* GitHub (done above)
+
+## Read
+* [Why Learning to Code is So Damn Hard](http://www.vikingcodeschool.com/posts/why-learning-to-code-is-so-damn-hard)
+* [Programming Languages are for People](https://github.com/adorableio/YWebCA/wiki/Programming-Languages-are-for-People)
+* [How the Internet Works](https://github.com/adorableio/YWebCA/wiki/How-The-Internet-Works)
