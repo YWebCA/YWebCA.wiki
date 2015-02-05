@@ -8,10 +8,6 @@ This is our portal to everything there is to know about our class!
 > When: Friday 20 February 2015, doors at 6:30, first speaker at 7pm, goes until 11:30
 > Where: Tripp Commons @ the Memorial Union
 
-### EXTREME WEATHER ANNOUNCEMENT
-
-Class is **optional** today, Wednesday 4 February 2015.
-
 -----
 
 ## Week 12 (2&ndash;5 February 2015)
@@ -41,6 +37,7 @@ Schedule:
 * 7 &ndash; break
 * 7:15
     * Cesar presents his portfolio website
+    * #HypeBrr practice
     * Pair work
 * 8 &ndash; mini break
 * 8:10 &ndash; pair work
