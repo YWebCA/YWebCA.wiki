@@ -2,6 +2,8 @@
 
 This is our portal to everything there is to know about our class!
 
+<br />
+
 ## Announcements and Reminders
 
 \#Hypebrrnation details are *tentatively*:
@@ -30,9 +32,7 @@ This is our portal to everything there is to know about our class!
 
 ### Today's Content
 
-Visitors:
-
-* Speaker: Rachel Krinsky &ndash; YWCA Madison
+Visitors: N/A
 
 Schedule:
 
@@ -40,12 +40,12 @@ Schedule:
 * 6 &ndash; mini break
 * 6:10
     * Standup
-    * Speaker: Rachel Krinsky
     * Pair work
 * 7 &ndash; break
 * 7:15
+    * Elizabeth demos Firefox dev tools
     * Cesar presents his portfolio website
-    * #HypeBrr practice
+    * Victoria presents her portfolio website
     * Pair work
 * 8 &ndash; mini break
 * 8:10 &ndash; pair work
@@ -76,6 +76,8 @@ Code School has been acquired by Pluralsight, so now you can get a free trial of
     * Level 1: Cliffs of Value
         * 1.1 Booleans, The True Path&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/1/challenges/1)
         * 1.7 Strings on Signs&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/1/challenges/7)
+    * Level 2: Variable Valley
+        * 2.1 Variable Discovery&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/2/challenges/1)
 2. "Last semester" catch up (**optional**)
     1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
         1. [Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
@@ -107,7 +109,7 @@ Code School has been acquired by Pluralsight, so now you can get a free trial of
     * [Git Real 2](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real-2)
     * [Mastering GitHub](https://github.com/adorableio/YWebCA/wiki/Bridge#mastering-github)
 4. Put your portfolio site on the YWebCA repo
-5. Start on JavaScript or take a detour to learn Sass.
+5. Finish JavaScript Roadtrip Parts 1&ndash;3
 
 <br />
 

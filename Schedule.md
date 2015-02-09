@@ -337,15 +337,18 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <p><b>5</b></p>
-        <p><i>Speaker: Rachel Krinsky &ndash; YWCA Madison</i></p>
-        <p>#Hypebrr practice</p>
+        <p>
+          <i>Speaker: Rachel Krinsky &ndash; YWCA Madison</i><br/>
+          <i>Guest: David Cagigal &ndash; CIO of Division of Enterprise Technology, State of Wisconsin</i><br/>
+          <i>Guest: Dana Burmaster</i><br/>
+        </p>
       </td>
     </tr>
     <tr>
       <td>
         <p><b>9</b></p>
         <p><i>Jeopardy!</i></p>
-        <p>TCS: Dawn</p>
+        <p>TCS: N/A</p>
         <p><i>Off-site opportunity: Computer Science Career Expo</i></p>
       </td>
       <td>
@@ -493,7 +496,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     <tr>
       <td>
         <b>30</b>
-        <p>TCS: N/A</p>
+        <p>TCS: Dawn</p>
       </td>
       <td>
         <b>31</b>
