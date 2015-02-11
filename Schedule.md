@@ -347,27 +347,29 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     <tr>
       <td>
         <p><b>9</b></p>
-        <p><i>Jeopardy!</i></p>
         <p>TCS: N/A</p>
         <p><i>Off-site opportunity: Computer Science Career Expo</i></p>
+        <p>Nathan Stier</p>
       </td>
       <td>
-        <b>10</b>
+        <p><b>10</b></p>
+        <p>N/A</p>
+      </td>
+      <td>
+        <p><b>11</b></p>
+        <p>TCS: N/A</p>
+        <p><i>Jeopardy!</i></p>
         <p>Tiff Kim &ndash; Epic</p>
       </td>
       <td>
-        <b>11</b>
-        <p>TCS: N/A</p>
-      </td>
-      <td>
-        <b>12</b>
+        <p><b>12</b></p>
         <p><i>SITE VISIT: Bendyworks</i></p>
       </td>
     </tr>
     <tr>
       <td>
         <p><b>16</b></p>
-        <p>TCS: Carlos</p>
+        <p>TCS: N/A</p>
         <p><i>Workshop: Mock Interviews with Zachery</i></p>
       </td>
       <td>
@@ -391,11 +393,11 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     <tr>
       <td>
         <b>23</b>
-        <p>TCS: Alice</p>
+        <p><del>TCS: Alice</del></p>
       </td>
       <td>
-        <b>24</b>
-        <p>N/A</p>
+        <p><b>24</b></p>
+        <p><i>Speaker: Alnisa Allgood</i></p>
       </td>
       <td>
         <b>25</b>

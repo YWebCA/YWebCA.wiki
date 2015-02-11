@@ -16,7 +16,7 @@ This is our portal to everything there is to know about our class!
 
 <br />
 
-## Week 12 (2&ndash;5 February 2015)
+## Week 13 (9&ndash;12 February 2015)
 
 ### What's Due?
 
@@ -32,7 +32,9 @@ This is our portal to everything there is to know about our class!
 
 ### Today's Content
 
-Visitors: N/A
+Visitors:
+
+* Tiffany Kim?
 
 Schedule:
 
@@ -43,8 +45,6 @@ Schedule:
     * Pair work
 * 7 &ndash; break
 * 7:15
-    * Elizabeth demos Firefox dev tools
-    * Cesar presents his portfolio website
     * Victoria presents her portfolio website
     * Pair work
 * 8 &ndash; mini break
