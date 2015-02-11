@@ -58,26 +58,24 @@ Schedule:
 
 Code School has been acquired by Pluralsight, so now you can get a free trial of their courses. There are a lot!
 
-##### Computer Science Career Expo
-
-* When: February 9th, 5:30 - 6:30pm
-* Where: Herzing University Campus
-* Bring:
-    * Your 30 second elevator speech
-    * Business professional attire
-    * Professional Portfolio Pieces
-    * Resumes, References, Letters of Recommendation
-
 <br />
 
 ### Free Study Time To-do List
 
 1. Code School &ndash; JavaScript Roadtrip
-    * Level 1: Cliffs of Value
-        * 1.1 Booleans, The True Path&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/1/challenges/1)
-        * 1.7 Strings on Signs&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/1/challenges/7)
-    * Level 2: Variable Valley
-        * 2.1 Variable Discovery&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/2/challenges/1)
+    * Part 1
+        * Level 1: Cliffs of Value
+            * 1.1 Booleans, The True Path&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/1/challenges/1)
+            * 1.7 Strings on Signs&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/1/challenges/7)
+        * Level 2: Variable Valley
+            * 2.1 Variable Discovery&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/2/challenges/1)
+            * 2.4 Variable Exploration&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/2/challenges/4)
+        * Level 3: Files Falls
+            * 3.1 Script Tags&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/3/challenges/1)
+            * 3.4 Down to the Files&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/3/challenges/4)
+    * Part 2:
+        * Level 1: The Labyrinth of Loops
+            * 1.1 While Loops&emsp;&bull;&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/1/challenges/1)
 2. "Last semester" catch up (**optional**)
     1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
         1. [Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
