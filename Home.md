@@ -6,7 +6,7 @@ This is our portal to everything there is to know about our class!
 
 ## Announcements and Reminders
 
-\#Hypebrrnation details are *tentatively*:
+\#Hypebrrnation details:
 > When: Friday 20 February 2015, doors at 6:30, first speaker at 7pm, goes until 11:30
 > Where: Tripp Commons @ the Memorial Union
 
@@ -36,12 +36,18 @@ This is our portal to everything there is to know about our class!
 
 ### Today's Content
 
-Visitors:
+Site visit at<br/>
+**Bendyworks!**<br/>
+106 East Doty Street #200<br/>
+Madison, WI 53703
 
-* Nathan Stier
-* Mic Funk
+Do *not* come to the YEC today. We will *not* be there!
 
-Schedule:
+If you'd like to come downtown early, you're welcome to hang out and Horizon Coworking (7 N Pinckney) with the rest of Adorable.
+
+After Bendyworks, we'll be carpooling down to the Mediterranean Hookah Lounge & Cafe (77 Sirloin Strip, on the south side) for some karaoke.
+
+<!-- Schedule:
 
 * 5&ndash;6 &ndash; solo work
 * 6 &ndash; mini break
@@ -53,7 +59,7 @@ Schedule:
     * Victoria presents her portfolio website
     * Pair work
 * 8 &ndash; mini break
-* 8:10 &ndash; pair work
+* 8:10 &ndash; pair work -->
 
 <br />
 
@@ -81,6 +87,7 @@ Code School has been acquired by Pluralsight, so now you can get a free trial of
     * Part 2:
         * Level 1: The Labyrinth of Loops
             * 1.1 While Loops&emsp;&bull;&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/1/challenges/1)
+            * 1.4 More Loops&emsp;&bull;&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/1/challenges/4)
 2. "Last semester" catch up (**optional**)
     1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
         1. [Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
@@ -124,13 +131,13 @@ Code School has been acquired by Pluralsight, so now you can get a free trial of
 
 The other day we identified a number of things that we could do to improve the class experience. Here they are in order of greatest impact or importance.
 
-1. Child care during class - **In progress**
-2. <del>Access to a printer in the classroom</del> - **DONE**
-    * Making printer available over Google Print - **In progress**
-3. More volunteers in class every day - **Incoming!**
-4. Better Internet - **In progress**
-5. Internet at home - **Progress being made**
-6. Social outings outside of class time
+1. Child care during class &ndash; **Hiring babysitters...**
+2. <del>Access to a printer in the classroom</del> &ndash; **DONE**
+    * Making printer available over Google Print &ndash; **In progress**
+3. More volunteers in class every day &ndash; **Incoming!**
+4. <del>Better Internet</del> &ndash; **DONE**
+5. Internet at home &ndash; **More hotspots on the way...**
+6. Social outings outside of class time &ndash; **In progress**
 7. Scheduled Google Hangouts outside of class time
 
 We will let you know here and in class as we work to incorporate this wishlist into our class infrastructure.
