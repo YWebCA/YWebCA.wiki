@@ -24,6 +24,10 @@ This is our portal to everything there is to know about our class!
 
 * Please take the [curriculum feedback form](https://docs.google.com/forms/d/1GAXugMngT7SvMfqnNqI72S8pJnIBXcCKceB1NJ4REdo/viewform?usp=send_form) as soon as possible so we can change our course course (pardon the pun) as necessary.
 
+##### Loop Challenge!
+
+![Loop Challenge](https://github.com/adorableio/YWebCA/wiki/images/loop-challenge.jpg)
+
 <br />
 
 #### [Extracurricular Projects Status](https://github.com/adorableio/YWebCA/wiki/projects)
@@ -34,7 +38,8 @@ This is our portal to everything there is to know about our class!
 
 Visitors:
 
-* Tiffany Kim?
+* Nathan Stier
+* Mic Funk
 
 Schedule:
 
