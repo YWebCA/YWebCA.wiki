@@ -105,3 +105,18 @@ Widen enterprises is a marketing technology company.  What does that mean?  We
 * <http://fineuploader.com>
 
 Flavor... hmm... well, I've been doing development for about 11 years now, ranging from REALLY dry backend development on payroll software to pretty wicked front end development (at Widen).  I'm always interested in learning more... improving myself and helping others, and love getting geeked out about new technology.
+
+-----
+
+## Greg Tarnoff
+
+![Greg Tarnoff headshot](https://github.com/adorableio/YWebCA/wiki/images/tarnoff.jpg)
+
+* Title: Front-End Engineer
+* Company: Recurly
+
+I work for Recurly, a startup from San Francisco focused on recurring/subscription payments. We count among our customers, Hubspot, Dish Digital (yes Sling TV), CBS interactive, BarkBox, and thousands of others. We just raised Series B money at the end of last year and have grown from 34 employees to 65 in the time I've been there, with plans to be at 150 by end of 2015.
+
+I'm a front end engineer. I spend the majority of my time coding up [Recurly.com](http://recurly.com) and various marketing campaigns. I actually concepted, prototyped and executed the final product for [https://recurly.com/recovered-revenue/](https://recurly.com/recovered-revenue/). I also work on the app a bit, which is currently getting a UI overhaul in Angular. I work a little in Ruby, but mostly in HTML, Sass/CSS, behavioral JavaScript and accessibility.
+
+I'm a huge geek into movies, sci-fi, comics and board games. I love photography have over 3 dozen vintage cameras. I collect Legos and just recently got into hand-lettering.

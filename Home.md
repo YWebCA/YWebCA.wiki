@@ -16,7 +16,7 @@ This is our portal to everything there is to know about our class!
 
 <br />
 
-## Week 13 (9&ndash;12 February 2015)
+## Week 14 (16&ndash;19 February 2015)
 
 ### What's Due?
 
@@ -36,18 +36,7 @@ This is our portal to everything there is to know about our class!
 
 ### Today's Content
 
-Site visit at<br/>
-**Bendyworks!**<br/>
-106 East Doty Street #200<br/>
-Madison, WI 53703
-
-Do *not* come to the YEC today. We will *not* be there!
-
-If you'd like to come downtown early, you're welcome to hang out and Horizon Coworking (7 N Pinckney) with the rest of Adorable.
-
-After Bendyworks, we'll be carpooling down to the Mediterranean Hookah Lounge & Cafe (77 Sirloin Strip, on the south side) for some karaoke.
-
-<!-- Schedule:
+Schedule:
 
 * 5&ndash;6 &ndash; solo work
 * 6 &ndash; mini break
@@ -57,9 +46,10 @@ After Bendyworks, we'll be carpooling down to the Mediterranean Hookah Lounge & 
 * 7 &ndash; break
 * 7:15
     * Victoria presents her portfolio website
+    * #HypeBrr practice
     * Pair work
 * 8 &ndash; mini break
-* 8:10 &ndash; pair work -->
+* 8:10 &ndash; pair work
 
 <br />
 
