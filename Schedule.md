@@ -314,7 +314,6 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       <td>
         <p><b>4</b></p>
         <p><i>CLASS OPTIONAL</i></p>
-        <p><del>TCS: La'Shawna</del></p>
         <p>
           Mic Funk &ndash; Bendyworks<br/>
           Nathan Stier
@@ -349,12 +348,12 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     <tr>
       <td>
         <p><b>16</b></p>
-        <p><i>Jeopardy!</i></p>
         <p><i>Workshop: Mock Interviews with Zachery</i></p>
         <p>TCS: N/A</p>
       </td>
       <td>
         <p><b>17</b></p>
+        <p><i>Jeopardy!</i></p>
         <p><i>Workshop: Mock Interviews with Zachery</i></p>
         <p>Tiff Kim &ndash; Epic</p>
       </td>
@@ -362,6 +361,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
         <p><b>18</b></p>
         <p>TCS: N/A</p>
         <p><i>Workshop: Mock Interviews with Zachery</i></p>
+        <p>TCS: La'Shawna</p>
       </td>
       <td>
         <p><b>19</b></p>
