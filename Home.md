@@ -36,17 +36,21 @@ This is our portal to everything there is to know about our class!
 
 ### Today's Content
 
+Visitors:
+
+* Zachery Moneypenny
+
 Schedule:
 
 * 5&ndash;6 &ndash; solo work
 * 6 &ndash; mini break
 * 6:10
     * Standup
+    * Zach talks interviews
     * Pair work
 * 7 &ndash; break
 * 7:15
     * Victoria presents her portfolio website
-    * #HypeBrr practice
     * Pair work
 * 8 &ndash; mini break
 * 8:10 &ndash; pair work
