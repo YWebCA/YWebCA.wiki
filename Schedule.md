@@ -349,19 +349,26 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       <td>
         <p><b>16</b></p>
         <p><i>Workshop: Mock Interviews with Zachery</i></p>
+        <p>
+          Zachery Moneypenny<br/>
+          Nathan Stier</p>
         <p>TCS: N/A</p>
       </td>
       <td>
         <p><b>17</b></p>
         <p><i>Jeopardy!</i></p>
         <p><i>Workshop: Mock Interviews with Zachery</i></p>
-        <p>Tiff Kim &ndash; Epic</p>
+        <p>
+          Zachery Moneypenny<br/>
+          Ryland Herrick
+        </p>
       </td>
       <td>
         <p><b>18</b></p>
         <p>TCS: N/A</p>
         <p><i>Workshop: Mock Interviews with Zachery</i></p>
         <p>TCS: La'Shawna</p>
+        <p>Tiff Kim &ndash; Epic</p>
       </td>
       <td>
         <p><b>19</b></p>
@@ -407,43 +414,44 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
   <tbody>
     <tr>
       <td>
-        <b>2</b>
+        <p><b>2</b></p>
         <p>TCS: Francisco</p>
       </td>
       <td>
-        <b>3</b>
+        <p><b>3</b></p>
         <p>N/A</p>
       </td>
       <td>
-        <b>4</b>
+        <p><b>4</b></p>
         <p>TCS: Tonia</p>
       </td>
       <td>
-        <b>5</b>
+        <p><b>5</b></p>
         <p>N/A</p>
       </td>
     </tr>
     <tr>
       <td>
-        <b>9</b>
+        <p><b>9</b></p>
         <p>TCS: N/A</p>
       </td>
       <td>
-        <b>10</b>
+        <p><b>10</b></p>
         <p>N/A</p>
       </td>
       <td>
-        <b>11</b>
+        <p><b>11</b></p>
         <p>N/A</p>
       </td>
       <td>
-        <b>12</b>
+        <p><b>12</b></p>
         <p>N/A</p>
       </td>
     </tr>
     <tr>
       <td>
-        <b>16</b>
+        <p><b>16</b></p>
+        <p><i>Speaker: Danielle Lee &ndash; Advanced Engineering and Environmental Services</i></p>
         <p>TCS: Jonathan</p>
       </td>
       <td>

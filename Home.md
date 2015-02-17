@@ -36,9 +36,9 @@ This is our portal to everything there is to know about our class!
 
 ### Today's Content
 
-Visitors:
+* [JavaScript Roadtrip Part 2, Level 2.4: A Loopy Problem](http://javascript-roadtrip-part2.codeschool.com/levels/2/challenges/4)
 
-* Zachery Moneypenny
+Visitors:
 
 Schedule:
 
@@ -46,8 +46,7 @@ Schedule:
 * 6 &ndash; mini break
 * 6:10
     * Standup
-    * Zach talks interviews
-    * Pair work
+    * Jeopardy!
 * 7 &ndash; break
 * 7:15
     * Victoria presents her portfolio website
@@ -62,6 +61,8 @@ Schedule:
 \#HypeBrr photo opportunity with Julie.
 
 Code School has been acquired by Pluralsight, so now you can get a free trial of their courses. There are a lot!
+
+The Wi-Fi password is "6082571436".
 
 <br />
 
@@ -82,6 +83,8 @@ Code School has been acquired by Pluralsight, so now you can get a free trial of
         * Level 1: The Labyrinth of Loops
             * 1.1 While Loops&emsp;&bull;&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/1/challenges/1)
             * 1.4 More Loops&emsp;&bull;&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/1/challenges/4)
+        * Level 2: Conditional Canyon
+            * 2.1 Loop Slide&emsp;&bull;&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/2/challenges/1)
 2. "Last semester" catch up (**optional**)
     1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
         1. [Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
