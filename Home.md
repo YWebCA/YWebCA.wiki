@@ -12,6 +12,12 @@ This is our portal to everything there is to know about our class!
 
 <br />
 
+### EXTREME WEATHER SITUATION
+
+DUE TO WINDCHILL, CLASS IS CANCELED FOR WEDNESDAY 18 FEBRUARY 2015. DO NOT COME TO CLASS.
+
+<br />
+
 -----
 
 <br />
@@ -36,8 +42,6 @@ This is our portal to everything there is to know about our class!
 
 ### Today's Content
 
-* [JavaScript Roadtrip Part 2, Level 2.4: A Loopy Problem](http://javascript-roadtrip-part2.codeschool.com/levels/2/challenges/4)
-
 Visitors:
 
 Schedule:
@@ -46,11 +50,12 @@ Schedule:
 * 6 &ndash; mini break
 * 6:10
     * Standup
-    * Jeopardy!
+    * Design Workshop
 * 7 &ndash; break
 * 7:15
     * Victoria presents her portfolio website
-    * Pair work
+    * #HypeBrr practice
+    * Free Work Time
 * 8 &ndash; mini break
 * 8:10 &ndash; pair work
 
@@ -85,6 +90,7 @@ The Wi-Fi password is "6082571436".
             * 1.4 More Loops&emsp;&bull;&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/1/challenges/4)
         * Level 2: Conditional Canyon
             * 2.1 Loop Slide&emsp;&bull;&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/2/challenges/1)
+            * 2.4 A Loopy Problem&emsp;&bull&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/2/challenges/4)
 2. "Last semester" catch up (**optional**)
     1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
         1. [Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
