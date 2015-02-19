@@ -12,12 +12,6 @@ This is our portal to everything there is to know about our class!
 
 <br />
 
-### EXTREME WEATHER SITUATION
-
-DUE TO WINDCHILL, CLASS IS CANCELED FOR WEDNESDAY 18 FEBRUARY 2015. DO NOT COME TO CLASS.
-
-<br />
-
 -----
 
 <br />

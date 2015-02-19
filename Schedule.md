@@ -139,7 +139,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <p><b>4</b></p>
-        <p><em>Soft Skills Activity: Communication</em></p>
+        <p>Soft Skills Activity: Communication</p>
         <p>Zachery Moneypenny - <a href="http://adorable.io">Adorable IO</a></p>
       </td>
     </tr>
@@ -348,7 +348,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     <tr>
       <td>
         <p><b>16</b></p>
-        <p><i>Workshop: Mock Interviews with Zachery</i></p>
+        <p>Workshop: Mock Interviews with Zachery</p>
         <p>
           Zachery Moneypenny<br/>
           Nathan Stier</p>
@@ -356,8 +356,8 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <p><b>17</b></p>
-        <p><i>Jeopardy!</i></p>
-        <p><i>Workshop: Mock Interviews with Zachery</i></p>
+        <p>Jeopardy!</p>
+        <p>Workshop: Mock Interviews with Zachery</p>
         <p>
           Zachery Moneypenny<br/>
           Ryland Herrick
@@ -370,7 +370,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <p><b>19</b></p>
-        <p><i>Workshop: The Elements and Principles of Design</i></p>
+        <p>Workshop: The Elements and Principles of Design</p>
         <p>Tiff Kim &ndash; Epic</p>
       </td>
       <td>
