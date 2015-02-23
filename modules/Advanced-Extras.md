@@ -4,6 +4,8 @@ These are tools that use the synergy of HTML, CSS, and JavaScript to do advanced
 
 ## Learn
 
+### [Logic Puzzles](https://github.com/adorableio/YWebCA/wiki/puzzles)
+
 ### Code School
 
 #### Discover Dev Tools

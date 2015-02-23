@@ -24,9 +24,11 @@ There are a couple cool things going on in the community that you might be inter
 
 * Please take the [curriculum feedback form](https://docs.google.com/forms/d/1GAXugMngT7SvMfqnNqI72S8pJnIBXcCKceB1NJ4REdo/viewform?usp=send_form) as soon as possible so we can change our course course (pardon the pun) as necessary.
 
-<br />
+#### Logic Puzzles
 
-#### [Extracurricular Projects Status](https://github.com/adorableio/YWebCA/wiki/projects)
+[Cut the Cake](https://github.com/adorableio/YWebCA/wiki/puzzles#cut-the-cake)
+
+[Un-Loop the Loop](https://github.com/adorableio/YWebCA/wiki/puzzles#un-loop-the-loop)
 
 <br />
 
@@ -43,6 +45,8 @@ Schedule:
 * 5:50 &ndash; mini break
 * 6:00
     * Standup
+    * #HypeBrr retro
+    * Node Blob standup
     * Pair work time
 * 7:00 &ndash; break
 * 7:15
