@@ -4,6 +4,7 @@
 
 ### Foundation
 * [The DOM](http://en.wikipedia.org/wiki/Document_Object_Model)
+* Design Point: [The Elements and Principles of Design](http://flyeschool.com/content/elements-artdesign-and-principles-designorganization)
 * Design Point: [Typography](http://www.fonts.com/content/learning/fontology)
 * Design point: Color theory
 * Design point: Wireframing
