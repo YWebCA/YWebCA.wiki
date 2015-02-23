@@ -1,16 +1,15 @@
 ## Daily Schedule
 
 * <1700 &ndash; Social time
-* 1700&ndash;1800 &ndash; Work time
-* 1800&ndash;1900 &ndash; Activity One
+* 1700&ndash;1800 &ndash; Solo work time
+* 1800 &ndash; Standup
+* 1815 &ndash; Activity One
     * Guest speaker
-    * Soft skills workshop
+    * Workshop
     * Default: Sprint
 * 1900&ndash;1915 &ndash; Yoga and snack break
-* 1915 &ndash; Standup
-* 1930&ndash;2100 &ndash; Activity Two
+* 1915&ndash;2100 &ndash; Activity Two
     * Demo / [Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/teach-the-class-something)
-    * Code School video
     * [STAR WARR](https://github.com/adorableio/YWebCA/wiki/star-warr) worksheet
     * Default: Sprint
 * >2100 &ndash; Pack up
@@ -371,11 +370,14 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       <td>
         <p><b>19</b></p>
         <p>Workshop: The Elements and Principles of Design</p>
-        <p>Tiff Kim &ndash; Epic</p>
+        <p>Workshop: Resume Preparation with Kristen Brock-Petroshius</p>
+        <p>
+          Scott Hasse<br />
+          Tiff Kim &ndash; Epic</p>
       </td>
       <td>
         <p><b>20</b></p>
-        <p><i>#Hypebrrnation</i></p>
+        <p><i>#HypeBrr</i></p>
       </td>
     </tr>
     <tr>

@@ -7,6 +7,8 @@ This module is an ongoing project that we will be tackling in bits and pieces th
 * Teach the Class Something
 * [Portfolio site](https://github.com/adorableio/YWebCA/wiki/portfolio)
 * [Career blog](https://github.com/adorableio/YWebCA/wiki/Career-Blog)
+* [Mock Interviews](https://github.com/adorableio/YWebCA/wiki/Mock-Interviews)
+* #HypeBrr talk
 
 ### Deliverables
 
@@ -16,5 +18,4 @@ This module is an ongoing project that we will be tackling in bits and pieces th
     * Tech portfolio
     * Blog
 * Industry mentor
-* [Mock Interviews](https://github.com/adorableio/YWebCA/wiki/Mock-Interviews)
 * Internship

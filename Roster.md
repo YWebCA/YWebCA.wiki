@@ -21,14 +21,14 @@
 
 #### Trans Squad
 
-* Bryan
+* <del>Bryan</del>
 * Elizabeth
 * <del>Marcos</del>
 
 ### The E.T.s (The Eager Quad, formerly The Eager Trio)
 
 * Yeng
-* Briana
+* <del>Briana</del>
 * La'Shawna
 * Clayton (formerly of Motherboard)
 
@@ -41,8 +41,9 @@
 
 ### { one for all }
 
-* Dakotah (formely of the Blue Jays)
+* <del>Dakotah (formely of the Blue Jays)</del>
 * Victoria (formerly of Quad P.O.D.)
+* <del>Valorie (formerly of the IT Girls)</del>
 
 #### JavaScript Club (formerly within TechAnonymous)
 
@@ -55,13 +56,13 @@
 * Alice (formerly of Motherboard)
 * </del>Carlos (formerly of Quad P.O.D.)</del>
 * Dawn (formerly of Motherboard)
-* Mashanti (formerly of the Blue Jays)
+* <del>Mashanti (formerly of the Blue Jays)</del>
 
 ## Former Teams
 
 * Motherboard &ndash; Alice, Clayton, Dawn
-* Blue Jays &ndash; Cesar, Dakotah, Katrina, Mashanti
-* The IT Girls &ndash; Erica, <del>Lisa</del>, Valorie
+* Blue Jays &ndash; Cesar, <del>Dakotah</del>, Katrina, <del>Mashanti</del>
+* The IT Girls &ndash; Erica, <del>Lisa</del>, <del>Valorie</del>
 * Quad P.O.D. &ndash; Ambrea, <del>Carlos</del>, <del>Duane</del>, Victoria
 * TechAnonymous
 	* JavaScript Club (acquired)

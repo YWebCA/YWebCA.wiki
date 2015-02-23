@@ -6,9 +6,7 @@ This is our portal to everything there is to know about our class!
 
 ## Announcements and Reminders
 
-\#Hypebrrnation details:
-> When: Friday 20 February 2015, doors at 6:30, first speaker at 7pm, goes until 11:30
-> Where: Tripp Commons @ the Memorial Union
+Nothing right now.
 
 <br />
 
@@ -19,8 +17,6 @@ This is our portal to everything there is to know about our class!
 ## Week 14 (16&ndash;19 February 2015)
 
 ### What's Due?
-
-#### [What's due for you?](https://github.com/adorableio/YWebCA/wiki/whats-due)
 
 * Please take the [curriculum feedback form](https://docs.google.com/forms/d/1GAXugMngT7SvMfqnNqI72S8pJnIBXcCKceB1NJ4REdo/viewform?usp=send_form) as soon as possible so we can change our course course (pardon the pun) as necessary.
 
@@ -56,8 +52,6 @@ Schedule:
 <br />
 
 #### Nice to Know
-
-\#HypeBrr photo opportunity with Julie.
 
 Code School has been acquired by Pluralsight, so now you can get a free trial of their courses. There are a lot!
 
@@ -155,22 +149,19 @@ We will let you know here and in class as we work to incorporate this wishlist i
 * [Lab Information](https://github.com/adorableio/YWebCA/wiki/Lab-Information) and "rules"
 * [Extreme Weather Policy](https://github.com/adorableio/YWebCA/wiki/Weather-Policy)
 * [Team list and contact information](https://github.com/adorableio/YWebCA/wiki/Roster)
+
+### Re: Visitors
+
+* [Guide for Speakers, Mentors, and Volunteers](https://github.com/adorableio/YWebCA/wiki/Industry-Outreach-Guide)
 * [Industry Visitors' Biographical Information](https://github.com/adorableio/YWebCA/wiki/visitors)
 * [Mentorship List](https://github.com/adorableio/YWebCA/wiki/mentor-list)
 
-### Class Mechanics
-
-* [Guide for Speakers, Mentors, and Volunteers](https://github.com/adorableio/YWebCA/wiki/Industry-Outreach-Guide)
-* [Demo Day Guidelines](https://github.com/adorableio/YWebCA/wiki/Demo-Day)
-* [Virtual classroom and self-study tools](https://github.com/adorableio/YWebCA/wiki/Tools) - This will be absorbed into the curriculum proper
-* [Lab Thumbdrives](https://github.com/adorableio/YWebCA/wiki/media)
-* [STAR WARR](https://github.com/adorableio/YWebCA/wiki/star-warr)
-
-### State of the Class
+### State of the Class & Mechanics
 
 * [Schedule](https://github.com/adorableio/YWebCA/wiki/Schedule)
-* [What's Due?](https://github.com/adorableio/YWebCA/wiki/whats-due)
-* [Student Projects](https://github.com/adorableio/YWebCA/wiki/projects)
+* [Demo Day Guidelines](https://github.com/adorableio/YWebCA/wiki/Demo-Day)
+* [Virtual classroom and self-study tools](https://github.com/adorableio/YWebCA/wiki/Tools) - This will be absorbed into the curriculum proper
+* [STAR WARR](https://github.com/adorableio/YWebCA/wiki/star-warr)
 
 ### Miscellaneous
 
