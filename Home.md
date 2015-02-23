@@ -6,7 +6,11 @@ This is our portal to everything there is to know about our class!
 
 ## Announcements and Reminders
 
-Nothing right now.
+There are a couple cool things going on in the community that you might be interested to know:
+
+1. [CodeChix Madison](http://groupspaces.com/CodeChixMadison/), a chapter of women developers interested in furthering the career and learning opportunities of women in STEM industries. Men are welcome to attend most of the public events.
+
+2. [Meetup: Madison Group Projects for Aspiring Software Professionals](http://www.meetup.com/Madison-Group-Projects-for-Aspiring-Software-Professionals), a Meetup.com group organized for helping aspiring developers to build out their portfolios through group projects.
 
 <br />
 
@@ -30,6 +34,9 @@ Nothing right now.
 
 Visitors:
 
+* Nathan Stier
+* Gage Trader
+
 Schedule:
 
 * 5&ndash;6 &ndash; Solo work time
@@ -43,6 +50,12 @@ Schedule:
     * Pair work time
 * 8 &ndash; mini break
 * 8:10 &ndash; Pair work time
+
+Helper Queue:
+
+* Victoria - catchup
+* Katrina - why JS is hard
+* Yeng - HappyApp UI mockups consultation (Annalise)
 
 <br />
 
