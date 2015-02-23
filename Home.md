@@ -14,7 +14,7 @@ Nothing right now.
 
 <br />
 
-## Week 14 (16&ndash;19 February 2015)
+## Week 15 (23&ndash;26 February 2015)
 
 ### What's Due?
 
@@ -32,18 +32,17 @@ Visitors:
 
 Schedule:
 
-* 5&ndash;6 &ndash; solo work
-* 6 &ndash; mini break
-* 6:10
+* 5&ndash;6 &ndash; Solo work time
+* 5:50 &ndash; mini break
+* 6:00
     * Standup
-    * Design Workshop
-* 7 &ndash; break
+    * Pair work time
+* 7:00 &ndash; break
 * 7:15
     * Victoria presents her portfolio website
-    * #HypeBrr practice
-    * Free Work Time
+    * Pair work time
 * 8 &ndash; mini break
-* 8:10 &ndash; pair work
+* 8:10 &ndash; Pair work time
 
 <br />
 
@@ -57,7 +56,8 @@ The Wi-Fi password is "6082571436".
 
 ### Free Study Time To-do List
 
-1. Code School &ndash; JavaScript Roadtrip
+1. Weekly Trello card
+2. Code School &ndash; JavaScript Roadtrip
     * Part 1
         * Level 1: Cliffs of Value
             * 1.1 Booleans, The True Path&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/1/challenges/1)
@@ -75,7 +75,7 @@ The Wi-Fi password is "6082571436".
         * Level 2: Conditional Canyon
             * 2.1 Loop Slide&emsp;&bull;&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/2/challenges/1)
             * 2.4 A Loopy Problem&emsp;&bull&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/2/challenges/4)
-2. "Last semester" catch up (**optional**)
+3. "Last semester" catch up (**optional**)
     1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
         1. [Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
         2. [Markdown](https://github.com/adorableio/YWebCA/wiki/markdown)
@@ -87,13 +87,7 @@ The Wi-Fi password is "6082571436".
     3. [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS):
         * I am filling out the instructor notes for [Fundamentals of Design](https://github.com/adorableio/YWebCA/wiki/CSS#fundamentals-of-design). Don't miss them if you're already past this point.
         * Coming soon: [Screencasts](https://github.com/adorableio/YWebCA/wiki/CSS#screencasts)
-2. Don't forget to [blog](https://github.com/adorableio/YWebCA/wiki/Career-Blog)!
-3. Extra credit projects. Make sure you check in weekly with a sign of life, a proposal, or an hours log.
 4. Check [the schedule](https://github.com/adorableio/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
-5. #Hypebrrnation preparations
-    * 10-15 minutes. Short is fine, but don't go over.
-    * See [Francisco's big list of talking points](https://docs.google.com/document/d/1k31E9pmowtTygafitUnrqsutJLovgZdreKrGix6hjvI/edit) for ideas.
-    * Everyone is welcome to come. Be prepared to be asked questions similar to the speakers. How did you get into YWeb and why? What's your takeaway?
 
 <br />
 
@@ -118,7 +112,7 @@ The Wi-Fi password is "6082571436".
 
 The other day we identified a number of things that we could do to improve the class experience. Here they are in order of greatest impact or importance.
 
-1. Child care during class &ndash; **Hiring babysitters...**
+1. <del>Child care during class</del> &ndash; **Babysitters are available every Tuesday through Thursday**
 2. <del>Access to a printer in the classroom</del> &ndash; **DONE**
     * Making printer available over Google Print &ndash; **In progress**
 3. More volunteers in class every day &ndash; **Incoming!**
