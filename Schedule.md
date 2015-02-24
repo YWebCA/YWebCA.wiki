@@ -400,7 +400,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <p><b>26</b></p>
-        <p>N/A</p>
+        <p>John Mennell &ndash; <a href="http://magazineliteracy.org">Magazine Literacy</a></p>
       </td>
     </tr>
   </tbody>
