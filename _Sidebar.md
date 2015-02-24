@@ -16,3 +16,4 @@
 
 ## Other
 * [Class Calendar](https://github.com/adorableio/YWebCA/wiki/Schedule)
+* [Logic Puzzles](https://github.com/adorableio/YWebCA/wiki/puzzles)
