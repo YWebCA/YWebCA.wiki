@@ -36,8 +36,9 @@ There are a couple cool things going on in the community that you might be inter
 
 Visitors:
 
-* Nathan Stier
-* Gage Trader
+* Speaker: Alnisa Allgood &ndash; [Nonprofit Tech](http://www.nonprofit-tech.org)
+* Workshop: Mock Interviews with Zachery
+* Ryland Herrick
 
 Schedule:
 
@@ -45,11 +46,11 @@ Schedule:
 * 5:50 &ndash; mini break
 * 6:00
     * Standup
-    * #HypeBrr retro
-    * Node Blob standup
+    * Speaker
     * Pair work time
 * 7:00 &ndash; break
 * 7:15
+    * Node Blob Standup
     * Victoria presents her portfolio website
     * Pair work time
 * 8 &ndash; mini break
@@ -57,9 +58,8 @@ Schedule:
 
 Helper Queue:
 
-* Victoria - catchup
+* Victoria - catch up
 * Katrina - why JS is hard
-* Yeng - HappyApp UI mockups consultation (Annalise)
 
 <br />
 
@@ -129,7 +129,7 @@ The Wi-Fi password is "6082571436".
 
 The other day we identified a number of things that we could do to improve the class experience. Here they are in order of greatest impact or importance.
 
-1. <del>Child care during class</del> &ndash; **Babysitters are available every Tuesday through Thursday**
+1. <del>Babysitters during class</del> &ndash; **DONE**
 2. <del>Access to a printer in the classroom</del> &ndash; **DONE**
     * Making printer available over Google Print &ndash; **In progress**
 3. More volunteers in class every day &ndash; **Incoming!**

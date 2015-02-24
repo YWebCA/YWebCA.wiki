@@ -365,7 +365,6 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       <td>
         <p><b>18</b></p>
         <p><i>CLASS CANCELED</i></p>
-        <p><del>TCS: La'Shawna</del></p>
       </td>
       <td>
         <p><b>19</b></p>
@@ -391,12 +390,13 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <p><b>24</b></p>
-        <p><i>Speaker: Alnisa Allgood</i></p>
+        <p><i>Speaker: Alnisa Allgood &ndash; <a href="http://www.nonprofit-tech.org/">Nonprofit Tech</a></i></p>
         <p><i>Workshop: Mock Interviews with Zachery</i></p>
+        <p>Ryland Herrick</p>
       </td>
       <td>
         <p><b>25</b></p>
-        <p>TCS: N/A</p>
+        <p>TCS: La'Shawna</p>
       </td>
       <td>
         <p><b>26</b></p>
