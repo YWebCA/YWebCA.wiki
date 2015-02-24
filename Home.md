@@ -85,13 +85,14 @@ The Wi-Fi password is "6082571436".
         * Level 3: Files Falls
             * 3.1 Script Tags&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/3/challenges/1)
             * 3.4 Down to the Files&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/3/challenges/4)
-    * Part 2:
+    * Part 2: **[instructor notes](https://github.com/adorableio/YWebCA/wiki/Javascript-Roadtrip-Part-2)**
         * Level 1: The Labyrinth of Loops
             * 1.1 While Loops&emsp;&bull;&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/1/challenges/1)
             * 1.4 More Loops&emsp;&bull;&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/1/challenges/4)
         * Level 2: Conditional Canyon
             * 2.1 Loop Slide&emsp;&bull;&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/2/challenges/1)
-            * 2.4 A Loopy Problem&emsp;&bull&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/2/challenges/4)
+            * 2.4 A Loopy Problem&emsp;&bull;&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/2/challenges/4)
+            * 2.6 Loop Echo&emsp;&bull;&emsp[video](http://javascript-roadtrip-part2.codeschool.com/levels/2/challenges/6)
 3. "Last semester" catch up (**optional**)
     1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
         1. [Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
