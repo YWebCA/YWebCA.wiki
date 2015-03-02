@@ -120,3 +120,16 @@ I work for Recurly, a startup from San Francisco focused on recurring/subscripti
 I'm a front end engineer. I spend the majority of my time coding up [Recurly.com](http://recurly.com) and various marketing campaigns. I actually concepted, prototyped and executed the final product for [https://recurly.com/recovered-revenue/](https://recurly.com/recovered-revenue/). I also work on the app a bit, which is currently getting a UI overhaul in Angular. I work a little in Ruby, but mostly in HTML, Sass/CSS, behavioral JavaScript and accessibility.
 
 I'm a huge geek into movies, sci-fi, comics and board games. I love photography have over 3 dozen vintage cameras. I collect Legos and just recently got into hand-lettering.
+
+-----
+
+## Alnisa Allgood
+
+![Alnisa Allgood](https://github.com/adorableio/YWebCA/wiki/images/allgood.jpg)
+
+* Title: Executive Director
+* Company Nonprofit Tech
+
+Alnisa Allgood started work with her first nonprofit when she was 14 years old, and has spent about 30 years working with nonprofits and community organizations with more than 20 of those years specializing in technology. She is a tech generalist: her skills include—network and system administration, website design, database development, user support, social media, training, and process automation.
+
+She is the Founder and Executive Director of Nonprofit Tech— a nonprofit technology organization working to change how nonprofits work, learn, and use technology— where she gets to use her skills and regularly add new ones. Alnisa is passionate about increasing organizational capacity, social responsibility, strengthening social impact, and building community.  When she's not working, she likes to cook, build / paint / assemble things, read incessantly,  listen to music (frequently in languages she doesn't understand), watch a fiendish amount of television, walk and spend time with her cat.
