@@ -18,7 +18,7 @@ There are a couple cool things going on in the community that you might be inter
 
 <br />
 
-## Week 15 (23&ndash;26 February 2015)
+## Week 16 (2&ndash;4 March 2015)
 
 ### What's Due?
 
@@ -26,9 +26,15 @@ There are a couple cool things going on in the community that you might be inter
 
 #### Logic Puzzles
 
+##### Last Week
+
 [Cut the Cake](https://github.com/adorableio/YWebCA/wiki/puzzles#cut-the-cake)
 
 [Un-Loop the Loop](https://github.com/adorableio/YWebCA/wiki/puzzles#un-loop-the-loop)
+
+##### This Week
+
+*To be announced...*
 
 <br />
 
@@ -36,30 +42,23 @@ There are a couple cool things going on in the community that you might be inter
 
 Visitors:
 
-* Speaker: Alnisa Allgood &ndash; [Nonprofit Tech](http://www.nonprofit-tech.org)
-* Workshop: Mock Interviews with Zachery
-* Ryland Herrick
+* Nathan Stier
 
 Schedule:
 
-* 5&ndash;6 &ndash; Solo work time
+* 5:00 &ndash; Solo work time
 * 5:50 &ndash; mini break
 * 6:00
     * Standup
-    * Speaker
-    * Pair work time
+    * Pivot Workshop
 * 7:00 &ndash; break
-* 7:15
-    * Node Blob Standup
-    * Victoria presents her portfolio website
-    * Pair work time
-* 8 &ndash; mini break
-* 8:10 &ndash; Pair work time
+* 7:15 &ndash; Pivot Workshop
+* 8:00 &ndash; mini break
+* 8:10 &ndash; Pivot Workshop
 
 Helper Queue:
 
-* Victoria - catch up
-* Katrina - why JS is hard
+*To be announced...*
 
 <br />
 
@@ -74,26 +73,13 @@ The Wi-Fi password is "6082571436".
 ### Free Study Time To-do List
 
 1. Weekly Trello card
-2. Code School &ndash; JavaScript Roadtrip
+2. Read [Eloquent JavaScript](http://eloquentjavascript.net)
+3. Check [the schedule](https://github.com/adorableio/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
+4. Code School &ndash; JavaScript Roadtrip (**optional**)
     * Part 1
-        * Level 1: Cliffs of Value
-            * 1.1 Booleans, The True Path&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/1/challenges/1)
-            * 1.7 Strings on Signs&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/1/challenges/7)
-        * Level 2: Variable Valley
-            * 2.1 Variable Discovery&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/2/challenges/1)
-            * 2.4 Variable Exploration&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/2/challenges/4)
-        * Level 3: Files Falls
-            * 3.1 Script Tags&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/3/challenges/1)
-            * 3.4 Down to the Files&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/3/challenges/4)
-    * Part 2: **[instructor notes](https://github.com/adorableio/YWebCA/wiki/Javascript-Roadtrip-Part-2)**
-        * Level 1: The Labyrinth of Loops
-            * 1.1 While Loops&emsp;&bull;&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/1/challenges/1)
-            * 1.4 More Loops&emsp;&bull;&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/1/challenges/4)
-        * Level 2: Conditional Canyon
-            * 2.1 Loop Slide&emsp;&bull;&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/2/challenges/1)
-            * 2.4 A Loopy Problem&emsp;&bull;&emsp;[video](http://javascript-roadtrip-part2.codeschool.com/levels/2/challenges/4)
-            * 2.6 Loop Echo&emsp;&bull;&emsp[video](http://javascript-roadtrip-part2.codeschool.com/levels/2/challenges/6)
-3. "Last semester" catch up (**optional**)
+    * Part 2
+    * Part 3
+5. "Last semester" catch up (**optional**)
     1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
         1. [Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
         2. [Markdown](https://github.com/adorableio/YWebCA/wiki/markdown)
@@ -105,7 +91,6 @@ The Wi-Fi password is "6082571436".
     3. [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS):
         * I am filling out the instructor notes for [Fundamentals of Design](https://github.com/adorableio/YWebCA/wiki/CSS#fundamentals-of-design). Don't miss them if you're already past this point.
         * Coming soon: [Screencasts](https://github.com/adorableio/YWebCA/wiki/CSS#screencasts)
-4. Check [the schedule](https://github.com/adorableio/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
 
 <br />
 
@@ -118,7 +103,6 @@ The Wi-Fi password is "6082571436".
     * [Git Real 2](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real-2)
     * [Mastering GitHub](https://github.com/adorableio/YWebCA/wiki/Bridge#mastering-github)
 4. Put your portfolio site on the YWebCA repo
-5. Finish JavaScript Roadtrip Parts 1&ndash;3
 
 <br />
 
