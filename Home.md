@@ -47,6 +47,7 @@ Visitors:
 Schedule:
 
 * 5:00 &ndash; Solo work time
+* 5:30 &ndash; Logic Puzzle discussion
 * 5:50 &ndash; mini break
 * 6:00
     * Standup
