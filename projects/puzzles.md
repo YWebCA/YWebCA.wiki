@@ -8,6 +8,8 @@ Given a rectangular sheet cake of arbitrary size and dimension, and given that a
 
 Try to find solutions of three different kinds: a geometric solution, a lateral-thinking solution, and a "brute force" solution. Can you think of more solutions?
 
+<br />
+
 ## Un-Loop the Loop
 
 ![Loop Challenge](https://github.com/adorableio/YWebCA/wiki/images/loop-challenge.jpg)
@@ -26,3 +28,45 @@ Your task is to write a loop that generates the following console output:
 	0, 1, 2, 3, 4, 5, 6
 
 Each digit should be separated by a comma and a space. There should be no characters following the `6`.
+
+<br />
+
+## The Knight and the Knave
+
+You find yourself lost deep in a magical forest.  After many hopeless twists and turns you come upon a small clearing in which stand two identical statues. Each towering sentinel of worn and moss-covered limestone depicts a faceless person, richly garbed, armored, and armed with a decorated polearm.
+
+As you contemplate the two, a bright-eyed raven alights on a nearby branch and cocks its head at you.
+
+"These two statues can also speak, you know," says the raven. "The benefit is that they know the way out of the forest, while I do not. You can ask them any question and they will answer you." The raven then gives a sort of croaking chuckle. "The problem is this: One is a knight, who speaks only the truth. The other is a knave, who speaks only lies."
+
+"How is this a problem?" you ask the silly raven.
+
+"Well, think on it." The raven chuckles again. "If you ask the knight if he tells the truth, he will surely say, 'Yes.' But won't the knave say the same?"
+
+And with that, the raven flies away.
+
+How can you get the statues to show you the way out of the forest?
+
+<br />
+
+## Exclusive Or
+
+When we think of the `OR` operator, represented by `||`, we are speaking of an "inclusive-or." This is the truth table for inclusive-or:
+
+| A     | B     | A OR B |
+|:-----:|:-----:|:------:|
+| true  | true  | true   |
+| true  | false | true   |
+| false | true  | true   |
+| false | false | false  |
+
+"Exclusive-or" is an operation with the following truth table:
+
+| A     | B     | A XOR B |
+|:-----:|:-----:|:-------:|
+| true  | true  | false   |
+| true  | false | true    |
+| false | true  | true    |
+| false | false | false   |
+
+Construct an expression with basic logical operators (`&&`, `||`, and `!`) and the inputs `A` and `B` that is equivalent to `A XOR B`.
