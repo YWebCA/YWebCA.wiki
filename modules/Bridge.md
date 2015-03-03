@@ -8,25 +8,29 @@ This module takes a break from hard skills to focus on *slightly* softer, tech-s
 
 ### Foundation
 
-#### Sublime Text Packages
+N/A
+
+### Sublime Text Packages
 
 [Worksheet: Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
 
-#### Markdown
+### Markdown
 
 * [Daring Fireball's Markdown documentation](http://daringfireball.net/projects/markdown/syntax)
 * [Worksheet: Markdown](https://github.com/adorableio/YWebCA/wiki/markdown)
 
-#### Bash
+### Bash
 
 * [The Command Line Crash Course](http://cli.learncodethehardway.org/book/)
-* [Worksheet: `pushd` and `popd`](https://github.com/adorableio/YWebCA/wiki/pushd-popd)
-* [Worksheet: `touch`](https://github.com/adorableio/YWebCA/wiki/touch)
-* [Worksheet: `cp`](https://github.com/adorableio/YWebCA/wiki/cp)
-* [Worksheet: `mv`](https://github.com/adorableio/YWebCA/wiki/mv)
-* [Worksheet: `less`, `more`, and `cat`](https://github.com/adorableio/YWebCA/wiki/less-more-cat)
+* Markdown Worksheets
+    * [Worksheet: `pushd` and `popd`](https://github.com/adorableio/YWebCA/wiki/pushd-popd)
+    * [Worksheet: `touch`](https://github.com/adorableio/YWebCA/wiki/touch)
+    * [Worksheet: `cp`](https://github.com/adorableio/YWebCA/wiki/cp)
+    * [Worksheet: `mv`](https://github.com/adorableio/YWebCA/wiki/mv)
+    * [Worksheet: `less`, `more`, and `cat`](https://github.com/adorableio/YWebCA/wiki/less-more-cat)
+    * *To be continued...*
 
-#### Later on...
+### TBA
 
 * Code Review
 * Lean/Agile Development and User Testing
@@ -34,7 +38,7 @@ This module takes a break from hard skills to focus on *slightly* softer, tech-s
 * Pair Programming
 * Project management software
 
-### Code School
+### Git and GitHub on Code School
 
 #### Git Real
 
@@ -48,7 +52,7 @@ This module takes a break from hard skills to focus on *slightly* softer, tech-s
 
 * [To Park or Not to Park](http://priceonomics.com/a-designers-war-on-misleading-parking-signs/) &ndash; a parable about user experience, user testing, and design in action.
 
----
+-----
 
 ## Project
 

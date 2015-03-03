@@ -422,13 +422,14 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
     <tr>
       <td>
         <p><b>2</b></p>
-        <p>TCS: Francisco</p>
+        <p><del>TCS: Francisco</del></p>
         <p>Nathan Stier</p>
       </td>
       <td>
         <p><b>3</b></p>
-        <p>Cap Times <i>journalist</i></p>
-        <p>Zachery Moneypenny</p>
+        <p><i>Visitor: Bryna Godar &ndash; Capital Times</i></p>
+        <p><i>Workshop: Zachery Moneypenny</i></p>
+        <p>Kevin Altman</p>
       </td>
       <td>
         <p><b>4</b></p>

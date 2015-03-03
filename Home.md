@@ -28,13 +28,13 @@ There are a couple cool things going on in the community that you might be inter
 
 ##### Last Week
 
-[Cut the Cake](https://github.com/adorableio/YWebCA/wiki/puzzles#cut-the-cake)
-
-[Un-Loop the Loop](https://github.com/adorableio/YWebCA/wiki/puzzles#un-loop-the-loop)
+* [Cut the Cake](https://github.com/adorableio/YWebCA/wiki/puzzles#cut-the-cake)
+* [Un-Loop the Loop](https://github.com/adorableio/YWebCA/wiki/puzzles#un-loop-the-loop)
 
 ##### This Week
 
-*To be announced...*
+* [The Knight and the Knave](https://github.com/adorableio/YWebCA/wiki/puzzles#the-knight-and-the-knave)
+* [Exclusive Or](https://github.com/adorableio/YWebCA/wiki/puzzles#exclusive-or)
 
 <br />
 
@@ -42,20 +42,24 @@ There are a couple cool things going on in the community that you might be inter
 
 Visitors:
 
-* Nathan Stier
+* Kevin Altman
+* Ryland Herrick
+* Zachery Moneypenny (more mock-interviews)
 
 Schedule:
 
-* 5:00 &ndash; Solo work time
-* 5:30 &ndash; Logic Puzzle discussion
+* 5:00
+    * Cap Times reporter interviews
+    * Solo work time
+* 5:35&ndash;5:50 &ndash; Cap Times reporter round-table
 * 5:50 &ndash; mini break
 * 6:00
     * Standup
-    * Pivot Workshop
+    * Pair work
 * 7:00 &ndash; break
-* 7:15 &ndash; Pivot Workshop
+* 7:15 &ndash; Pair work
 * 8:00 &ndash; mini break
-* 8:10 &ndash; Pivot Workshop
+* 8:10 &ndash; Pair work
 
 Helper Queue:
 
@@ -65,22 +69,28 @@ Helper Queue:
 
 #### Nice to Know
 
-Code School has been acquired by Pluralsight, so now you can get a free trial of their courses. There are a lot!
-
 The Wi-Fi password is "6082571436".
 
 <br />
 
 ### Free Study Time To-do List
 
+1. Install the [EloquentYWeb Workbook](https://github.com/YWebCA/EloquentYWeb)
 1. Weekly Trello card
-2. Read [Eloquent JavaScript](http://eloquentjavascript.net)
-3. Check [the schedule](https://github.com/adorableio/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
-4. Code School &ndash; JavaScript Roadtrip (**optional**)
-    * Part 1
-    * Part 2
-    * Part 3
-5. "Last semester" catch up (**optional**)
+2. Code School 
+    1. [Git Real](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real)
+    2. Mastering GitHub &ndash; Levels 1 and 2
+3. Read [Eloquent JavaScript](http://eloquentjavascript.net)
+4. Successfully make two changes and pull requests to your named branch on EloquentYWeb (one with help, one on your own).
+5. Check [the schedule](https://github.com/adorableio/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
+
+#### Optional things include
+
+1. Code School
+    * JavaScript Roadtrip Parts 1, 2, and 3
+    * Git Real 2
+    * Mastering GitHub &ndash; Levels 3&ndash;7
+2. Command-line mastery
     1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
         1. [Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
         2. [Markdown](https://github.com/adorableio/YWebCA/wiki/markdown)
@@ -89,21 +99,9 @@ The Wi-Fi password is "6082571436".
         5. [`cp`](https://github.com/adorableio/YWebCA/wiki/cp)
         6. [`mv`](https://github.com/adorableio/YWebCA/wiki/mv)
     2. [Command Line Crash Course](http://cli.learncodethehardway.org/book/) up through `mv`.
-    3. [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS):
-        * I am filling out the instructor notes for [Fundamentals of Design](https://github.com/adorableio/YWebCA/wiki/CSS#fundamentals-of-design). Don't miss them if you're already past this point.
-        * Coming soon: [Screencasts](https://github.com/adorableio/YWebCA/wiki/CSS#screencasts)
-
-<br />
-
-### Want to get ahead?
-
-1. Finish the [Command Line Crash Course](http://cli.learncodethehardway.org/book/).
-2. [Install GitHub for Mac and clone our YWebCA repository with the walkthrough.](https://github.com/adorableio/YWebCA/wiki/getting-started-with-github)
-3. [Code School](https://github.com/adorableio/YWebCA/wiki/Bridge#code-school)
-    * [Git Real](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real)
-    * [Git Real 2](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real-2)
-    * [Mastering GitHub](https://github.com/adorableio/YWebCA/wiki/Bridge#mastering-github)
-4. Put your portfolio site on the YWebCA repo
+3. [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS):
+    * I am filling out the instructor notes for [Fundamentals of Design](https://github.com/adorableio/YWebCA/wiki/CSS#fundamentals-of-design). Don't miss them if you're already past this point.
+    * Coming soon: [Screencasts](https://github.com/adorableio/YWebCA/wiki/CSS#screencasts)
 
 <br />
 
