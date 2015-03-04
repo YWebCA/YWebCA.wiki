@@ -42,28 +42,20 @@ There are a couple cool things going on in the community that you might be inter
 
 Visitors:
 
-* Kevin Altman
-* Ryland Herrick
-* Zachery Moneypenny (more mock-interviews)
+* Mic Funk
 
 Schedule:
 
-* 5:00
-    * Cap Times reporter interviews
-    * Solo work time
-* 5:35&ndash;5:50 &ndash; Cap Times reporter round-table
+* 5:00 &ndash; Solo work time
 * 5:50 &ndash; mini break
 * 6:00
     * Standup
+    * Git Real, Level 2
     * Pair work
 * 7:00 &ndash; break
 * 7:15 &ndash; Pair work
 * 8:00 &ndash; mini break
 * 8:10 &ndash; Pair work
-
-Helper Queue:
-
-*To be announced...*
 
 <br />
 

@@ -428,8 +428,12 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       <td>
         <p><b>3</b></p>
         <p><i>Visitor: Bryna Godar &ndash; Capital Times</i></p>
-        <p><i>Workshop: Zachery Moneypenny</i></p>
-        <p>Kevin Altman</p>
+        <p><i>Workshop: mock-interviews with Zachery Moneypenny</i></p>
+        <p>
+          Kevin Altman<br />
+          Scott Hasse<br />
+          Ryland Herrick
+        </p>
       </td>
       <td>
         <p><b>4</b></p>
@@ -437,7 +441,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <p><b>5</b></p>
-        <p>N/A</p>
+        <p>Gage Trader</p>
       </td>
     </tr>
     <tr>
@@ -447,6 +451,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <p><b>10</b></p>
+        <p><i>Speaker: Peter Bartosch</i></p>
         <p><i>Workshop: Headshots with Katrina</i></p>
       </td>
       <td>
@@ -473,8 +478,8 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
         <p>TCS: Annalise</p>
       </td>
       <td>
-        <b>19</b>
-        <p>N/A</p>
+        <p><b>19</b></p>
+        <p><i>Workshop: Project Management with Tiffany Kim</i></p>
       </td>
     </tr>
     <tr>
