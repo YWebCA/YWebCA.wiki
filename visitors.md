@@ -133,3 +133,18 @@ I'm a huge geek into movies, sci-fi, comics and board games. I love photography 
 Alnisa Allgood started work with her first nonprofit when she was 14 years old, and has spent about 30 years working with nonprofits and community organizations with more than 20 of those years specializing in technology. She is a tech generalist: her skills include—network and system administration, website design, database development, user support, social media, training, and process automation.
 
 She is the Founder and Executive Director of Nonprofit Tech— a nonprofit technology organization working to change how nonprofits work, learn, and use technology— where she gets to use her skills and regularly add new ones. Alnisa is passionate about increasing organizational capacity, social responsibility, strengthening social impact, and building community.  When she's not working, she likes to cook, build / paint / assemble things, read incessantly,  listen to music (frequently in languages she doesn't understand), watch a fiendish amount of television, walk and spend time with her cat.
+
+-----
+
+## Brian Samson
+
+![Brian Samson](https://github.com/adorableio/YWebCA/wiki/images/samson.jpg)
+
+* Title: President
+* Company: Ten Forward Consulting
+
+My job is to do to keep our clients and employees happy.  I wear a lot of hats and do everything from sales and marketing to project management and yes I even occasionally still write code. 
+
+Ten Forward works with our clients to create high quality web and mobile applications designed with an eye on user experience, code quality, and business goals.  We work with clients of all sizes, from bootstrapped startups to fortune 500s. 
+
+During the 5 minutes per week Brian isn't working, he loves spending time with his wife Mary Bridge and son Jacob.  He enjoys video games, biking, and weather over 70 degrees. 
