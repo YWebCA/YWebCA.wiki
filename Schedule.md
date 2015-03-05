@@ -437,7 +437,11 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <p><b>4</b></p>
-        <p>TCS: Tonia</p>
+        <p><del>TCS: Tonia</del></p>
+        <p>
+          Mic Funk<br />
+          Nathan Stier
+        </p>
       </td>
       <td>
         <p><b>5</b></p>

@@ -26,23 +26,18 @@ There are a couple cool things going on in the community that you might be inter
 
 #### Logic Puzzles
 
-##### Last Week
-
-* [Cut the Cake](https://github.com/adorableio/YWebCA/wiki/puzzles#cut-the-cake)
-* [Un-Loop the Loop](https://github.com/adorableio/YWebCA/wiki/puzzles#un-loop-the-loop)
-
-##### This Week
-
-* [The Knight and the Knave](https://github.com/adorableio/YWebCA/wiki/puzzles#the-knight-and-the-knave)
+* [The Knight and the Knave](https://github.com/adorableio/YWebCA/wiki/puzzles#the-knight-and-the-knave) &ndash; This puzzle has been changed! Please re-read it.
 * [Exclusive Or](https://github.com/adorableio/YWebCA/wiki/puzzles#exclusive-or)
 
 <br />
 
 ### Today's Content
 
+St. Patrick's Day potluck...do we want to do one?
+
 Visitors:
 
-* Mic Funk
+* Gage Trader
 
 Schedule:
 
@@ -50,7 +45,7 @@ Schedule:
 * 5:50 &ndash; mini break
 * 6:00
     * Standup
-    * Git Real, Level 2
+    * Git Real, Level 3
     * Pair work
 * 7:00 &ndash; break
 * 7:15 &ndash; Pair work
@@ -71,9 +66,10 @@ The Wi-Fi password is "6082571436".
 1. Weekly Trello card
 2. Code School 
     1. [Git Real](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real)
-    2. Mastering GitHub &ndash; Levels 1 and 2
+    2. Mastering GitHub &ndash; Levels 1&ndash;3
 3. Read [Eloquent JavaScript](http://eloquentjavascript.net)
 4. Successfully make two changes and pull requests to your named branch on EloquentYWeb (one with help, one on your own).
+4. Make a new repo on GitHub (under your personal account) and muck around in it.
 5. Check [the schedule](https://github.com/adorableio/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
 
 #### Optional things include
