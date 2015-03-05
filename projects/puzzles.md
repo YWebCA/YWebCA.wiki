@@ -48,7 +48,7 @@ You approach the sentinels to begin your inquiry but the raven gives a warning s
 
 "How is this a problem?" you ask the silly raven.
 
-"Well, think on it." The raven chuckles again. "If you ask the knight if he tells the truth, he will surely say, 'Yes.' But won't the knave say the same?"
+"Well, think on it." The raven cackles again. "If you ask the knight if he tells the truth, he will surely say, 'Yes.' But won't the knave say the same?"
 
 And with that, the raven flies away.
 
