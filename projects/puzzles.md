@@ -33,17 +33,18 @@ Each digit should be separated by a comma and a space. There should be no charac
 
 ## The Knight and the Knave
 
-You find yourself lost deep in a magical forest.  After many hopeless twists and turns you come upon a small clearing in which stand two identical statues and a buubbling fountain. Each towering sentinel of worn and moss-covered limestone depicts a faceless person, richly garbed, armored, and armed with a decorated polearm. Upon closer inspection, the fountain has two identical spouts and the rim bears the inscription:
+You find yourself lost deep in a magical forest.  After many hopeless twists and turns you come upon a small clearing in which stand two identical statues and a bubbling fountain. Each towering sentinel of worn and moss-covered limestone depicts a faceless person, richly garbed, armored, and armed with a decorated polearm. Upon closer inspection, the fountain has two identical spouts and the rim bears the inscription:
 
-<i>DRINK THEE FROM ONE FONT TO GAIN THE EYES OF THE WAYFARER, DRINK THEE FROM ONE FONT TO FERRY THYSELF TO THY DEATH</i>
+<i>DRINK THEE FROM ONE FONT TO GAIN THE EYES OF THE WAYFARER<br />
+DRINK THEE FROM ONE FONT TO FERRY THYSELF TO THY DEATH</i>
 
 As you contemplate the scene, a bright-eyed raven alights on a nearby branch and cocks its head at you.
 
-"These two statues can also speak, you know," says the raven. "The benefit is that they remember which side of the fountain won't kill you, while I do not. You can ask the pair a *single* question&mdash;you only get one&mdash;and they will both answer you, 'Yes,' or, 'No.'""
+"These two statues can also speak, you know," says the raven. "The benefit is that they remember which spout of the fountain won't kill you, while I do not."
 
 You approach the sentinels to begin your inquiry but the raven gives a warning squwak.
 
-"Not so fast!" The raven then gives a sort of croaking chuckle. "The *real* problem is this: One is a knight, who speaks only the truth. The other is a knave, who speaks only lies."
+"Not so fast! You only get one question for the pair, and they will both answer you, but only as 'Yes,' or, 'No.'" The raven then gives a sort of croaking chuckle. "But the *real* problem is this: One is a knight, who speaks only the truth. The other is a knave, who speaks only lies."
 
 "How is this a problem?" you ask the silly raven.
 
