@@ -6,6 +6,8 @@ This is our portal to everything there is to know about our class!
 
 ## Announcements and Reminders
 
+Because of the Robinson tragedy, class today is still required but excused absenses will be given to those who request one in advance.
+
 There are a couple cool things going on in the community that you might be interested to know:
 
 1. [CodeChix Madison](http://groupspaces.com/CodeChixMadison/), a chapter of women developers interested in furthering the career and learning opportunities of women in STEM industries. Men are welcome to attend most of the public events.
@@ -37,7 +39,8 @@ St. Patrick's Day potluck...do we want to do one?
 
 Visitors:
 
-* Gage Trader
+* Ryland Herrick
+* Nathan Stier
 
 Schedule:
 
@@ -45,7 +48,8 @@ Schedule:
 * 5:50 &ndash; mini break
 * 6:00
     * Standup
-    * Git Real, Level 3
+    * Logic Problems
+    * EloquentYWeb Chapter 1
     * Pair work
 * 7:00 &ndash; break
 * 7:15 &ndash; Pair work
@@ -64,11 +68,9 @@ The Wi-Fi password is "6082571436".
 
 1. Install the [EloquentYWeb Workbook](https://github.com/YWebCA/EloquentYWeb)
 1. Weekly Trello card
-2. Code School 
-    1. [Git Real](https://github.com/adorableio/YWebCA/wiki/Bridge#git-real)
-    2. Mastering GitHub &ndash; Levels 1&ndash;3
+2. [Learn Git Branching](http://pcottle.github.io/learnGitBranching/)
 3. Read [Eloquent JavaScript](http://eloquentjavascript.net)
-4. Successfully make two changes and pull requests to your named branch on EloquentYWeb (one with help, one on your own).
+3. [EloquentYWeb](https://github.com/YWebCA/EloquentYWeb) Chapter 1
 4. Make a new repo on GitHub (under your personal account) and muck around in it.
 5. Check [the schedule](https://github.com/adorableio/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
 
@@ -76,7 +78,7 @@ The Wi-Fi password is "6082571436".
 
 1. Code School
     * JavaScript Roadtrip Parts 1, 2, and 3
-    * Git Real 2
+    * Git Real 1 and 2
     * Mastering GitHub &ndash; Levels 3&ndash;7
 2. Command-line mastery
     1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
