@@ -75,24 +75,22 @@ The Wi-Fi password is "6082571436".
 ### Free Study Time To-do List
 
 1. Install the [EloquentYWeb Workbook](https://github.com/YWebCA/EloquentYWeb)
-1. Weekly Trello card
-2. [Learn Git Branching](http://pcottle.github.io/learnGitBranching/)
-3. Read [Eloquent JavaScript](http://eloquentjavascript.net)
+2. Weekly Trello card
+3. Old logic problems (better late than never)
+4. Git
+    1. [Learn Git Branching](http://pcottle.github.io/learnGitBranching/)
+    2. Git Real
+    3. Mastering GitHub &ndash; Levels 1 and 2
+    4. Make a new repo on GitHub (under your personal account) and muck around in it.
+5. Read [Eloquent JavaScript](http://eloquentjavascript.net)
     1. Introduction
     2. Chapter 1
-3. [EloquentYWeb](https://github.com/YWebCA/EloquentYWeb) Chapter 1
-3. Git
-    1. Git Real
-    1. Make a new repo on GitHub (under your personal account) and muck around in it.
-5. Check [the schedule](https://github.com/adorableio/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
+6. [EloquentYWeb](https://github.com/YWebCA/EloquentYWeb) Chapter 1
+7. Check [the schedule](https://github.com/adorableio/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
 
-#### Optional things include
+#### "Last Semester" things include
 
-1. Code School
-    * JavaScript Roadtrip Parts 1, 2, and 3
-    * Git Real 2
-    * Mastering GitHub &ndash; Levels 3&ndash;7
-2. Command-line mastery
+1. Command-line mastery
     1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
         1. [Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
         2. [Markdown](https://github.com/adorableio/YWebCA/wiki/markdown)
@@ -101,9 +99,16 @@ The Wi-Fi password is "6082571436".
         5. [`cp`](https://github.com/adorableio/YWebCA/wiki/cp)
         6. [`mv`](https://github.com/adorableio/YWebCA/wiki/mv)
     2. [Command Line Crash Course](http://cli.learncodethehardway.org/book/) up through `mv`.
-3. [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS):
+2. [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS):
     * I am filling out the instructor notes for [Fundamentals of Design](https://github.com/adorableio/YWebCA/wiki/CSS#fundamentals-of-design). Don't miss them if you're already past this point.
     * Coming soon: [Screencasts](https://github.com/adorableio/YWebCA/wiki/CSS#screencasts)
+
+#### Optional things include
+
+1. Code School
+    * JavaScript Roadtrip Parts 1, 2, and 3
+    * Git Real 2
+    * Mastering GitHub &ndash; Levels 3&ndash;7
 
 <br />
 
