@@ -28,8 +28,14 @@ There are a couple cool things going on in the community that you might be inter
 
 #### Logic Puzzles
 
+##### Last Week
+
 * [The Knight and the Knave](https://github.com/adorableio/YWebCA/wiki/puzzles#the-knight-and-the-knave) &ndash; This puzzle has been changed! Please re-read it.
 * [Exclusive Or](https://github.com/adorableio/YWebCA/wiki/puzzles#exclusive-or)
+
+##### This Week
+
+None this week.
 
 <br />
 
@@ -39,8 +45,7 @@ St. Patrick's Day potluck...do we want to do one?
 
 Visitors:
 
-* Ryland Herrick
-* Nathan Stier
+* Peter Bartosch &ndash; Ogre Toast
 
 Schedule:
 
@@ -48,7 +53,7 @@ Schedule:
 * 5:50 &ndash; mini break
 * 6:00
     * Standup
-    * Logic Problems
+    * Speaker
     * EloquentYWeb Chapter 1
     * Pair work
 * 7:00 &ndash; break

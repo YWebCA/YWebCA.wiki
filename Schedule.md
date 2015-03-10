@@ -459,16 +459,16 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <p><b>10</b></p>
-        <p><i>Speaker: Peter Bartosch</i></p>
+        <p><i>Speaker: Peter Bartosch &ndash; Ogre Toast</i></p>
         <p><i>Workshop: Headshots with Katrina</i></p>
       </td>
       <td>
         <p><b>11</b></p>
-        <p>N/A</p>
+        <p><i>Speaker: Brian Samson &ndash; <a href="http://tenforwardconsulting.com/">Ten Forward Consulting</a></i></p>
       </td>
       <td>
         <p><b>12</b></p>
-        <p>N/A</p>
+        <p>Gage Trader</p>
       </td>
     </tr>
     <tr>
