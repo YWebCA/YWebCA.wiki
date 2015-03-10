@@ -49,15 +49,18 @@ Visitors:
 
 Schedule:
 
-* 5:00 &ndash; Solo work time
+* 5:00
+    * Photos with Katrina
+    * Solo work time
 * 5:50 &ndash; mini break
 * 6:00
     * Standup
     * Speaker
-    * EloquentYWeb Chapter 1
     * Pair work
 * 7:00 &ndash; break
-* 7:15 &ndash; Pair work
+* 7:15
+    * Student-defined success workshop
+    * Pair work
 * 8:00 &ndash; mini break
 * 8:10 &ndash; Pair work
 
@@ -75,15 +78,19 @@ The Wi-Fi password is "6082571436".
 1. Weekly Trello card
 2. [Learn Git Branching](http://pcottle.github.io/learnGitBranching/)
 3. Read [Eloquent JavaScript](http://eloquentjavascript.net)
+    1. Introduction
+    2. Chapter 1
 3. [EloquentYWeb](https://github.com/YWebCA/EloquentYWeb) Chapter 1
-4. Make a new repo on GitHub (under your personal account) and muck around in it.
+3. Git
+    1. Git Real
+    1. Make a new repo on GitHub (under your personal account) and muck around in it.
 5. Check [the schedule](https://github.com/adorableio/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
 
 #### Optional things include
 
 1. Code School
     * JavaScript Roadtrip Parts 1, 2, and 3
-    * Git Real 1 and 2
+    * Git Real 2
     * Mastering GitHub &ndash; Levels 3&ndash;7
 2. Command-line mastery
     1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
