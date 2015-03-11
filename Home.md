@@ -74,6 +74,7 @@ The Wi-Fi password is "6082571436".
 ### Free Study Time To-do List
 
 1. Install the [EloquentYWeb Workbook](https://github.com/YWebCA/EloquentYWeb)
+2. Accept the GitHub invitation to the YWebCA organization
 2. Weekly Trello card
 3. Old logic problems (better late than never)
 4. Git
@@ -108,6 +109,7 @@ The Wi-Fi password is "6082571436".
     * JavaScript Roadtrip Parts 1, 2, and 3
     * Git Real 2
     * Mastering GitHub &ndash; Levels 3&ndash;7
+2. Theoretical hardware problems
 
 <br />
 
