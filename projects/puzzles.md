@@ -94,15 +94,15 @@ Go to [Logicly](http://logic.ly/demo/) and build your solution to the previous p
 
 An integrated circuit is an abstraction that helps us build more complicated components. For example, if we want to use our exclusive-or operation as a piece of a bigger puzzle, we can abstract it into an integrated circuit:
 
-![XOR integration](https://github.com/ywebca/YWebCA/wiki/images/integrated-1.png)
+![XOR integration](https://github.com/ywebca/YWebCA/wiki/images/integrated-1.jpg)
 
-![XOR integration](https://github.com/ywebca/YWebCA/wiki/images/integrated-2.png)
+![XOR integration](https://github.com/ywebca/YWebCA/wiki/images/integrated-2.jpg)
 
-![XOR integration](https://github.com/ywebca/YWebCA/wiki/images/integrated-3.png)
+![XOR integration](https://github.com/ywebca/YWebCA/wiki/images/integrated-3.jpg)
 
 Actually, there already is an XOR gate. It looks like this:
 
-![XOR gate](https://github.com/ywebca/YWebCA/wiki/images/integrated-4.png)
+![XOR gate](https://github.com/ywebca/YWebCA/wiki/images/integrated-4.jpg)
 
 Test your exclusive-or circuit against an XOR gate in Logicly. Do they do the same thing? (Because they should!)
 
