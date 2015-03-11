@@ -49,7 +49,7 @@ None this week.
 
 Visitors:
 
-N/A
+* Brian Samson - Ten Forward Consulting
 
 Schedule:
 
@@ -57,6 +57,7 @@ Schedule:
 * 5:50 &ndash; mini break
 * 6:00
     * Standup
+    * Speaker
     * Pair work
 * 7:00 &ndash; break
 * 7:15 &ndash; Pair work

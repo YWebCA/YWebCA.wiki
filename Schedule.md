@@ -468,6 +468,7 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       </td>
       <td>
         <p><b>12</b></p>
+        <p><i>Workshop: Resumes with Kristen Brock-Petroshius</i></p>
         <p>Gage Trader</p>
       </td>
     </tr>
