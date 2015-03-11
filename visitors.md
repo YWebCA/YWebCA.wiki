@@ -2,7 +2,7 @@
 
 ## Scott Hasse
 
-![Scott Hasse headshot](https://github.com/adorableio/YWebCA/wiki/images/hasse.jpg)
+![Scott Hasse headshot](https://github.com/ywebca/YWebCA/wiki/images/hasse.jpg)
 
 * Title: Chief Technology Officer
 * Company: Flexion
@@ -20,7 +20,7 @@ As a board member at Sector67 my responsibilities range from grant writing to cl
 
 ## Jessica Jones
 
-![Jessica Jones headshot](https://github.com/adorableio/YWebCA/wiki/images/jones.jpg)
+![Jessica Jones headshot](https://github.com/ywebca/YWebCA/wiki/images/jones.jpg)
 
 * Title: Conversion and User Experience Specialist
 * Company: Winbound
@@ -33,7 +33,7 @@ Winbound is an inbound marketing company that helps small businesses compete in 
 
 ## Kristen Brock-Petroshius
 
-![Kristen Brock-Petroshius headshot](https://github.com/adorableio/YWebCA/wiki/images/brock-petroshius.jpg)
+![Kristen Brock-Petroshius headshot](https://github.com/ywebca/YWebCA/wiki/images/brock-petroshius.jpg)
 
 * Company: GSAFE
 
@@ -45,7 +45,7 @@ Kristen especially tries to cultivate a work environment that values diversity, 
 
 ## Rachel Krinsky
 
-![Rachel Krinsky headshot](https://github.com/adorableio/YWebCA/wiki/images/krinsky.jpg)
+![Rachel Krinsky headshot](https://github.com/ywebca/YWebCA/wiki/images/krinsky.jpg)
 
 * Title: CEO
 * Company: YWCA Madison
@@ -75,13 +75,13 @@ Favorites: I love all kinds of food, being outside, good books and crossword puz
 
 ## Gregory St. Fort
 
-![Gregory St. Fort headshot](https://github.com/adorableio/YWebCA/wiki/images/stfort.jpg)
+![Gregory St. Fort headshot](https://github.com/ywebca/YWebCA/wiki/images/stfort.jpg)
 
 * Company: 100state, LetsKeepBuilding
 
 Gregory St. Fort is an entrepreneur that specializes in team building, marketing, web design and event production. He is the founder of LetsKeepBuilding, also known as LKB. LKB is a entrepreneurship community and marketing company. We provide marketing services for entrepreneurs and small businesses by creating collaborative projects and events. We also provide consultation to small businesses helping them build their company culture.
 
-![LetsKeepBuilding logo](https://github.com/adorableio/YWebCA/wiki/images/lkb.jpg)
+![LetsKeepBuilding logo](https://github.com/ywebca/YWebCA/wiki/images/lkb.jpg)
 
 LetsKeepBuilding Inc is a entrepreneurship community and marketing company. 
 
@@ -91,7 +91,7 @@ We market entrepreneurs and small businesses by creating collaborative social me
 
 ## Bob Samuels
 
-![Bob Samuels headshot](https://github.com/adorableio/YWebCA/wiki/images/samuels.jpg)
+![Bob Samuels headshot](https://github.com/ywebca/YWebCA/wiki/images/samuels.jpg)
 
 * Title: Sr/Lead Developer and Technical Product Owner
 * Company: Widen Enterprise
@@ -110,7 +110,7 @@ Flavor... hmm... well, I've been doing development for about 11 years now, rangi
 
 ## Greg Tarnoff
 
-![Greg Tarnoff headshot](https://github.com/adorableio/YWebCA/wiki/images/tarnoff.jpg)
+![Greg Tarnoff headshot](https://github.com/ywebca/YWebCA/wiki/images/tarnoff.jpg)
 
 * Title: Front-End Engineer
 * Company: Recurly
@@ -125,7 +125,7 @@ I'm a huge geek into movies, sci-fi, comics and board games. I love photography 
 
 ## Alnisa Allgood
 
-![Alnisa Allgood](https://github.com/adorableio/YWebCA/wiki/images/allgood.jpg)
+![Alnisa Allgood](https://github.com/ywebca/YWebCA/wiki/images/allgood.jpg)
 
 * Title: Executive Director
 * Company Nonprofit Tech
@@ -138,7 +138,7 @@ She is the Founder and Executive Director of Nonprofit Tech— a nonprofit techn
 
 ## Brian Samson
 
-![Brian Samson](https://github.com/adorableio/YWebCA/wiki/images/samson.jpg)
+![Brian Samson](https://github.com/ywebca/YWebCA/wiki/images/samson.jpg)
 
 * Title: President
 * Company: Ten Forward Consulting

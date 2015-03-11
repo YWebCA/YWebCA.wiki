@@ -6,6 +6,12 @@ This is our portal to everything there is to know about our class!
 
 ## Announcements and Reminders
 
+St. Patrick's Day potluck on March 17th! Here's who's bringing what:
+
+| Persion  | Food             |
+|----------|------------------|
+| Annalise | Thai green curry |
+
 Because of the Robinson tragedy, class today is still required but excused absenses will be given to those who request one in advance.
 
 There are a couple cool things going on in the community that you might be interested to know:
@@ -30,8 +36,8 @@ There are a couple cool things going on in the community that you might be inter
 
 ##### Last Week
 
-* [The Knight and the Knave](https://github.com/adorableio/YWebCA/wiki/puzzles#the-knight-and-the-knave) &ndash; This puzzle has been changed! Please re-read it.
-* [Exclusive Or](https://github.com/adorableio/YWebCA/wiki/puzzles#exclusive-or)
+* [The Knight and the Knave](https://github.com/ywebca/YWebCA/wiki/puzzles#the-knight-and-the-knave) &ndash; This puzzle has been changed! Please re-read it.
+* [Exclusive Or](https://github.com/ywebca/YWebCA/wiki/puzzles#exclusive-or)
 
 ##### This Week
 
@@ -41,26 +47,19 @@ None this week.
 
 ### Today's Content
 
-St. Patrick's Day potluck...do we want to do one?
-
 Visitors:
 
-* Peter Bartosch &ndash; Ogre Toast
+N/A
 
 Schedule:
 
-* 5:00
-    * Photos with Katrina
-    * Solo work time
+* 5:00 &ndash; Solo work time
 * 5:50 &ndash; mini break
 * 6:00
     * Standup
-    * Speaker
     * Pair work
 * 7:00 &ndash; break
-* 7:15
-    * Student-defined success workshop
-    * Pair work
+* 7:15 &ndash; Pair work
 * 8:00 &ndash; mini break
 * 8:10 &ndash; Pair work
 
@@ -86,22 +85,22 @@ The Wi-Fi password is "6082571436".
     1. Introduction
     2. Chapter 1
 6. [EloquentYWeb](https://github.com/YWebCA/EloquentYWeb) Chapter 1
-7. Check [the schedule](https://github.com/adorableio/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
+7. Check [the schedule](https://github.com/ywebca/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
 
 #### "Last Semester" things include
 
 1. Command-line mastery
-    1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/adorableio/YWebCA/wiki/Bridge).
-        1. [Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
-        2. [Markdown](https://github.com/adorableio/YWebCA/wiki/markdown)
-        3. [`pushd` and `popd`](https://github.com/adorableio/YWebCA/wiki/pushd-popd)
-        4. [`touch`](https://github.com/adorableio/YWebCA/wiki/touch)
-        5. [`cp`](https://github.com/adorableio/YWebCA/wiki/cp)
-        6. [`mv`](https://github.com/adorableio/YWebCA/wiki/mv)
+    1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/ywebca/YWebCA/wiki/Bridge).
+        1. [Package Control](https://github.com/ywebca/YWebCA/wiki/sublime-text-2-package-control)
+        2. [Markdown](https://github.com/ywebca/YWebCA/wiki/markdown)
+        3. [`pushd` and `popd`](https://github.com/ywebca/YWebCA/wiki/pushd-popd)
+        4. [`touch`](https://github.com/ywebca/YWebCA/wiki/touch)
+        5. [`cp`](https://github.com/ywebca/YWebCA/wiki/cp)
+        6. [`mv`](https://github.com/ywebca/YWebCA/wiki/mv)
     2. [Command Line Crash Course](http://cli.learncodethehardway.org/book/) up through `mv`.
-2. [CSS Module](https://github.com/adorableio/YWebCA/wiki/CSS):
-    * I am filling out the instructor notes for [Fundamentals of Design](https://github.com/adorableio/YWebCA/wiki/CSS#fundamentals-of-design). Don't miss them if you're already past this point.
-    * Coming soon: [Screencasts](https://github.com/adorableio/YWebCA/wiki/CSS#screencasts)
+2. [CSS Module](https://github.com/ywebca/YWebCA/wiki/CSS):
+    * I am filling out the instructor notes for [Fundamentals of Design](https://github.com/ywebca/YWebCA/wiki/CSS#fundamentals-of-design). Don't miss them if you're already past this point.
+    * Coming soon: [Screencasts](https://github.com/ywebca/YWebCA/wiki/CSS#screencasts)
 
 #### Optional things include
 
@@ -141,28 +140,28 @@ We will let you know here and in class as we work to incorporate this wishlist i
 
 ### General Information and Policies
 
-* [About the Class](https://github.com/adorableio/YWebCA/wiki/About-the-Class)
-* [Code of Conduct](https://github.com/adorableio/YWebCA/wiki/Code-of-Conduct)
-* [Class Goals](https://github.com/adorableio/YWebCA/wiki/Class-Goals)
-* [Lab Information](https://github.com/adorableio/YWebCA/wiki/Lab-Information) and "rules"
-* [Extreme Weather Policy](https://github.com/adorableio/YWebCA/wiki/Weather-Policy)
-* [Team list and contact information](https://github.com/adorableio/YWebCA/wiki/Roster)
+* [About the Class](https://github.com/ywebca/YWebCA/wiki/About-the-Class)
+* [Code of Conduct](https://github.com/ywebca/YWebCA/wiki/Code-of-Conduct)
+* [Class Goals](https://github.com/ywebca/YWebCA/wiki/Class-Goals)
+* [Lab Information](https://github.com/ywebca/YWebCA/wiki/Lab-Information) and "rules"
+* [Extreme Weather Policy](https://github.com/ywebca/YWebCA/wiki/Weather-Policy)
+* [Team list and contact information](https://github.com/ywebca/YWebCA/wiki/Roster)
 
 ### Re: Visitors
 
-* [Guide for Speakers, Mentors, and Volunteers](https://github.com/adorableio/YWebCA/wiki/Industry-Outreach-Guide)
-* [Industry Visitors' Biographical Information](https://github.com/adorableio/YWebCA/wiki/visitors)
-* [Mentorship List](https://github.com/adorableio/YWebCA/wiki/mentor-list)
+* [Guide for Speakers, Mentors, and Volunteers](https://github.com/ywebca/YWebCA/wiki/Industry-Outreach-Guide)
+* [Industry Visitors' Biographical Information](https://github.com/ywebca/YWebCA/wiki/visitors)
+* [Mentorship List](https://github.com/ywebca/YWebCA/wiki/mentor-list)
 
 ### State of the Class & Mechanics
 
-* [Schedule](https://github.com/adorableio/YWebCA/wiki/Schedule)
-* [Demo Day Guidelines](https://github.com/adorableio/YWebCA/wiki/Demo-Day)
-* [Virtual classroom and self-study tools](https://github.com/adorableio/YWebCA/wiki/Tools) - This will be absorbed into the curriculum proper
-* [STAR WARR](https://github.com/adorableio/YWebCA/wiki/star-warr)
+* [Schedule](https://github.com/ywebca/YWebCA/wiki/Schedule)
+* [Demo Day Guidelines](https://github.com/ywebca/YWebCA/wiki/Demo-Day)
+* [Virtual classroom and self-study tools](https://github.com/ywebca/YWebCA/wiki/Tools) - This will be absorbed into the curriculum proper
+* [STAR WARR](https://github.com/ywebca/YWebCA/wiki/star-warr)
 
 ### Miscellaneous
 
-* [Instructor Corner](https://github.com/adorableio/YWebCA/wiki/Instructor-Corner)
-* [External Opportunities](https://github.com/adorableio/YWebCA/wiki/External-Opportunities)
-* [Just for Fun](https://github.com/adorableio/YWebCA/wiki/just-for-fun)
+* [Instructor Corner](https://github.com/ywebca/YWebCA/wiki/Instructor-Corner)
+* [External Opportunities](https://github.com/ywebca/YWebCA/wiki/External-Opportunities)
+* [Just for Fun](https://github.com/ywebca/YWebCA/wiki/just-for-fun)

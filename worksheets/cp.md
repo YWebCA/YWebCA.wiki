@@ -1,6 +1,6 @@
 # Worksheet: `cp`
 
-[Right-click and "Save link as..." to download this worksheet.](https://github.com/adorableio/YWebCA/wiki/worksheets/cp.md)
+[Right-click and "Save link as..." to download this worksheet.](https://github.com/ywebca/YWebCA/wiki/worksheets/cp.md)
 
 Let's nuke `~/temp` again. Then open Bash, go home, and...
 

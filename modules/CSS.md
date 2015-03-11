@@ -16,67 +16,67 @@
 ######Table of Contents
 
 * Level 2: CSS
-    * 2.1 CSS Selectors&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#21---css-selectors)
-    * 2.3 Hexadecimal Color&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/2/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#23---hexadecimal-color)
-    * 2.7 The Box Model&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/3/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#27---the-box-model)
+    * 2.1 CSS Selectors&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#21---css-selectors)
+    * 2.3 Hexadecimal Color&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/2/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#23---hexadecimal-color)
+    * 2.7 The Box Model&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/3/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#27---the-box-model)
 * Level 3: Classes and Layout
-    * 3.1 CSS Selectors&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#31---css-selectors)
-    * 3.5 divs and Layout&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/2/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#35---divs-and-layout)
+    * 3.1 CSS Selectors&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#31---css-selectors)
+    * 3.5 divs and Layout&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/2/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#35---divs-and-layout)
 * Level 4: Images
-    * 4.1 Content Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#41---content-images)
+    * 4.1 Content Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#41---content-images)
     * 4.10 Background Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/2/video/1)
-    * 4.15 Floating Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/3/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#415---floating-images)
+    * 4.15 Floating Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/3/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#415---floating-images)
 * Level 5: Fonts and Forms
-    * 5.1 Adjusting Font Styles&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/5/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#51---adjusting-font-styles)
-    * 5.8 Creating Web Forms&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/5/section/2/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations#58---creating-web-forms)
+    * 5.1 Adjusting Font Styles&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/5/section/1/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#51---adjusting-font-styles)
+    * 5.8 Creating Web Forms&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/5/section/2/video/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#58---creating-web-forms)
 
-###### [View the course here.](https://github.com/adorableio/YWebCA/wiki/Front-End-Foundations)
+###### [View the course here.](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations)
 
 #### Front-End Formations
 
 ###### Table of Contents
 
-* Level 3: HTML5 Forms&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/3/challenges/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#31)
+* Level 3: HTML5 Forms&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/3/challenges/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Formations#31)
 * Level 4: CSS3 Styles
     * 4.1 &ndash; Part 1&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/4/challenges/1)
-    * 4.11 &ndash; Part 2&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/4/challenges/11)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#411)
-* Level 5: Fonts & Interactions&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/5/challenges/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations#51)
+    * 4.11 &ndash; Part 2&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/4/challenges/11)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Formations#411)
+* Level 5: Fonts & Interactions&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/5/challenges/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Formations#51)
 
-###### [View the course here.](https://github.com/adorableio/YWebCA/wiki/Front-End-Formations)
+###### [View the course here.](https://github.com/ywebca/YWebCA/wiki/Front-End-Formations)
 
 #### CSS Cross Country
 
 ###### Table of Contents
 
-* Level 1: Frost-Proof Fundamentals&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-1-frost-proof-fundamentals)
-* Level 2: Clear Carving&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/2)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-2-clear-carving)
-* Level 3: Box Bindings&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/3)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-3-box-bindings)
-* Level 4: Grooming Your Code&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/4)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-4-grooming-your-code)
-* Level 5: CSS Safety&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/5)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-5-css-safety)
-* Level 6: Image Issues&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/6)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-6-image-issues)
-* Level 7: Sprightly Slaloms&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/7)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-7-sprightly-slaloms)
-* Level 8: Pseudo Sitzmark&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/8)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country#level-8-pseudo-sitzmark)
+* Level 1: Frost-Proof Fundamentals&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/CSS-Cross-Country#level-1-frost-proof-fundamentals)
+* Level 2: Clear Carving&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/2)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/CSS-Cross-Country#level-2-clear-carving)
+* Level 3: Box Bindings&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/3)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/CSS-Cross-Country#level-3-box-bindings)
+* Level 4: Grooming Your Code&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/4)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/CSS-Cross-Country#level-4-grooming-your-code)
+* Level 5: CSS Safety&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/5)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/CSS-Cross-Country#level-5-css-safety)
+* Level 6: Image Issues&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/6)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/CSS-Cross-Country#level-6-image-issues)
+* Level 7: Sprightly Slaloms&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/7)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/CSS-Cross-Country#level-7-sprightly-slaloms)
+* Level 8: Pseudo Sitzmark&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/8)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/CSS-Cross-Country#level-8-pseudo-sitzmark)
 * Wrapup&emsp;&bull;&emsp;[video](https://www.codeschool.com/account/courses/css-cross-country)
 
-###### [View the course here.](https://github.com/adorableio/YWebCA/wiki/CSS-Cross-Country)
+###### [View the course here.](https://github.com/ywebca/YWebCA/wiki/CSS-Cross-Country)
 
 #### Journey into Mobile
 
 ###### Table of Contents
 
-* Level 1: Foundations for Mobile&emsp;&bull;&emsp;[video](http://mobileweb.codeschool.com/levels/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile#Level-1-Foundations-for-Mobile)
+* Level 1: Foundations for Mobile&emsp;&bull;&emsp;[video](http://mobileweb.codeschool.com/levels/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/Journey-Into-Mobile#Level-1-Foundations-for-Mobile)
 * Level 2: Fluid Layouts&emsp;&bull;&emsp;[video](http://mobileweb.codeschool.com/levels/2)&emsp;&bull;&emsp;<del>instructor notes</del>
-* Level 3: Adaptive Adventures&emsp;&bull;&emsp;[video](http://mobileweb.codeschool.com/levels/3)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile#level-3-adaptive-adventures)
-* Level 4: Responsive Adventures&emsp;&bull;&emsp;[video](http://mobileweb.codeschool.com/levels/4)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile#level-4-responsive-adventures)
-* Level 5: Responsive Media&emsp;&bull;&emsp;[video](http://mobileweb.codeschool.com/levels/5)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile#level-5-responsive-media)
+* Level 3: Adaptive Adventures&emsp;&bull;&emsp;[video](http://mobileweb.codeschool.com/levels/3)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/Journey-Into-Mobile#level-3-adaptive-adventures)
+* Level 4: Responsive Adventures&emsp;&bull;&emsp;[video](http://mobileweb.codeschool.com/levels/4)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/Journey-Into-Mobile#level-4-responsive-adventures)
+* Level 5: Responsive Media&emsp;&bull;&emsp;[video](http://mobileweb.codeschool.com/levels/5)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/Journey-Into-Mobile#level-5-responsive-media)
 * Wrap Up&emsp;&bull;&emsp;[video](https://www.codeschool.com/account/courses/journey-into-mobile)
 
-###### [View the course here.](https://github.com/adorableio/YWebCA/wiki/Journey-Into-Mobile)
+###### [View the course here.](https://github.com/ywebca/YWebCA/wiki/Journey-Into-Mobile)
 
 #### Fundamentals of Design
 
 * Level 1: Typography
-    * Part 1: Typeface Classifications&emsp;&bull;&emsp;[video](http://design.codeschool.com/levels/1/challenges/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/adorableio/YWebCA/wiki/Fundamentals-of-Design#Part-1-Typeface-Classifications)
+    * Part 1: Typeface Classifications&emsp;&bull;&emsp;[video](http://design.codeschool.com/levels/1/challenges/1)&emsp;&bull;&emsp;[instructor notes](https://github.com/ywebca/YWebCA/wiki/Fundamentals-of-Design#Part-1-Typeface-Classifications)
     * Part 2
     * Part 3
 * Level 2: Colors
@@ -138,8 +138,8 @@
 
 ## Demos
 
-* [The Box Model: Using Margin and Padding in the Real World](https://github.com/adorableio/YWebCA/tree/master/css/box-model)
-* [CSS3 Transitions Triggering](https://github.com/adorableio/YWebCA/tree/master/css/transitions)
+* [The Box Model: Using Margin and Padding in the Real World](https://github.com/ywebca/YWebCA/tree/master/css/box-model)
+* [CSS3 Transitions Triggering](https://github.com/ywebca/YWebCA/tree/master/css/transitions)
 
 ## Tools
 
@@ -152,7 +152,7 @@
 
 ## Project
 
-* [Selective Selectors](https://github.com/adorableio/YWebCA/wiki/selective-selectors)
+* [Selective Selectors](https://github.com/ywebca/YWebCA/wiki/selective-selectors)
 
 -----
 

@@ -16,23 +16,23 @@ Pop on over to [github.com](http://github.com) and sign up for an account. Pleas
 
 1. Visit [GitHub for Mac](https://mac.github.com/).
 
-    ![Screenshot: download GitHub for Mac](https://github.com/adorableio/YWebCA/wiki/images/git1.jpg)
+    ![Screenshot: download GitHub for Mac](https://github.com/ywebca/YWebCA/wiki/images/git1.jpg)
 
 2. Find the installer in your Downloads folder and unzip it.
 
-    ![Screenshot: unzip installer](https://github.com/adorableio/YWebCA/wiki/images/git2.jpg)
+    ![Screenshot: unzip installer](https://github.com/ywebca/YWebCA/wiki/images/git2.jpg)
 
 3. Launch the installer.
 
-    ![Screenshot: launch the installer](https://github.com/adorableio/YWebCA/wiki/images/git3.jpg)
+    ![Screenshot: launch the installer](https://github.com/ywebca/YWebCA/wiki/images/git3.jpg)
 
     If this window appears, click through it.
 
-    ![Screenshot: approve open](https://github.com/adorableio/YWebCA/wiki/images/git4.jpg)
+    ![Screenshot: approve open](https://github.com/ywebca/YWebCA/wiki/images/git4.jpg)
 
 4. Let GitHub for Mac move itself to your Applications folder.
 
-    ![Screenshot: move to Applications folder](https://github.com/adorableio/YWebCA/wiki/images/git5.jpg)
+    ![Screenshot: move to Applications folder](https://github.com/ywebca/YWebCA/wiki/images/git5.jpg)
 
 5. Sign into GitHub for Mac with your GitHub account. (I couldn't get the application to forget me, so I don't have screenshots for this.)
 
@@ -42,11 +42,11 @@ Our GitHub repository (aka "repo") is full of code demos and project starter fil
 
 An immediate benefit of being set up with Git even though you don't know it very well right now is so you can have a local copy (aka "clone") of the YWeb repo on your machine, and, if I make any changes to it, you can pull those changes with a single click.
 
-1. To get started, visit [the YWebCA repo on GitHub](https://github.com/adorableio/YWebCA).
+1. To get started, visit [the YWebCA repo on GitHub](https://github.com/ywebca/YWebCA).
 
     Points of interest:
 
-    ![Screenshot: highlights of the GitHub repo](https://github.com/adorableio/YWebCA/wiki/images/git6.jpg)
+    ![Screenshot: highlights of the GitHub repo](https://github.com/ywebca/YWebCA/wiki/images/git6.jpg)
 
     1. You can always get back to the repo's root directory by clicking this breadcrumb.
 
@@ -58,11 +58,11 @@ An immediate benefit of being set up with Git even though you don't know it very
 
 4. Let Chrome launch GitHub for Mac.
 
-    ![Screenshot: approve open](https://github.com/adorableio/YWebCA/wiki/images/git7.jpg)
+    ![Screenshot: approve open](https://github.com/ywebca/YWebCA/wiki/images/git7.jpg)
 
 5. Fill out the menu as follows:
 
-    ![Screenshot: cloning options](https://github.com/adorableio/YWebCA/wiki/images/git8.jpg)
+    ![Screenshot: cloning options](https://github.com/ywebca/YWebCA/wiki/images/git8.jpg)
 
     1. If your menu window doesn't look like mine, hit this button.
 
@@ -78,7 +78,7 @@ An immediate benefit of being set up with Git even though you don't know it very
 
 6. Points of interest:
 
-    ![Screenshot: highlings of GitHub for Mac](https://github.com/adorableio/YWebCA/wiki/images/git9.jpg)
+    ![Screenshot: highlings of GitHub for Mac](https://github.com/ywebca/YWebCA/wiki/images/git9.jpg)
 
     1. Select a repo to inspect.
 
@@ -92,4 +92,4 @@ An immediate benefit of being set up with Git even though you don't know it very
 
 7. Your clone of the YWebCA repo now lives in `~/git/YWebCA`.
 
-    ![Screenshot: YWebCA repo in Finder](https://github.com/adorableio/YWebCA/wiki/images/git10.jpg)
+    ![Screenshot: YWebCA repo in Finder](https://github.com/ywebca/YWebCA/wiki/images/git10.jpg)

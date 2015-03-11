@@ -4,7 +4,7 @@
 
 **Before attempting this course, make sure you're comfortable with command line operation of OS X and you understand how version control works.**
 
-[Our CLI resources](https://github.com/adorableio/YWebCA/wiki/Bridge#bash)
+[Our CLI resources](https://github.com/ywebca/YWebCA/wiki/Bridge#bash)
 
 ## What's with this Octocat thing?
 

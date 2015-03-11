@@ -9,14 +9,14 @@
     * Default: Sprint
 * 1900&ndash;1915 &ndash; Yoga and snack break
 * 1915&ndash;2100 &ndash; Activity Two
-    * Demo / [Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/teach-the-class-something)
-    * [STAR WARR](https://github.com/adorableio/YWebCA/wiki/star-warr) worksheet
+    * Demo / [Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-the-class-something)
+    * [STAR WARR](https://github.com/ywebca/YWebCA/wiki/star-warr) worksheet
     * Default: Sprint
 * >2100 &ndash; Pack up
 
 ## Lab Diary
 
-TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/teach-the-class-something)"
+TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-the-class-something)"
 
 ### October
 
@@ -505,7 +505,7 @@ TCS = "[Teach the Class Something](https://github.com/adorableio/YWebCA/wiki/tea
       </td>
       <td>
         <b>26</b>
-        <p>N/A</p>
+        <p><i>Speaker: Chris Coyier &ndash; <a href="https://css-tricks.com/">CSS-Tricks</a></i></p>
       </td>
     </tr>
     <tr>

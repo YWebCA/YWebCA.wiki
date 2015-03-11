@@ -6,7 +6,7 @@ This course is a non-residential bootcamp that gives you, a self-starting, passi
 
 This wiki is a living document that will grow according to the needs of the class.
 
-The [curriculum](https://github.com/adorableio/YWebCA/wiki/Curriculum) should enumerate everything you need to teach yourself the technical skills involved in being an entry-level front-end web developer.
+The [curriculum](https://github.com/ywebca/YWebCA/wiki/Curriculum) should enumerate everything you need to teach yourself the technical skills involved in being an entry-level front-end web developer.
 
 At this point, however, in-class talks and other material presented during lab time is not yet populated. These things will be refined and posted here only after they are given and embroidered by the class. Thus, it is absolutely essential that you come to lab, stay the entire time, and use that time well.
 

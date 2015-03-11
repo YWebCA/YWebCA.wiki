@@ -1,6 +1,6 @@
 # Worksheet: `pushd` and `popd`
 
-[Right-click "Save link as..." to download this worksheet.](https://github.com/adorableio/YWebCA/wiki/worksheets/pushd-popd.md)
+[Right-click "Save link as..." to download this worksheet.](https://github.com/ywebca/YWebCA/wiki/worksheets/pushd-popd.md)
 
 This worksheet corresponds to [this chapter](http://cli.learncodethehardway.org/book/ex8.html) of the [Command Line Crash Course](http://cli.learncodethehardway.org/book/).
 

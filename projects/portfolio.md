@@ -30,7 +30,7 @@ This page or section should link to all the projects you're proud enough to show
 
 ### Blog
 
-*See [this article on career blogging](https://github.com/adorableio/YWebCA/wiki/Career-Blog).*
+*See [this article on career blogging](https://github.com/ywebca/YWebCA/wiki/Career-Blog).*
 
 ### Contact Information
 

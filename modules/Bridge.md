@@ -12,22 +12,22 @@ N/A
 
 ### Sublime Text Packages
 
-[Worksheet: Package Control](https://github.com/adorableio/YWebCA/wiki/sublime-text-2-package-control)
+[Worksheet: Package Control](https://github.com/ywebca/YWebCA/wiki/sublime-text-2-package-control)
 
 ### Markdown
 
 * [Daring Fireball's Markdown documentation](http://daringfireball.net/projects/markdown/syntax)
-* [Worksheet: Markdown](https://github.com/adorableio/YWebCA/wiki/markdown)
+* [Worksheet: Markdown](https://github.com/ywebca/YWebCA/wiki/markdown)
 
 ### Bash
 
 * [The Command Line Crash Course](http://cli.learncodethehardway.org/book/)
 * Markdown Worksheets
-    * [Worksheet: `pushd` and `popd`](https://github.com/adorableio/YWebCA/wiki/pushd-popd)
-    * [Worksheet: `touch`](https://github.com/adorableio/YWebCA/wiki/touch)
-    * [Worksheet: `cp`](https://github.com/adorableio/YWebCA/wiki/cp)
-    * [Worksheet: `mv`](https://github.com/adorableio/YWebCA/wiki/mv)
-    * [Worksheet: `less`, `more`, and `cat`](https://github.com/adorableio/YWebCA/wiki/less-more-cat)
+    * [Worksheet: `pushd` and `popd`](https://github.com/ywebca/YWebCA/wiki/pushd-popd)
+    * [Worksheet: `touch`](https://github.com/ywebca/YWebCA/wiki/touch)
+    * [Worksheet: `cp`](https://github.com/ywebca/YWebCA/wiki/cp)
+    * [Worksheet: `mv`](https://github.com/ywebca/YWebCA/wiki/mv)
+    * [Worksheet: `less`, `more`, and `cat`](https://github.com/ywebca/YWebCA/wiki/less-more-cat)
     * *To be continued...*
 
 ### TBA
@@ -42,7 +42,7 @@ N/A
 
 #### Git Real
 
-* [Instructor notes](https://github.com/adorableio/YWebCA/wiki/Git-Real)
+* [Instructor notes](https://github.com/ywebca/YWebCA/wiki/Git-Real)
 
 #### Git Real 2
 

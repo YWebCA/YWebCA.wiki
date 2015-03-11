@@ -5,9 +5,9 @@ This module is an ongoing project that we will be tackling in bits and pieces th
 ### Projects
 
 * Teach the Class Something
-* [Portfolio site](https://github.com/adorableio/YWebCA/wiki/portfolio)
-* [Career blog](https://github.com/adorableio/YWebCA/wiki/Career-Blog)
-* [Mock Interviews](https://github.com/adorableio/YWebCA/wiki/Mock-Interviews)
+* [Portfolio site](https://github.com/ywebca/YWebCA/wiki/portfolio)
+* [Career blog](https://github.com/ywebca/YWebCA/wiki/Career-Blog)
+* [Mock Interviews](https://github.com/ywebca/YWebCA/wiki/Mock-Interviews)
 * #HypeBrr talk
 
 ### Deliverables

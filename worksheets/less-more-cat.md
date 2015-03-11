@@ -1,6 +1,6 @@
 # `less`, `more`, and `cat`
 
-[Right-click and "Save link as..." to download this worksheet.](https://github.com/adorableio/YWebCA/wiki/worksheets/less-and-more.md)
+[Right-click and "Save link as..." to download this worksheet.](https://github.com/ywebca/YWebCA/wiki/worksheets/less-and-more.md)
 
 ## Prep
 

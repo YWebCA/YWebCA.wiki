@@ -2,7 +2,7 @@
 
 ## Cut the Cake
 
-![A rectangular sheet cake](https://github.com/adorableio/YWebCA/wiki/images/rectangle-cake.jpg)
+![A rectangular sheet cake](https://github.com/ywebca/YWebCA/wiki/images/rectangle-cake.jpg)
 
 Given a rectangular sheet cake of arbitrary size and dimension, and given that a rectangular piece has been removed from the cake (the piece is of an arbitrary size, position, and dimension), how can you cut the cake into two equal parts with one straight-line cut of a knife?
 
@@ -12,7 +12,7 @@ Try to find solutions of three different kinds: a geometric solution, a lateral-
 
 ## Un-Loop the Loop
 
-![Loop Challenge](https://github.com/adorableio/YWebCA/wiki/images/loop-challenge.jpg)
+![Loop Challenge](https://github.com/ywebca/YWebCA/wiki/images/loop-challenge.jpg)
 
 Open [JSFiddle.net]. In the JavaScript file box, start with the following snippet:
 
@@ -86,7 +86,7 @@ Construct an expression with basic logical operators (`&&`, `||`, and `!`) and t
 
 Go to [Logicly](http://logic.ly/demo/) and build your solution to the previous puzzle as a logic circuit. Remember, you can only use AND, OR, and NOT gates.
 
-![Exclusive Or template](https://github.com/adorableio/YWebCA/wiki/images/xor.png)
+![Exclusive Or template](https://github.com/ywebca/YWebCA/wiki/images/xor.png)
 
 <br />
 
@@ -94,19 +94,19 @@ Go to [Logicly](http://logic.ly/demo/) and build your solution to the previous p
 
 An integrated circuit is an abstraction that helps us build more complicated components. For example, if we want to use our exclusive-or operation as a piece of a bigger puzzle, we can abstract it into an integrated circuit:
 
-![XOR integration](https://github.com/adorableio/YWebCA/wiki/images/integrated-1.png)
+![XOR integration](https://github.com/ywebca/YWebCA/wiki/images/integrated-1.png)
 
-![XOR integration](https://github.com/adorableio/YWebCA/wiki/images/integrated-2.png)
+![XOR integration](https://github.com/ywebca/YWebCA/wiki/images/integrated-2.png)
 
-![XOR integration](https://github.com/adorableio/YWebCA/wiki/images/integrated-3.png)
+![XOR integration](https://github.com/ywebca/YWebCA/wiki/images/integrated-3.png)
 
 Actually, there already is an XOR gate. It looks like this:
 
-![XOR gate](https://github.com/adorableio/YWebCA/wiki/images/integrated-4.png)
+![XOR gate](https://github.com/ywebca/YWebCA/wiki/images/integrated-4.png)
 
 Test your exclusive-or circuit against an XOR gate in Logicly. Do they do the same thing? (Because they should!)
 
-![Comparison test](https://github.com/adorableio/YWebCA/wiki/images/integrated-5.png)
+![Comparison test](https://github.com/ywebca/YWebCA/wiki/images/integrated-5.png)
 
 <br />
 

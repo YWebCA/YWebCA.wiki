@@ -18,7 +18,7 @@ The basic operations are AND, OR, and NOT. (Remember these, because you will see
 
 <code>&not;</code> means NOT, so `NOT A` is <code>&not;A</code>.
 
-![Basic Logic Gates](https://github.com/adorableio/YWebCA/wiki/images/logic-gates.gif)
+![Basic Logic Gates](https://github.com/ywebca/YWebCA/wiki/images/logic-gates.gif)
 
 <table>
     <thead>
@@ -72,7 +72,7 @@ Believe it or not, these simple functions, strung together by thousands and thou
 
 ### Block Diagram
 
-![Computer System Block Diagram](https://github.com/adorableio/YWebCA/wiki/images/computer-system-diagram.jpg)
+![Computer System Block Diagram](https://github.com/ywebca/YWebCA/wiki/images/computer-system-diagram.jpg)
 
 Discuss.
 

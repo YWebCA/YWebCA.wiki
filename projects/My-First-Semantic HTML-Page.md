@@ -12,7 +12,7 @@ After this project, you will have some hands-on experience using the tags that s
 
 ## Instructions
 
-The materials for this project can be found in the [YWebCA Github repo, in the HTML folder](https://github.com/adorableio/YWebCA/tree/master/html). If you have git installed and know how to use it, go ahead and clone the repo. If you have no idea what that means, don't panic! Just go to that link and download the files individually. Right-click the file and choose `Save link as...`. If you haven't done so already, make a folder in your home directory for your YWebCA projects and a subfolder for this project. Please ask if you need help doing that.
+The materials for this project can be found in the [YWebCA Github repo, in the HTML folder](https://github.com/ywebca/YWebCA/tree/master/html). If you have git installed and know how to use it, go ahead and clone the repo. If you have no idea what that means, don't panic! Just go to that link and download the files individually. Right-click the file and choose `Save link as...`. If you haven't done so already, make a folder in your home directory for your YWebCA projects and a subfolder for this project. Please ask if you need help doing that.
 
 Now, *don't* open `semantic-solution.html`&mdash;that's the solution. Open `semantic.html` in Sublime Text 2.
 

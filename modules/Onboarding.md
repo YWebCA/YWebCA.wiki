@@ -2,10 +2,10 @@
 
 ## General Information
 
-* [Circle Process](https://github.com/adorableio/YWebCA/wiki/resources/CircleProcesses.pdf)
-* [Code of Conduct](https://github.com/adorableio/YWebCA/wiki/Code-of-Conduct)
-* [Class Goals](https://github.com/adorableio/YWebCA/wiki/Class-Goals)
-* [Lab Rules](https://github.com/adorableio/YWebCA/wiki/Lab-Information)
+* [Circle Process](https://github.com/ywebca/YWebCA/wiki/resources/CircleProcesses.pdf)
+* [Code of Conduct](https://github.com/ywebca/YWebCA/wiki/Code-of-Conduct)
+* [Class Goals](https://github.com/ywebca/YWebCA/wiki/Class-Goals)
+* [Lab Rules](https://github.com/ywebca/YWebCA/wiki/Lab-Information)
 
 ## Hardware
 
@@ -28,7 +28,7 @@ TODO
 
 ### GitHub for Mac
 
-*See [Getting Started with GitHub](https://github.com/adorableio/YWebCA/wiki/getting-started-with-github).*
+*See [Getting Started with GitHub](https://github.com/ywebca/YWebCA/wiki/getting-started-with-github).*
 
 ### [Sublime Text 2](http://www.sublimetext.com/2)
 
@@ -59,5 +59,5 @@ TODO
 
 ## Read
 * [Why Learning to Code is So Damn Hard](http://www.vikingcodeschool.com/posts/why-learning-to-code-is-so-damn-hard)
-* [Programming Languages are for People](https://github.com/adorableio/YWebCA/wiki/Programming-Languages-are-for-People)
-* [How the Internet Works](https://github.com/adorableio/YWebCA/wiki/How-The-Internet-Works)
+* [Programming Languages are for People](https://github.com/ywebca/YWebCA/wiki/Programming-Languages-are-for-People)
+* [How the Internet Works](https://github.com/ywebca/YWebCA/wiki/How-The-Internet-Works)
