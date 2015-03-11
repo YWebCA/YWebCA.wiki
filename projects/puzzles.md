@@ -56,24 +56,121 @@ How can you find your way out of the forest?
 
 <br />
 
-## Exclusive Or
+## Theoretical Hardware
 
-When we think of the `OR` operator, represented by `||`, we are speaking of an "inclusive-or." This is the truth table for inclusive-or:
+### Exclusive Or
 
-| A     | B     | A OR B |
-|:-----:|:-----:|:------:|
-| true  | true  | true   |
-| true  | false | true   |
-| false | true  | true   |
-| false | false | false  |
+When we think of the `OR` operator, represented by `||`, we are speaking of an "inclusive-or." This is the truth table for inclusive-or (remember that `0` is the same as `false` and `1` is the same as `true`):
+
+| A | B | A OR B |
+|:-:|:-:|:------:|
+| 0 | 0 | 0      |
+| 0 | 1 | 1      |
+| 1 | 0 | 1      |
+| 1 | 1 | 1      |
 
 "Exclusive-or" is an operation with the following truth table:
 
-| A     | B     | A XOR B |
-|:-----:|:-----:|:-------:|
-| true  | true  | false   |
-| true  | false | true    |
-| false | true  | true    |
-| false | false | false   |
+| A | B | A XOR B |
+|:-:|:-:|:-------:|
+| 0 | 0 | 0       |
+| 0 | 1 | 1       |
+| 1 | 0 | 1       |
+| 1 | 1 | 0       |
 
 Construct an expression with basic logical operators (`&&`, `||`, and `!`) and the inputs `A` and `B` that is equivalent to `A XOR B`.
+
+<br />
+
+### Introduction to Logic Gates
+
+Go to [Logicly](http://logic.ly/demo/) and build your solution to the previous puzzle as a logic circuit. Remember, you can only use AND, OR, and NOT gates.
+
+![Exclusive Or template](https://github.com/adorableio/YWebCA/wiki/images/xor.png)
+
+<br />
+
+### Integrated Circuits
+
+An integrated circuit is an abstraction that helps us build more complicated components. For example, if we want to use our exclusive-or operation as a piece of a bigger puzzle, we can abstract it into an integrated circuit:
+
+![XOR integration](https://github.com/adorableio/YWebCA/wiki/images/integrated-1.png)
+
+![XOR integration](https://github.com/adorableio/YWebCA/wiki/images/integrated-2.png)
+
+![XOR integration](https://github.com/adorableio/YWebCA/wiki/images/integrated-3.png)
+
+Actually, there already is an XOR gate. It looks like this:
+
+![XOR gate](https://github.com/adorableio/YWebCA/wiki/images/integrated-4.png)
+
+Test your exclusive-or circuit against an XOR gate in Logicly. Do they do the same thing? (Because they should!)
+
+![Comparison test](https://github.com/adorableio/YWebCA/wiki/images/integrated-5.png)
+
+<br />
+
+### 1-Bit Adder
+
+Did you know that doing long-hand addition in binary is exactly the same as doing long-hand addition in decimal? Observe:
+
+	   0 0 1 0 0 1 1 0          3 8
+	 + 1 0 0 1 0 1 0 0      + 1 4 8
+	-------------------    ---------
+	   1 0 1 1 1 0 1 0        1 8 6
+
+In both cases when an addition overflows the place being added, we "carry the one" to the next place. In the decimal addition 8 + 8 is 16, so we put down the 6 and carry the 1 to get 1 + 3 + 4 in the tens place. In the binary addition 1 + 1 is 10 (binary for 2), so we put down the 0 and carry the 1 to get 1 + 0 + 0 in the eights place.
+
+Thus, a truth table for adding two bits together is
+
+| A | B | A + B | Carry |
+|:-:|:-:|:-----:|:-----:|
+| 0 | 0 | 0     | 0     |
+| 0 | 1 | 1     | 0     |
+| 1 | 0 | 1     | 0     |
+| 1 | 1 | 0     | 1     |
+
+Notice that the `A + B` column is the same as `A XOR B`.
+
+Design a logic circuit (in Logicly, if you like) that takes two inputs, `A` and `B`, and has two outputs, `A + B` and a carry bit. You may use XOR gates in your solution.
+
+<br />
+
+### Playing with Truth Tables
+
+Fill out the following truth table:
+
+| A | B | C | A XOR B | D XOR C | A AND B | D AND C | E OR F |
+|   |   |   | (D)     |         | (E)     | (F)     |        |
+|:-:|:-:|:-:|:-------:|:-------:|:-------:|:-------:|:------:|
+| 0 | 0 | 0 |         |         |         |         |        |
+| 0 | 1 | 0 |         |         |         |         |        |
+| 1 | 0 | 0 |         |         |         |         |        |
+| 1 | 1 | 0 |         |         |         |         |        |
+| 0 | 0 | 1 |         |         |         |         |        |
+| 0 | 1 | 1 |         |         |         |         |        |
+| 1 | 0 | 1 |         |         |         |         |        |
+| 1 | 1 | 1 |         |         |         |         |        |
+
+<br />
+
+### 1-Bit Full Adder
+
+Use the truth tables from the previous puzzle to design a 1-bit adder that *accepts* a carry bit as an input. Here's the desired result:
+
+| A | B | Carry In | A + B + C | Carry Out |
+|:-:|:-:|:--------:|:---------:|:---------:|
+| 0 | 0 | 0        | 0         | 0         |
+| 0 | 1 | 0        | 1         | 0         |
+| 1 | 0 | 0        | 1         | 0         |
+| 1 | 1 | 0        | 0         | 1         |
+| 0 | 0 | 1        | 1         | 0         |
+| 0 | 1 | 1        | 0         | 1         |
+| 1 | 0 | 1        | 0         | 1         |
+| 1 | 1 | 1        | 1         | 1         |
+
+<br />
+
+### 2-Bit Full Adder
+
+Connect two of your 1-bit adders to create a 2-bit adder.
