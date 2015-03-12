@@ -8,7 +8,7 @@ This is our portal to everything there is to know about our class!
 
 St. Patrick's Day potluck on March 17th! Here's who's bringing what:
 
-| Persion  | Food                  |
+| Person   | Food                  |
 |----------|-----------------------|
 | Annalise | Thai green curry      |
 | Dawn     | Corned beef pot roast |
