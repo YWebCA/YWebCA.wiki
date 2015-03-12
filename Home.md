@@ -8,9 +8,11 @@ This is our portal to everything there is to know about our class!
 
 St. Patrick's Day potluck on March 17th! Here's who's bringing what:
 
-| Persion  | Food             |
-|----------|------------------|
-| Annalise | Thai green curry |
+| Persion  | Food                  |
+|----------|-----------------------|
+| Annalise | Thai green curry      |
+| Dawn     | Corned beef pot roast |
+| Yeng     | Eggrolls              |
 
 Because of the Robinson tragedy, class today is still required but excused absenses will be given to those who request one in advance.
 
@@ -49,7 +51,7 @@ None this week.
 
 Visitors:
 
-* Brian Samson - Ten Forward Consulting
+* Gage Trader
 
 Schedule:
 
@@ -57,7 +59,6 @@ Schedule:
 * 5:50 &ndash; mini break
 * 6:00
     * Standup
-    * Speaker
     * Pair work
 * 7:00 &ndash; break
 * 7:15 &ndash; Pair work
@@ -104,7 +105,7 @@ The Wi-Fi password is "6082571436".
     * I am filling out the instructor notes for [Fundamentals of Design](https://github.com/ywebca/YWebCA/wiki/CSS#fundamentals-of-design). Don't miss them if you're already past this point.
     * Coming soon: [Screencasts](https://github.com/ywebca/YWebCA/wiki/CSS#screencasts)
 
-#### Optional things include
+#### Extra Credit Things Include...
 
 1. Code School
     * JavaScript Roadtrip Parts 1, 2, and 3
@@ -124,7 +125,7 @@ The other day we identified a number of things that we could do to improve the c
 
 1. <del>Babysitters during class</del> &ndash; **DONE**
 2. <del>Access to a printer in the classroom</del> &ndash; **DONE**
-    * Making printer available over Google Print &ndash; **In progress**
+    * <del>Making printer available over Google Print</del> &ndash; **scrapped**
 3. More volunteers in class every day &ndash; **Incoming!**
 4. <del>Better Internet</del> &ndash; **DONE**
 5. Internet at home &ndash; **More hotspots on the way...**

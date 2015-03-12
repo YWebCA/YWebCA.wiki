@@ -461,10 +461,12 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
         <p><b>10</b></p>
         <p><i>Speaker: Peter Bartosch &ndash; Ogre Toast</i></p>
         <p><i>Workshop: Headshots with Katrina</i></p>
+        <p>Nate's first day. :)</p>
       </td>
       <td>
         <p><b>11</b></p>
         <p><i>Speaker: Brian Samson &ndash; <a href="http://tenforwardconsulting.com/">Ten Forward Consulting</a></i></p>
+        <p>Mic Funk</p>
       </td>
       <td>
         <p><b>12</b></p>
