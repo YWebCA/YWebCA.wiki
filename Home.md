@@ -51,6 +51,7 @@ None this week.
 
 Visitors:
 
+* Kristin Brock-Petroshius
 * Gage Trader
 
 Schedule:
@@ -61,7 +62,9 @@ Schedule:
     * Standup
     * Pair work
 * 7:00 &ndash; break
-* 7:15 &ndash; Pair work
+* 7:15
+    * Soft skills workshop
+    * Pair work
 * 8:00 &ndash; mini break
 * 8:10 &ndash; Pair work
 
