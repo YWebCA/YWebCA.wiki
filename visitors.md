@@ -142,9 +142,10 @@ She is the Founder and Executive Director of Nonprofit Tech— a nonprofit techn
 
 * Title: President
 * Company: Ten Forward Consulting
+* Slides: [Front End Best Practices](https://prezi.com/sepclbyw9hep/front-end-best-practices/?utm_campaign=share&utm_medium=copy)
 
 My job is to do to keep our clients and employees happy.  I wear a lot of hats and do everything from sales and marketing to project management and yes I even occasionally still write code. 
 
 Ten Forward works with our clients to create high quality web and mobile applications designed with an eye on user experience, code quality, and business goals.  We work with clients of all sizes, from bootstrapped startups to fortune 500s. 
 
-During the 5 minutes per week Brian isn't working, he loves spending time with his wife Mary Bridge and son Jacob.  He enjoys video games, biking, and weather over 70 degrees. 
+During the 5 minutes per week Brian isn't working, he loves spending time with his wife Mary Bridge and son Jacob.  He enjoys video games, biking, and weather over 70 degrees.
