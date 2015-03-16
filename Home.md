@@ -13,6 +13,8 @@ St. Patrick's Day potluck on March 17th! Here's who's bringing what:
 | Annalise | Thai green curry      |
 | Dawn     | Corned beef pot roast |
 | Yeng     | Eggrolls              |
+| Erica    | Carrot cake           |
+| Clayton  | Spinach dip           |
 
 Because of the Robinson tragedy, class today is still required but excused absenses will be given to those who request one in advance.
 
@@ -32,18 +34,17 @@ There are a couple cool things going on in the community that you might be inter
 
 ### What's Due?
 
-* Please take the [curriculum feedback form](https://docs.google.com/forms/d/1GAXugMngT7SvMfqnNqI72S8pJnIBXcCKceB1NJ4REdo/viewform?usp=send_form) as soon as possible so we can change our course course (pardon the pun) as necessary.
+* Check Trello. ;)
 
 #### Logic Puzzles
 
 ##### Last Week
 
-* [The Knight and the Knave](https://github.com/ywebca/YWebCA/wiki/puzzles#the-knight-and-the-knave) &ndash; This puzzle has been changed! Please re-read it.
-* [Exclusive Or](https://github.com/ywebca/YWebCA/wiki/puzzles#exclusive-or)
+None last week.
 
 ##### This Week
 
-None this week.
+None this week (Chapter 2 is gnarly enough).
 
 <br />
 
@@ -51,8 +52,7 @@ None this week.
 
 Visitors:
 
-* Kristin Brock-Petroshius
-* Gage Trader
+N/A
 
 Schedule:
 
@@ -62,9 +62,7 @@ Schedule:
     * Standup
     * Pair work
 * 7:00 &ndash; break
-* 7:15
-    * Soft skills workshop
-    * Pair work
+* 7:15 &ndash; Pair work
 * 8:00 &ndash; mini break
 * 8:10 &ndash; Pair work
 
@@ -83,14 +81,19 @@ The Wi-Fi password is "6082571436".
 2. Weekly Trello card
 3. Old logic problems (better late than never)
 4. Git
-    1. [Learn Git Branching](http://pcottle.github.io/learnGitBranching/)
-    2. Git Real
-    3. Mastering GitHub &ndash; Levels 1 and 2
-    4. Make a new repo on GitHub (under your personal account) and muck around in it.
+    1. Pick a way to learn:
+        1. [Learn Git Branching](http://pcottle.github.io/learnGitBranching/)
+        2. Code School:
+            2. Git Real
+            3. Mastering GitHub &ndash; Levels 1 and 2
+    2. Make a new repo on GitHub (under your personal account) and muck around in it.
 5. Read [Eloquent JavaScript](http://eloquentjavascript.net)
     1. Introduction
     2. Chapter 1
-6. [EloquentYWeb](https://github.com/YWebCA/EloquentYWeb) Chapter 1
+    3. Chapter 2
+6. [EloquentYWeb](https://github.com/YWebCA/EloquentYWeb)
+    1. Chapter 1
+    2. Chapter 2
 7. Check [the schedule](https://github.com/ywebca/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
 
 #### "Last Semester" things include
