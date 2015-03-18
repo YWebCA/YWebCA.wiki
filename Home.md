@@ -6,7 +6,7 @@ This is our portal to everything there is to know about our class!
 
 ## Announcements and Reminders
 
-Because of the Robinson tragedy, class today is still required but excused absenses will be given to those who request one in advance.
+23 and 24 March the Restorative Justice people will be using our classroom until 4:30pm. The classroom will not be available until they are out. The instructors will be on site as usual to direct anyone else who comes early.
 
 There are a couple cool things going on in the community that you might be interested to know:
 
@@ -25,16 +25,6 @@ There are a couple cool things going on in the community that you might be inter
 ### What's Due?
 
 * Check Trello. ;)
-
-#### Logic Puzzles
-
-##### Last Week
-
-None last week.
-
-##### This Week
-
-None this week (Chapter 2 is gnarly enough).
 
 <br />
 
