@@ -6,16 +6,6 @@ This is our portal to everything there is to know about our class!
 
 ## Announcements and Reminders
 
-St. Patrick's Day potluck on March 17th! Here's who's bringing what:
-
-| Person   | Food                  |
-|----------|-----------------------|
-| Annalise | Thai green curry      |
-| Dawn     | Corned beef pot roast |
-| Yeng     | Eggrolls              |
-| Erica    | Carrot cake           |
-| Clayton  | Spinach dip           |
-
 Because of the Robinson tragedy, class today is still required but excused absenses will be given to those who request one in advance.
 
 There are a couple cool things going on in the community that you might be interested to know:
@@ -30,7 +20,7 @@ There are a couple cool things going on in the community that you might be inter
 
 <br />
 
-## Week 16 (2&ndash;4 March 2015)
+## Week 18 (16&ndash;19 March 2015)
 
 ### What's Due?
 
