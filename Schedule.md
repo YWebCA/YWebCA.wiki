@@ -567,8 +567,8 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
         <p>N/A</p>
       </td>
       <td>
-        <b>9</b>
-        <p>N/A</p>
+        <p><b>9</b></p>
+        <p><i>Speaker: Madison College</i></p>
       </td>
     </tr>
     <tr>
@@ -587,6 +587,9 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       <td>
         <b>16</b>
         <p>N/A</p>
+      </td>
+      <td>
+        <i>Site Visit: Madison College</i>
       </td>
     </tr>
     <tr>
