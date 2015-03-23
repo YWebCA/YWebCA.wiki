@@ -20,7 +20,7 @@ There are a couple cool things going on in the community that you might be inter
 
 <br />
 
-## Week 18 (16&ndash;19 March 2015)
+## Week 19 (23&ndash;26 March 2015)
 
 ### What's Due?
 
@@ -56,17 +56,13 @@ The Wi-Fi password is "6082571436".
 
 ### Free Study Time To-do List
 
-1. Install the [EloquentYWeb Workbook](https://github.com/YWebCA/EloquentYWeb)
-2. Accept the GitHub invitation to the YWebCA organization
 2. Weekly Trello card
 3. Old logic problems (better late than never)
-4. Git
-    1. Pick a way to learn:
-        1. [Learn Git Branching](http://pcottle.github.io/learnGitBranching/)
-        2. Code School:
-            2. Git Real
-            3. Mastering GitHub &ndash; Levels 1 and 2
-    2. Make a new repo on GitHub (under your personal account) and muck around in it.
+4. Learn Git (pick one, the other is extra credit)
+    1. [Learn Git Branching](http://pcottle.github.io/learnGitBranching/)
+    2. Code School:
+        2. Git Real
+        3. Mastering GitHub &ndash; Levels 1 and 2
 5. Read [Eloquent JavaScript](http://eloquentjavascript.net)
     1. Introduction
     2. Chapter 1

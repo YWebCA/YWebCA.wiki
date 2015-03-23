@@ -204,7 +204,7 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
     <tr>
       <td>
         <p><b>5</b></p>
-        <p><del>TCS: Ambrea</del></p>
+        <p>N/A</p>
       </td>
       <td>
         <p><b>6</b></p>
@@ -493,6 +493,7 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       <td>
         <p><b>19</b></p>
         <p><i>Workshop: Project Management with Tiffany Kim</i></p>
+        <p>Mic Funk</p>
       </td>
     </tr>
     <tr>
@@ -506,7 +507,7 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       </td>
       <td>
         <b>25</b>
-        <p>N/A</p>
+        <p>TCS: Ambrea</p>
       </td>
       <td>
         <b>26</b>
