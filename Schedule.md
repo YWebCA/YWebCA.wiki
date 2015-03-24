@@ -451,7 +451,7 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
     <tr>
       <td>
         <p><b>9</b></p>
-        <p>TCS: N/A</p>
+        <p>N/A</p>
         <p>
           Ryland Herrick<br />
           Nathan Stier
@@ -483,11 +483,11 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
         <p>Gage Trader</p>
       </td>
       <td>
-        <b>17</b>
+        <p><b>17</b></p>
         <p>N/A</p>
       </td>
       <td>
-        <b>18</b>
+        <p><b>18</b></p>
         <p>TCS: N/A</p>
       </td>
       <td>
@@ -498,12 +498,12 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
     </tr>
     <tr>
       <td>
-        <b>23</b>
-        <p>TCS: N/A</p>
+        <p><b>23</b></p>
+        <p>N/A</p>
       </td>
       <td>
-        <b>24</b>
-        <p>N/A</p>
+        <p><b>24</b></p>
+        <p>Ryland Herrick</p>
       </td>
       <td>
         <b>25</b>
