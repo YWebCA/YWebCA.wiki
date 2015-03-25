@@ -506,8 +506,9 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
         <p>Ryland Herrick</p>
       </td>
       <td>
-        <b>25</b>
-        <p>TCS: Ambrea</p>
+        <p><b>25</b></p>
+        <p>Workshop: Project Management Round 2</p>
+        <p><del>TCS: Ambrea</del></p>
       </td>
       <td>
         <b>26</b>
