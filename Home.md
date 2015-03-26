@@ -22,17 +22,12 @@ There are a couple cool things going on in the community that you might be inter
 
 ## Week 19 (23&ndash;26 March 2015)
 
-### What's Due?
-
-* Check Trello. ;)
-
-<br />
-
 ### Today's Content
 
 Visitors:
 
-N/A
+* Chris Coyier &ndash; CSS-Tricks, CodePen
+* Gage Trader
 
 Schedule:
 
@@ -40,6 +35,7 @@ Schedule:
 * 5:50 &ndash; mini break
 * 6:00
     * Standup
+    * Speaker
     * Pair work
 * 7:00 &ndash; break
 * 7:15 &ndash; Pair work

@@ -507,12 +507,12 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       </td>
       <td>
         <p><b>25</b></p>
-        <p>Workshop: Project Management Round 2</p>
         <p><del>TCS: Ambrea</del></p>
       </td>
       <td>
-        <b>26</b>
+        <p><b>26</b></p>
         <p><i>Speaker: Chris Coyier &ndash; <a href="https://css-tricks.com/">CSS-Tricks</a></i></p>
+        <p>Gage Trader</p>
       </td>
     </tr>
     <tr>
@@ -665,7 +665,7 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
     <tr>
       <td>
         <b>11</b>
-        <p>TCS: Katrina</p>
+        <p>TCS: NA</p>
       </td>
       <td>
         <b>12</b>
@@ -677,6 +677,42 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       </td>
       <td>
         <b>14</b>
+        <p>N/A</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>18</b>
+        <p>TCS: NA</p>
+      </td>
+      <td>
+        <b>19</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>20</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>21</b>
+        <p>N/A</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>25</b>
+        <p>TCS: NA</p>
+      </td>
+      <td>
+        <b>26</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>27</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <b>28</b>
         <p>N/A</p>
       </td>
     </tr>
