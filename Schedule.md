@@ -512,7 +512,11 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       <td>
         <p><b>26</b></p>
         <p><i>Speaker: Chris Coyier &ndash; <a href="https://css-tricks.com/">CSS-Tricks</a></i></p>
-        <p>Gage Trader</p>
+        <p>
+          Gage Trader<br>
+          Jen Remsik<br>
+          Jim Remsik
+        </p>
       </td>
     </tr>
     <tr>
@@ -521,8 +525,8 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
         <p>TCS: Dawn</p>
       </td>
       <td>
-        <b>31</b>
-        <p>N/A</p>
+        <p><b>31</b></p>
+        <p>Ryland Herrick</p>
       </td>
       <td></td>
       <td></td>
@@ -547,7 +551,7 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       <td></td>
       <td>
         <b>1</b>
-        <p>TCS: Annalise</p>
+        <p>TCS: N/A</p>
       </td>
       <td>
         <b>2</b>
@@ -564,8 +568,8 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
         <p>N/A</p>
       </td>
       <td>
-        <b>8</b>
-        <p>N/A</p>
+        <p><b>8</b></p>
+        <p><i>Speaker: Erik Pederson &ndash; Herzing University</i></p>
       </td>
       <td>
         <p><b>9</b></p>
@@ -583,7 +587,7 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       </td>
       <td>
         <b>15</b>
-        <p>N/A</p>
+        <p>TCS: Annalise</p>
       </td>
       <td>
         <b>16</b>
