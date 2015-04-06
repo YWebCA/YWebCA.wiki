@@ -20,14 +20,13 @@ There are a couple cool things going on in the community that you might be inter
 
 <br />
 
-## Week 19 (23&ndash;26 March 2015)
+## Week 21 (6&ndash;9 April 2015)
 
 ### Today's Content
 
 Visitors:
 
-* Chris Coyier &ndash; CSS-Tricks, CodePen
-* Gage Trader
+N/A
 
 Schedule:
 
@@ -35,7 +34,7 @@ Schedule:
 * 5:50 &ndash; mini break
 * 6:00
     * Standup
-    * Speaker
+    * Chapter 2 pull request
     * Pair work
 * 7:00 &ndash; break
 * 7:15 &ndash; Pair work
@@ -63,9 +62,11 @@ The Wi-Fi password is "6082571436".
     1. Introduction
     2. Chapter 1
     3. Chapter 2
+    4. Chapter 3
 6. [EloquentYWeb](https://github.com/YWebCA/EloquentYWeb)
     1. Chapter 1
     2. Chapter 2
+    3. Chapter 3
 7. Check [the schedule](https://github.com/ywebca/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
 
 #### "Last Semester" things include
