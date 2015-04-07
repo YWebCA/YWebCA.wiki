@@ -550,21 +550,21 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       <td></td>
       <td></td>
       <td>
-        <b>1</b>
-        <p>TCS: N/A</p>
+        <p><b>1</b></p>
+        <p>N/A</p>
       </td>
       <td>
-        <b>2</b>
-        <p>N/A</p>
+        <p><b>2</b></p>
+        <p>Gage Trader</p>
       </td>
     </tr>
     <tr>
       <td>
-        <b>6</b>
-        <p>TCS: Clayton</p>
+        <p><b>6</b></p>
+        <p>Chris Coyier</p>
       </td>
       <td>
-        <b>7</b>
+        <p><b>7</b></p>
         <p>N/A</p>
       </td>
       <td>
@@ -587,7 +587,7 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       </td>
       <td>
         <b>15</b>
-        <p>TCS: Annalise</p>
+        <p>N/A</p>
       </td>
       <td>
         <b>16</b>
@@ -600,7 +600,7 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
     <tr>
       <td>
         <b>20</b>
-        <p>TCS: N/A</p>
+        <p>TCS: Annalise</p>
       </td>
       <td>
         <b>21</b>
@@ -608,7 +608,7 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       </td>
       <td>
         <b>22</b>
-        <p>N/A</p>
+        <p>TCS: Clayton</p>
       </td>
       <td>
         <b>23</b>
