@@ -26,7 +26,7 @@ There are a couple cool things going on in the community that you might be inter
 
 Visitors:
 
-N/A
+* Erik Pederson &ndash; Herzing University
 
 Schedule:
 
@@ -34,7 +34,6 @@ Schedule:
 * 5:50 &ndash; mini break
 * 6:00
     * Standup
-    * Chapter 2 pull request
     * Pair work
 * 7:00 &ndash; break
 * 7:15 &ndash; Pair work

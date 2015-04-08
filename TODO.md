@@ -102,3 +102,10 @@ Worksheets:
     1. npm install
     2. Install CLI for Bower & Grunt
     3. bower install (grab JQuery and Jasmine and Bootstrap and Font Awesome)
+
+
+Deploying all the portfolios
+* Octopress
+* surge.sh
+* Github Pages
+* Tumblr skinning?

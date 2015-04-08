@@ -573,7 +573,7 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       </td>
       <td>
         <p><b>9</b></p>
-        <p><i>Speaker: Madison College</i></p>
+        <p><i>Speaker: Eric Knapp and Ken McCullough &ndash; Madison College</i></p>
       </td>
     </tr>
     <tr>
