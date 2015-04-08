@@ -570,6 +570,7 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       <td>
         <p><b>8</b></p>
         <p><i>Speaker: Erik Pederson &ndash; Herzing University</i></p>
+        <p>Gage Trader</p>
       </td>
       <td>
         <p><b>9</b></p>

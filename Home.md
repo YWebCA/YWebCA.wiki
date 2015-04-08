@@ -27,6 +27,7 @@ There are a couple cool things going on in the community that you might be inter
 Visitors:
 
 * Erik Pederson &ndash; Herzing University
+* Gage Trader
 
 Schedule:
 
