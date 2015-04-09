@@ -575,6 +575,7 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       <td>
         <p><b>9</b></p>
         <p><i>Speaker: Eric Knapp and Ken McCullough &ndash; Madison College</i></p>
+        <p>Nathan Culwell-Kanarek</p>
       </td>
     </tr>
     <tr>
@@ -592,7 +593,7 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       </td>
       <td>
         <b>16</b>
-        <p>N/A</p>
+        <p><i>Speaker: Nathan Culwell-Kanarek on databases</i></p>
       </td>
       <td>
         <i>Site Visit: Madison College</i>

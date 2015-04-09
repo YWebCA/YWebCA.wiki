@@ -26,8 +26,9 @@ There are a couple cool things going on in the community that you might be inter
 
 Visitors:
 
-* Erik Pederson &ndash; Herzing University
-* Gage Trader
+* Eric Knapp &ndash; Madison College
+* Ken McCullough &ndash; Madison College
+* Nathan Culwell-Kanarek
 
 Schedule:
 
