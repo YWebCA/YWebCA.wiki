@@ -575,7 +575,11 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       <td>
         <p><b>9</b></p>
         <p><i>Speaker: Eric Knapp and Ken McCullough &ndash; Madison College</i></p>
-        <p>Nathan Culwell-Kanarek</p>
+        <p>
+          Nathan Culwell-Kanarek<br>
+          Zachery Moneypenny<br>
+          Chris Coyer
+        </p>
       </td>
     </tr>
     <tr>
