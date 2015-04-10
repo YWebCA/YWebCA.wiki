@@ -578,7 +578,7 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
         <p>
           Nathan Culwell-Kanarek<br>
           Zachery Moneypenny<br>
-          Chris Coyer
+          Chris Coyier
         </p>
       </td>
     </tr>
