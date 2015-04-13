@@ -149,3 +149,20 @@ My job is to do to keep our clients and employees happy.  I wear a lot of hats a
 Ten Forward works with our clients to create high quality web and mobile applications designed with an eye on user experience, code quality, and business goals.  We work with clients of all sizes, from bootstrapped startups to fortune 500s. 
 
 During the 5 minutes per week Brian isn't working, he loves spending time with his wife Mary Bridge and son Jacob.  He enjoys video games, biking, and weather over 70 degrees.
+
+-----
+
+## Bret Buchanan
+
+![Bret Buchanan](https://github.com/ywebca/YWebCA/wiki/images/buchanan.jpg)
+
+* Title: Software Development Engineer in Test
+* Company: Sonic Foundry
+
+My title is Software Development Engineer in Test at Sonic Foundry, which is a title coined by Microsoft to describe a hybrid of software development and testing. I'm a software developer who tests, or a tester who writes software.
+ 
+My job really is delving deep into our product--Mediasite--and figuring out various ways it could and does fail. I write unit tests, automated white box tests, and meet with  engineers to discuss product design, and how to make our product test better. I also write software for internal use to help other QA members test or to do other automated tasks.
+
+Sonic Foundry is best known for its product Acid Soundforge in the 90s and early 2000s, but today we focus entirely on a product called Mediasite. Mediasite is a enterprise video platform - we capture video and provide various methods of consuming it. You can think of it as kind of a private Youtube that universities and businesses can house their own video content and share it themselves.
+
+As far as a bit of flair - I'm a former academic that's turned to computers. I studied ethics - and primarily how we make ethical decisions from both a philosophical and a psychological perspective. I also make my own beer, and I'm starting to do woodworking as a way to escape from computers after work. :)
