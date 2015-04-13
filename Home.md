@@ -20,7 +20,7 @@ There are a couple cool things going on in the community that you might be inter
 
 <br />
 
-## Week 21 (6&ndash;9 April 2015)
+## Week 22 (13&ndash;16 April 2015)
 
 ### Today's Content
 
