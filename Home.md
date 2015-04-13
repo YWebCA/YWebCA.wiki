@@ -26,11 +26,7 @@ There are a couple cool things going on in the community that you might be inter
 
 Visitors:
 
-* Eric Knapp &ndash; Madison College
-* Ken McCullough &ndash; Madison College
-* Nathan Culwell-Kanarek
-* Zachery Moneypenny
-* Chris Coyier
+* Bret Buchanan &ndash; Sonic Foundry
 
 Schedule:
 

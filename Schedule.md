@@ -584,7 +584,8 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
     </tr>
     <tr>
       <td>
-        <b>13</b>
+        <p><b>13</b></p>
+        <p>Bret Buchanan &ndash; Sonic Foundry</p>
         <p>TCS: N/A</p>
       </td>
       <td>
