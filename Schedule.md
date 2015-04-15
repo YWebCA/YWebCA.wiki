@@ -593,14 +593,14 @@ TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-t
       </td>
       <td>
         <b>15</b>
-        <p>N/A</p>
-      </td>
-      <td>
-        <b>16</b>
         <p><i>Speaker: Nathan Culwell-Kanarek on databases</i></p>
       </td>
       <td>
-        <i>Site Visit: Madison College</i>
+        <b>16</b>
+        <p>N/A</p>
+      </td>
+      <td>
+        <i><del>Site Visit: Madison College</del></i>
       </td>
     </tr>
     <tr>
