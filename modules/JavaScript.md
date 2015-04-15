@@ -13,6 +13,8 @@
 
 #### Try JQuery
 
+* [Level 5 instructor notes](try-jquery)
+
 #### JQuery Return Flight
 
 -----
