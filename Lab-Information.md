@@ -1,6 +1,6 @@
 ## Class Rules
 
-* Follow the [Code of Conduct](https://github.com/ywebca/YWebCA/wiki/Code-of-Conduct).
+* Follow the [Code of Conduct](Code-of-Conduct).
 * Sorry, flow, but break time is mandatory. Between breaks, please do get up and move for a few minutes every hour.
 * Don't come to class sick. Stay home and remote in if you can.
 

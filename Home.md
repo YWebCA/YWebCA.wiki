@@ -67,22 +67,22 @@ The Wi-Fi password is "6082571436".
     1. Chapter 1
     2. Chapter 2
     3. Chapter 3
-7. Check [the schedule](https://github.com/ywebca/YWebCA/wiki/Schedule). Is your "Teach the Class Something" day coming up?
+7. Check [the schedule](Schedule). Is your "Teach the Class Something" day coming up?
 
 #### "Last Semester" things include
 
 1. Command-line mastery
-    1. Worksheets! Most of them are posted in the [Tech Bridge Module](https://github.com/ywebca/YWebCA/wiki/Bridge).
-        1. [Package Control](https://github.com/ywebca/YWebCA/wiki/sublime-text-2-package-control)
-        2. [Markdown](https://github.com/ywebca/YWebCA/wiki/markdown)
-        3. [`pushd` and `popd`](https://github.com/ywebca/YWebCA/wiki/pushd-popd)
-        4. [`touch`](https://github.com/ywebca/YWebCA/wiki/touch)
-        5. [`cp`](https://github.com/ywebca/YWebCA/wiki/cp)
-        6. [`mv`](https://github.com/ywebca/YWebCA/wiki/mv)
+    1. Worksheets! Most of them are posted in the [Tech Bridge Module](Bridge).
+        1. [Package Control](sublime-text-2-package-control)
+        2. [Markdown](markdown)
+        3. [`pushd` and `popd`](pushd-popd)
+        4. [`touch`](touch)
+        5. [`cp`](cp)
+        6. [`mv`](mv)
     2. [Command Line Crash Course](http://cli.learncodethehardway.org/book/) up through `mv`.
-2. [CSS Module](https://github.com/ywebca/YWebCA/wiki/CSS):
-    * I am filling out the instructor notes for [Fundamentals of Design](https://github.com/ywebca/YWebCA/wiki/CSS#fundamentals-of-design). Don't miss them if you're already past this point.
-    * Coming soon: [Screencasts](https://github.com/ywebca/YWebCA/wiki/CSS#screencasts)
+2. [CSS Module](CSS):
+    * I am filling out the instructor notes for [Fundamentals of Design](CSS#fundamentals-of-design). Don't miss them if you're already past this point.
+    * Coming soon: [Screencasts](CSS#screencasts)
 
 #### Extra Credit Things Include...
 
@@ -123,28 +123,28 @@ We will let you know here and in class as we work to incorporate this wishlist i
 
 ### General Information and Policies
 
-* [About the Class](https://github.com/ywebca/YWebCA/wiki/About-the-Class)
-* [Code of Conduct](https://github.com/ywebca/YWebCA/wiki/Code-of-Conduct)
-* [Class Goals](https://github.com/ywebca/YWebCA/wiki/Class-Goals)
-* [Lab Information](https://github.com/ywebca/YWebCA/wiki/Lab-Information) and "rules"
-* [Extreme Weather Policy](https://github.com/ywebca/YWebCA/wiki/Weather-Policy)
-* [Team list and contact information](https://github.com/ywebca/YWebCA/wiki/Roster)
+* [About the Class](About-the-Class)
+* [Code of Conduct](Code-of-Conduct)
+* [Class Goals](Class-Goals)
+* [Lab Information](Lab-Information) and "rules"
+* [Extreme Weather Policy](Weather-Policy)
+* [Team list and contact information](Roster)
 
 ### Re: Visitors
 
-* [Guide for Speakers, Mentors, and Volunteers](https://github.com/ywebca/YWebCA/wiki/Industry-Outreach-Guide)
-* [Industry Visitors' Biographical Information](https://github.com/ywebca/YWebCA/wiki/visitors)
-* [Mentorship List](https://github.com/ywebca/YWebCA/wiki/mentor-list)
+* [Guide for Speakers, Mentors, and Volunteers](Industry-Outreach-Guide)
+* [Industry Visitors' Biographical Information](visitors)
+* [Mentorship List](mentor-list)
 
 ### State of the Class & Mechanics
 
-* [Schedule](https://github.com/ywebca/YWebCA/wiki/Schedule)
-* [Demo Day Guidelines](https://github.com/ywebca/YWebCA/wiki/Demo-Day)
-* [Virtual classroom and self-study tools](https://github.com/ywebca/YWebCA/wiki/Tools) - This will be absorbed into the curriculum proper
-* [STAR WARR](https://github.com/ywebca/YWebCA/wiki/star-warr)
+* [Schedule](Schedule)
+* [Demo Day Guidelines](Demo-Day)
+* [Virtual classroom and self-study tools](Tools) - This will be absorbed into the curriculum proper
+* [STAR WARR](star-warr)
 
 ### Miscellaneous
 
-* [Instructor Corner](https://github.com/ywebca/YWebCA/wiki/Instructor-Corner)
-* [External Opportunities](https://github.com/ywebca/YWebCA/wiki/External-Opportunities)
-* [Just for Fun](https://github.com/ywebca/YWebCA/wiki/just-for-fun)
+* [Instructor Corner](Instructor-Corner)
+* [External Opportunities](External-Opportunities)
+* [Just for Fun](just-for-fun)

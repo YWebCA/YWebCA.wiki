@@ -1,6 +1,6 @@
 # Worksheet: `touch`
 
-[Right-click and "Save link as..." to download this worksheet.](https://github.com/ywebca/YWebCA/wiki/worksheets/touch.md)
+[Right-click and "Save link as..." to download this worksheet.](worksheets/touch.md)
 
 More command line!
 

@@ -2,15 +2,15 @@
 
 ###### Table of Contents
 
-* Level 1: Overview & Updates&emsp;&bull;&emsp;[video 1.1](http://frontend.codeschool.com/levels/1/challenges/1)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Formations#11)
+* Level 1: Overview & Updates&emsp;&bull;&emsp;[video 1.1](http://frontend.codeschool.com/levels/1/challenges/1)&emsp;&bull;&emsp;[notes](Front-End-Formations#11)
 * Level 2: HTML5 Elements
-    * 2.1 &ndash; Part 1&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/2/challenges/1)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Formations#21)
+    * 2.1 &ndash; Part 1&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/2/challenges/1)&emsp;&bull;&emsp;[notes](Front-End-Formations#21)
     * 2.7 &ndash; Part 2&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/2/challenges/7)
-* Level 3: HTML5 Forms&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/3/challenges/1)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Formations#31)
+* Level 3: HTML5 Forms&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/3/challenges/1)&emsp;&bull;&emsp;[notes](Front-End-Formations#31)
 * Level 4: CSS3 Styles
     * 4.1 &ndash; Part 1&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/4/challenges/1)
-    * 4.11 &ndash; Part 2&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/4/challenges/11)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Formations#411)
-* Level 5: Fonts & Interactions&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/5/challenges/1)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Formations#51)
+    * 4.11 &ndash; Part 2&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/4/challenges/11)&emsp;&bull;&emsp;[notes](Front-End-Formations#411)
+* Level 5: Fonts & Interactions&emsp;&bull;&emsp;[video](http://frontend.codeschool.com/levels/5/challenges/1)&emsp;&bull;&emsp;[notes](Front-End-Formations#51)
 
 <br />
 
@@ -138,7 +138,7 @@ and an element can have more than one class at once, like this:
 
 In older versions of HTML and CSS, this was primarily so you could easily select all the elements of a particular class to style them with CSS. Nowadays, people like to use descriptive, semantic class names to label elements, even if they aren't going to select them for any special CSS styling.
 
-*For more information see the [instructor notes for Front-End Foundations Level 3.1](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#ids-and-classes).*
+*For more information see the [instructor notes for Front-End Foundations Level 3.1](Front-End-Foundations#ids-and-classes).*
 
 <br />
 
@@ -222,7 +222,7 @@ And [a great thread on StackOverflow about whether or not HTML is a context-free
 
 ##### RGB
 
-You should remember how hexadecimal colors work from [Front-End Foundations](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#23---hexadecimal-color). `rgb()` is much the same, except that the components for red, green, and blue channels are specified in *decimal* rather than hexadecimal. Because 0xff equals 255 in the decimal system, white would be
+You should remember how hexadecimal colors work from [Front-End Foundations](Front-End-Foundations#23---hexadecimal-color). `rgb()` is much the same, except that the components for red, green, and blue channels are specified in *decimal* rather than hexadecimal. Because 0xff equals 255 in the decimal system, white would be
 
     rgb(255,255,255)
 
@@ -329,11 +329,11 @@ Absolute positioning gets the `bg` `div` out of the way of any children that may
 
 *This* is an **ellipse**:
 
-![Ellipse](https://github.com/ywebca/YWebCA/wiki/images/ellipse.png)
+![Ellipse](images/ellipse.png)
 
 *This* is an **ellipsis**:
 
-![Ellipsis](https://github.com/ywebca/YWebCA/wiki/images/ellipsis.jpg)
+![Ellipsis](images/ellipsis.jpg)
 
 Please note that the plural forms: *ellipses*, while spelled the same, are pronounced differently.
 

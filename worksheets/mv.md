@@ -1,6 +1,6 @@
 # Worksheet: `mv`
 
-[Right-click and "Save link as..." to download this worksheet.](https://github.com/ywebca/YWebCA/wiki/worksheets/mv.md)
+[Right-click and "Save link as..." to download this worksheet.](worksheets/mv.md)
 
 The `mv` command, while called "move," actually does two things.
 

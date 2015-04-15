@@ -2,14 +2,14 @@
 
 ###### Table of Contents
 
-* Level 1: Frost-Proof Fundamentals&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/1)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/CSS-Cross-Country#level-1-frost-proof-fundamentals)
-* Level 2: Clear Carving&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/2)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/CSS-Cross-Country#level-2-clear-carving)
-* Level 3: Box Bindings&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/3)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/CSS-Cross-Country#level-3-box-bindings)
-* Level 4: Grooming Your Code&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/4)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/CSS-Cross-Country#level-4-grooming-your-code)
-* Level 5: CSS Safety&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/5)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/CSS-Cross-Country#level-5-css-safety)
-* Level 6: Image Issues&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/6)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/CSS-Cross-Country#level-6-image-issues)
-* Level 7: Sprightly Slaloms&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/7)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/CSS-Cross-Country#level-7-sprightly-slaloms)
-* Level 8: Pseudo Sitzmark&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/8)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/CSS-Cross-Country#level-8-pseudo-sitzmark)
+* Level 1: Frost-Proof Fundamentals&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/1)&emsp;&bull;&emsp;[notes](CSS-Cross-Country#level-1-frost-proof-fundamentals)
+* Level 2: Clear Carving&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/2)&emsp;&bull;&emsp;[notes](CSS-Cross-Country#level-2-clear-carving)
+* Level 3: Box Bindings&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/3)&emsp;&bull;&emsp;[notes](CSS-Cross-Country#level-3-box-bindings)
+* Level 4: Grooming Your Code&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/4)&emsp;&bull;&emsp;[notes](CSS-Cross-Country#level-4-grooming-your-code)
+* Level 5: CSS Safety&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/5)&emsp;&bull;&emsp;[notes](CSS-Cross-Country#level-5-css-safety)
+* Level 6: Image Issues&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/6)&emsp;&bull;&emsp;[notes](CSS-Cross-Country#level-6-image-issues)
+* Level 7: Sprightly Slaloms&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/7)&emsp;&bull;&emsp;[notes](CSS-Cross-Country#level-7-sprightly-slaloms)
+* Level 8: Pseudo Sitzmark&emsp;&bull;&emsp;[video](http://cssxcountry.codeschool.com/levels/8)&emsp;&bull;&emsp;[notes](CSS-Cross-Country#level-8-pseudo-sitzmark)
 * Wrapup&emsp;&bull;&emsp;[video](https://www.codeschool.com/account/courses/css-cross-country)
 
 <br/>
@@ -44,9 +44,9 @@ If you accidentally introduce bugs or break your code in a refactor, you might h
 
 ### Compound Selectors
 
-Remember this from our [discussion of ID and class selectors](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#ids-and-classes)?
+Remember this from our [discussion of ID and class selectors](Front-End-Foundations#ids-and-classes)?
 
-![Compound Selectors Example](https://github.com/ywebca/YWebCA/wiki/images/compound-selectors1.jpg)
+![Compound Selectors Example](images/compound-selectors1.jpg)
 
     .apples     { ... }    /* red, yellow, and magenta */
     e           { ... }    /* green and yellow         */
@@ -56,7 +56,7 @@ Remember this from our [discussion of ID and class selectors](https://github.com
 
 These sorts of selectors have a name: **compound selectors**. The above example illustrates how you can select subsets of all elements with a class by targeting their element type. Another use of compound selectors is to select elements that have more than one class.
 
-![Compound Selectors Example](https://github.com/ywebca/YWebCA/wiki/images/compound-selectors2.jpg)
+![Compound Selectors Example](images/compound-selectors2.jpg)
 
     .apples { ... }            /* magenta and blue */
     .oranges { ... }           /* cyan and blue    */
@@ -236,7 +236,7 @@ There are thousands of CMSes out there, written in any language you can imagine.
 
 ### Text Replacement
 
-Okay, so I am not a fan of `text-indent` as a solution for this problem. First of all, the text still affects the size of the container. Second, this sort of thing is technically against Google's recommendations and could be subject to blacklisting. I mentioned this fix in [Front-End Foundations 4.1](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#41---content-images):
+Okay, so I am not a fan of `text-indent` as a solution for this problem. First of all, the text still affects the size of the container. Second, this sort of thing is technically against Google's recommendations and could be subject to blacklisting. I mentioned this fix in [Front-End Foundations 4.1](Front-End-Foundations#41---content-images):
 
 #### HTML
     <header>
@@ -258,7 +258,7 @@ Your mileage may vary.
 
 Sprites are a bit new to web design, but did you know that they're one of the oldest methods of animating computer graphics?
 
-![Sonic the Hedgehog Sprite Sheet](https://github.com/ywebca/YWebCA/wiki/images/sprites.png)
+![Sonic the Hedgehog Sprite Sheet](images/sprites.png)
 
 All of the possible poses for a character or objects in a room are arranged on sheets like this, such that animation is as easy as running a string of coordinates with delays for each frame change. 2D computer animation functions on the exact same principles as hand-drawn animation. Change the image quickly enough and it seems to move.
 

@@ -5,21 +5,21 @@
 * Level 1: HTML
     * [video 1.1 HTML Tags](http://campus.codeschool.com/courses/front-end-foundations/level/1/section/1/video/1)
     * [video 1.8 HTML Links](http://campus.codeschool.com/courses/front-end-foundations/level/1/section/2/video/1)
-    * [notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#level-1---html)
+    * [notes](Front-End-Foundations#level-1---html)
 * Level 2: CSS
-    * 2.1 CSS Selectors&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/1/video/1)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#21---css-selectors)
-    * 2.3 Hexadecimal Color&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/2/video/1)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#23---hexadecimal-color)
-    * 2.7 The Box Model&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/3/video/1)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#27---the-box-model)
+    * 2.1 CSS Selectors&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/1/video/1)&emsp;&bull;&emsp;[notes](Front-End-Foundations#21---css-selectors)
+    * 2.3 Hexadecimal Color&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/2/video/1)&emsp;&bull;&emsp;[notes](Front-End-Foundations#23---hexadecimal-color)
+    * 2.7 The Box Model&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/2/section/3/video/1)&emsp;&bull;&emsp;[notes](Front-End-Foundations#27---the-box-model)
 * Level 3: Classes and Layout
-    * 3.1 CSS Selectors&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/1/video/1)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#31---css-selectors)
-    * 3.5 divs and Layout&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/2/video/1)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#35---divs-and-layout)
+    * 3.1 CSS Selectors&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/1/video/1)&emsp;&bull;&emsp;[notes](Front-End-Foundations#31---css-selectors)
+    * 3.5 divs and Layout&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/3/section/2/video/1)&emsp;&bull;&emsp;[notes](Front-End-Foundations#35---divs-and-layout)
 * Level 4: Images
-    * 4.1 Content Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/1/video/1)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#41---content-images)
+    * 4.1 Content Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/1/video/1)&emsp;&bull;&emsp;[notes](Front-End-Foundations#41---content-images)
     * 4.10 Background Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/2/video/1)
-    * 4.15 Floating Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/3/video/1)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#415---floating-images)
+    * 4.15 Floating Images&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/4/section/3/video/1)&emsp;&bull;&emsp;[notes](Front-End-Foundations#415---floating-images)
 * Level 5: Fonts and Forms
-    * 5.1 Adjusting Font Styles&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/5/section/1/video/1)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#51---adjusting-font-styles)
-    * 5.8 Creating Web Forms&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/5/section/2/video/1)&emsp;&bull;&emsp;[notes](https://github.com/ywebca/YWebCA/wiki/Front-End-Foundations#58---creating-web-forms)
+    * 5.1 Adjusting Font Styles&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/5/section/1/video/1)&emsp;&bull;&emsp;[notes](Front-End-Foundations#51---adjusting-font-styles)
+    * 5.8 Creating Web Forms&emsp;&bull;&emsp;[video](http://campus.codeschool.com/courses/front-end-foundations/level/5/section/2/video/1)&emsp;&bull;&emsp;[notes](Front-End-Foundations#58---creating-web-forms)
 
 <br />
 
@@ -52,7 +52,7 @@ This is called "boilerplate."
 
 ### The Anatomy of an Element Tag
 
-![Element Tag Diagram](https://github.com/ywebca/YWebCA/wiki/images/tag-diagram.jpg)
+![Element Tag Diagram](images/tag-diagram.jpg)
 
 <br />
 
@@ -70,9 +70,9 @@ from somewhere else in `index.html`. The relative path from a different page is
 
     <a href="index.html#anchorID">No, click ME!</a>
 
-![What Makes an Anchor a Link](https://github.com/ywebca/YWebCA/wiki/images/anchor-link1.jpg)
+![What Makes an Anchor a Link](images/anchor-link1.jpg)
 
-![The Power of Anchors](https://github.com/ywebca/YWebCA/wiki/images/anchor-link2.jpg)
+![The Power of Anchors](images/anchor-link2.jpg)
 
 <br />
 
@@ -197,9 +197,9 @@ Actually, I lied earlier. The primary colors of pigment are *not* red, yellow, a
 
 I know it's confusing, so here are some pictures.
 
-![RGB and CMYK diagram](https://github.com/ywebca/YWebCA/wiki/images/color-diagram.png)
+![RGB and CMYK diagram](images/color-diagram.png)
 
-![light reflection diagram](https://github.com/ywebca/YWebCA/wiki/images/reflection-diagram.png)
+![light reflection diagram](images/reflection-diagram.png)
 
 You don't have to memorize this stuff to use colors in web design, but I hope it demystifies how RGB color space works as opposed to the color wheel you're probably more accustomed to.
 
@@ -295,7 +295,7 @@ Question: what would this selector do?
 
 Answer: all tag elements &rarr; all descendents &rarr; elements with the class "apples".
 
-![Venn Diagram of Answer](https://github.com/ywebca/YWebCA/wiki/images/class-selector-ex.jpg)
+![Venn Diagram of Answer](images/class-selector-ex.jpg)
 
 <br />
 
@@ -555,7 +555,7 @@ We use a percentage here, instead of just saying "10pt," so that if a device's b
 
 ##### Visualize it
 
-![Whiteboard infographic showing typographic concepts](https://github.com/ywebca/YWebCA/wiki/images/typography.jpg)
+![Whiteboard infographic showing typographic concepts](images/typography.jpg)
 
 <br />
 -----
@@ -565,7 +565,7 @@ We use a percentage here, instead of just saying "10pt," so that if a device's b
 
 [Watch the video.](ttp://campus.codeschool.com/courses/front-end-foundations/level/5/section/2/video/1)
 
-Reminder: this course doesn't go into the nitty-gritty of assistive-technology-friendly design. HTML5 also added a lot of new things to consider. We'll cover forms more extensively after we have some understanding of JavaScript, in the [Advanced Extras module](https://github.com/ywebca/YWebCA/wiki/Advanced-Extras).
+Reminder: this course doesn't go into the nitty-gritty of assistive-technology-friendly design. HTML5 also added a lot of new things to consider. We'll cover forms more extensively after we have some understanding of JavaScript, in the [Advanced Extras module](Advanced-Extras).
 
 <br />
 

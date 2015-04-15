@@ -6,7 +6,7 @@ A thorough and comfortable knowledge of CSS selectors and the power they wield i
 
 ### Before you begin...
 
-You should have an understanding of id selectors, class selectors, attribute selectors, relational selectors, pseudo-selectors, and pseudo elements. Please use the [Code School courses](https://github.com/ywebca/YWebCA/wiki/CSS#code-school), [Mozilla Developer Network articles](https://github.com/ywebca/YWebCA/wiki/CSS#mozilla-developers-network), and [tools](https://github.com/ywebca/YWebCA/wiki/CSS#tools) linked in the [CSS Module](https://github.com/ywebca/YWebCA/wiki/CSS) to achieve this proficiency.
+You should have an understanding of id selectors, class selectors, attribute selectors, relational selectors, pseudo-selectors, and pseudo elements. Please use the [Code School courses](CSS#code-school), [Mozilla Developer Network articles](CSS#mozilla-developers-network), and [tools](CSS#tools) linked in the [CSS Module](CSS) to achieve this proficiency.
 
 ### What to expect
 
@@ -49,7 +49,7 @@ Use the pseudo-elements `:before` or `:after` to "sign" your work.
 * Try using the :hover state to make your image interactive!
 * Use some CSS3 transitions and other fun stuff if you have time. Consider saving another copy of `pattern.css` to use as a sandbox after you're happy with your work.
 
-### [Need a hint?](https://github.com/ywebca/YWebCA/wiki/selective-selectors-example)
+### [Need a hint?](selective-selectors-example)
 
 ## Deliverables
 

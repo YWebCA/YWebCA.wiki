@@ -1,6 +1,6 @@
 # Worksheet: Markdown
 
-[Right-click and "Save link as..." to download this worksheet.](https://github.com/ywebca/YWebCA/wiki/worksheets/markdown.md)
+[Right-click and "Save link as..." to download this worksheet.](worksheets/markdown.md)
 
 **Markdown** is a markup language (confusing, I know) meant to make formatting text super easy to read, easy to write, and easy to share. HTML-style rich text markup can be written in a plain text editor like vim or Sublime, so compatitbility is never an issue. It's also really simple and quick to do with little to memorize and no angle brackets to type.
 
@@ -10,7 +10,7 @@ So lets learn Markdown!
 
 ## Install a Markdown previewer package for Sublime
 
-Before you begin, make sure you have the [Package Control package installed in Sublime](https://github.com/ywebca/YWebCA/wiki/sublime-text-2-package-control).
+Before you begin, make sure you have the [Package Control package installed in Sublime](sublime-text-2-package-control).
 
 ### Open the Sublime Command Palette
 

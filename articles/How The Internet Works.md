@@ -100,7 +100,7 @@ It defines what the combination of an HTTP method and a URL _means_.
 
 Here's a nice table from Wikipedia:
 
-![RESTful HTTP Methods](https://github.com/ywebca/YWebCA/wiki/images/REST.png)
+![RESTful HTTP Methods](images/REST.png)
 
 A web service that conforms to this style is said to be "RESTful."
 

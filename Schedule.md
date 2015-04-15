@@ -9,14 +9,14 @@
     * Default: Sprint
 * 1900&ndash;1915 &ndash; Yoga and snack break
 * 1915&ndash;2100 &ndash; Activity Two
-    * Demo / [Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-the-class-something)
-    * [STAR WARR](https://github.com/ywebca/YWebCA/wiki/star-warr) worksheet
+    * Demo / [Teach the Class Something](teach-the-class-something)
+    * [STAR WARR](star-warr) worksheet
     * Default: Sprint
 * >2100 &ndash; Pack up
 
 ## Lab Diary
 
-TCS = "[Teach the Class Something](https://github.com/ywebca/YWebCA/wiki/teach-the-class-something)"
+TCS = "[Teach the Class Something](teach-the-class-something)"
 
 ### October
 

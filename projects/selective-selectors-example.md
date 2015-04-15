@@ -4,31 +4,31 @@ You should be able to discover, through Chrome Developer Tools, that the entire 
 
 The following diagram shows the schemes used to set up each quadrant:
 
-![Map of the quadrants](https://github.com/ywebca/YWebCA/wiki/images/selectors-quadrants.jpg)
+![Map of the quadrants](images/selectors-quadrants.jpg)
 
 ## Northwest
 
 The northwest quadrant uses `<table>` markup to create its rows and cells:
 
-![Structure of the northwest quadrant](https://github.com/ywebca/YWebCA/wiki/images/selectors-nw.jpg)
+![Structure of the northwest quadrant](images/selectors-nw.jpg)
 
 ## Northeast
 
 The northeast quadrant uses nested `<div>`s to create rows (with class `.row`) and cells within those rows.
 
-![Structure of the northeast quadrant](https://github.com/ywebca/YWebCA/wiki/images/selectors-ne.jpg)
+![Structure of the northeast quadrant](images/selectors-ne.jpg)
 
 ## Southwest
 
 The southwest quadrant uses nested `<div>`s to create columns (with class `.col`) and cells within those columns.
 
-![Structure of the southest quadrant](https://github.com/ywebca/YWebCA/wiki/images/selectors-sw.jpg)
+![Structure of the southest quadrant](images/selectors-sw.jpg)
 
 ## Southeast
 
 The southeast quadrant uses nested `<ul>`s to create rows. Each `<li>` within each row contains another `<ul>` which holds the `<li>` cells.
 
-![Structure of the southeast quadrant](https://github.com/ywebca/YWebCA/wiki/images/selectors-se.jpg)
+![Structure of the southeast quadrant](images/selectors-se.jpg)
 
 ## Selecting
 
@@ -56,7 +56,7 @@ In this quadrant the rows are conveniently labeled with `class="row"`, so select
 
 This quadrant's cells are arranged not in rows but in `<div>` columns. Thus, the second row of cells are structured as
 
-![Selecting the second row of the southwest quadrant](https://github.com/ywebca/YWebCA/wiki/images/selectors-sw-row.jpg)
+![Selecting the second row of the southwest quadrant](images/selectors-sw-row.jpg)
 
 So we need all the second children of each column. Fortunately, the columns are labeled with `class="col"`.
 
