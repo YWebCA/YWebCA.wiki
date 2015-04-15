@@ -8,18 +8,6 @@
 
 ### Code School
 
-#### JavaScript Roadtrip Part 1
-
-* Level 1: Cliffs of Value
-	* 1.1 Booleans, The True Path&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/1/challenges/1)
-	* 1.7 Strings on Signs&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/1/challenges/7)
-* Level 2: Variable Valley
-* Level 3: Files Falls
-
-#### JavaScript Roadtrip Part 2
-
-#### JavaScript Roadtrip Part 3
-
 #### JavaScript Best Practices
 
 #### Try JQuery
@@ -44,8 +32,21 @@
 
 ## Bonus
 
-* JavaScript Koans
-* CoffeeScript
+### Code School
+
+#### JavaScript Roadtrip Part 1
+
+* Level 1: Cliffs of Value
+  * 1.1 Booleans, The True Path&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/1/challenges/1)
+  * 1.7 Strings on Signs&emsp;&bull;&emsp;[video](http://javascript-roadtrip.codeschool.com/levels/1/challenges/7)
+* Level 2: Variable Valley
+* Level 3: Files Falls
+
+#### JavaScript Roadtrip Part 2
+
+* [Level 2 instructor notes](javascript-roadtrip-part-2)
+
+#### JavaScript Roadtrip Part 3
 
 -----
 
