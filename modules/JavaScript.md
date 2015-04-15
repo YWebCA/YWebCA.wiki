@@ -2,9 +2,10 @@
 
 ## Learn
 
-### Foundation
+### Eloquent JavaScript
 
-#### Computer Science 101
+* [Online textbook](http://www.eloquentjavascript.net)
+* [Companion workbook](https://github.com/YWebCA/EloquentYWeb)
 
 ### Code School
 
