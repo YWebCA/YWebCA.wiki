@@ -725,6 +725,15 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
         <b>28</b>
         <p>N/A</p>
       </td>
+      <td>
+        <p>
+          <b>
+            <i>GRADUATION DAY</i><br>
+            2pm<br>
+            Dream Bank
+          </b>
+        </p>
+      </td>
     </tr>
   </tbody>
 </table>
