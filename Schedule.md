@@ -593,7 +593,7 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       </td>
       <td>
         <b>15</b>
-        <p><i>Speaker: Nathan Culwell-Kanarek on databases</i></p>
+        <p><i>Speaker: Nathan Culwell-Kanarek</i></p>
       </td>
       <td>
         <b>16</b>
