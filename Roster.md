@@ -16,8 +16,8 @@
 
 ### Cryptic Interface
 
-* Ambrea (formerly of the Quad P.O.D.)&emsp;&bull;&emsp;[LinkedIn](https://www.linkedin.com/pub/ambrea-dimaggio/21/88/357)&emsp;&bull;&emsp;[blog](https://ambreadimaggio.wordpress.com/)
-* Cesar (formerly of the Blue Jays)
+* <del>Ambrea (formerly of the Quad P.O.D.)&emsp;&bull;&emsp;[LinkedIn](https://www.linkedin.com/pub/ambrea-dimaggio/21/88/357)&emsp;&bull;&emsp;[blog](https://ambreadimaggio.wordpress.com/)</del>
+* <del>Cesar (formerly of the Blue Jays)</del>
 
 #### Trans Squad
 
@@ -36,7 +36,7 @@
 
 * Byron (formerly of TechAnonymous and Pocket Aces)
 * Erica (formerly of the IT Girls)&emsp;&bull;&emsp;[blog](http://ericaashlynaughton.wordpress.com/)
-* Katrina (formerly of the Blue Jays)&emsp;&bull;&emsp;[LinkedIn](https://www.linkedin.com/pub/katrina-mazanet/5a/b55/980)
+* <del>Katrina (formerly of the Blue Jays)&emsp;&bull;&emsp;[LinkedIn](https://www.linkedin.com/pub/katrina-mazanet/5a/b55/980)</del>
 * <del>Lisa (formerly of the IT Girls)</del>
 
 ### { one for all }
@@ -53,17 +53,17 @@
 
 ### Walking Code
 
-* Alice (formerly of Motherboard)
-* </del>Carlos (formerly of Quad P.O.D.)</del>
+* <del>Alice (formerly of Motherboard)</del>
+* <del>Carlos (formerly of Quad P.O.D.)</del>
 * Dawn (formerly of Motherboard)
 * <del>Mashanti (formerly of the Blue Jays)</del>
 
 ## Former Teams
 
-* Motherboard &ndash; Alice, Clayton, Dawn
-* Blue Jays &ndash; Cesar, <del>Dakotah</del>, Katrina, <del>Mashanti</del>
+* Motherboard &ndash; <del>Alice</del>, Clayton, Dawn
+* Blue Jays &ndash; <del>Cesar</del>, <del>Dakotah</del>, <del>Katrina</del>, <del>Mashanti</del>
 * The IT Girls &ndash; Erica, <del>Lisa</del>, <del>Valorie</del>
-* Quad P.O.D. &ndash; Ambrea, <del>Carlos</del>, <del>Duane</del>, Victoria
+* Quad P.O.D. &ndash; <del>Ambrea</del>, <del>Carlos</del>, <del>Duane</del>, Victoria
 * TechAnonymous
 	* JavaScript Club (acquired)
 	* Pocket Aces &ndash; Byron, <del>Jermaine</del>, <del>Osamah</del>

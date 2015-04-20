@@ -6,8 +6,6 @@ This is our portal to everything there is to know about our class!
 
 ## Announcements and Reminders
 
-23 and 24 March the Restorative Justice people will be using our classroom until 4:30pm. The classroom will not be available until they are out. The instructors will be on site as usual to direct anyone else who comes early.
-
 There are a couple cool things going on in the community that you might be interested to know:
 
 1. [CodeChix Madison](http://groupspaces.com/CodeChixMadison/), a chapter of women developers interested in furthering the career and learning opportunities of women in STEM industries. Men are welcome to attend most of the public events.
@@ -20,13 +18,16 @@ There are a couple cool things going on in the community that you might be inter
 
 <br />
 
-## Week 22 (13&ndash;16 April 2015)
+## This Week in YWeb (Week 23: 20&ndash;26 April 2015)
 
-### Today's Content
+* Wednesday: Clayton teaches the class something about your Macbooks
+* Thursday: Annalise teaches the class soemthing about making games with JQuery
+
+### Monday's Content
 
 Visitors:
 
-* Nathan Culwell-Kanarek
+* N/A
 
 Schedule:
 
@@ -34,7 +35,6 @@ Schedule:
 * 5:50 &ndash; mini break
 * 6:00
     * Standup
-    * Speaker: Nathan Culwell-Kanarek
     * Pair work
 * 7:00 &ndash; break
 * 7:15 &ndash; Pair work
@@ -52,25 +52,21 @@ The Wi-Fi password is "6082571436".
 ### Free Study Time To-do List
 
 2. Weekly Trello card
-3. Old logic problems (better late than never)
+5. Read [Eloquent JavaScript](http://eloquentjavascript.net) Chapter 3
+6. [EloquentYWeb](https://github.com/YWebCA/EloquentYWeb) Chapter 3
+7. Check [the schedule](Schedule). Is your "Teach the Class Something" day coming up?
+5. Code School
+    1. Try JQuery
+    2. JQuery: The Return Flight
+
+#### Past things include
+
 4. Learn Git (pick one, the other is extra credit)
     1. [Learn Git Branching](http://pcottle.github.io/learnGitBranching/)
     2. Code School:
         2. Git Real
         3. Mastering GitHub &ndash; Levels 1 and 2
-5. Read [Eloquent JavaScript](http://eloquentjavascript.net)
-    1. Introduction
-    2. Chapter 1
-    3. Chapter 2
-    4. Chapter 3
-6. [EloquentYWeb](https://github.com/YWebCA/EloquentYWeb)
-    1. Chapter 1
-    2. Chapter 2
-    3. Chapter 3
-7. Check [the schedule](Schedule). Is your "Teach the Class Something" day coming up?
-
-#### "Last Semester" things include
-
+3. Old logic problems (better late than never)
 1. Command-line mastery
     1. Worksheets! Most of them are posted in the [Tech Bridge Module](Bridge).
         1. [Package Control](sublime-text-2-package-control)
@@ -91,27 +87,6 @@ The Wi-Fi password is "6082571436".
     * Git Real 2
     * Mastering GitHub &ndash; Levels 3&ndash;7
 2. Theoretical hardware problems
-
-<br />
-
------
-
-<br />
-
-## Current state of the Class Betterment Project
-
-The other day we identified a number of things that we could do to improve the class experience. Here they are in order of greatest impact or importance.
-
-1. <del>Babysitters during class</del> &ndash; **DONE**
-2. <del>Access to a printer in the classroom</del> &ndash; **DONE**
-    * <del>Making printer available over Google Print</del> &ndash; **scrapped**
-3. More volunteers in class every day &ndash; **Incoming!**
-4. <del>Better Internet</del> &ndash; **DONE**
-5. Internet at home &ndash; **More hotspots on the way...**
-6. Social outings outside of class time &ndash; **In progress**
-7. Scheduled Google Hangouts outside of class time
-
-We will let you know here and in class as we work to incorporate this wishlist into our class infrastructure.
 
 <br />
 

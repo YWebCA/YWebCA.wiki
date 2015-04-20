@@ -592,12 +592,12 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
         <p>Ryland Herrick</p>
       </td>
       <td>
-        <b>15</b>
+        <p><b>15</b></p>
         <p><i>Speaker: Nathan Culwell-Kanarek</i></p>
       </td>
       <td>
-        <b>16</b>
-        <p>N/A</p>
+        <p><b>16</b></p>
+        <p>Gage Trader</p>
       </td>
       <td>
         <i><del>Site Visit: Madison College</del></i>
@@ -605,38 +605,42 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
     </tr>
     <tr>
       <td>
-        <b>20</b>
+        <p><b>20</b></p>
+        <p>N/A</p>
+      </td>
+      <td>
+        <p><b>21</b></p>
         <p>TCS: Annalise</p>
       </td>
       <td>
-        <b>21</b>
-        <p>N/A</p>
-      </td>
-      <td>
-        <b>22</b>
+        <p><b>22</b></p>
         <p>TCS: Clayton</p>
       </td>
       <td>
-        <b>23</b>
-        <p>N/A</p>
+        <p><b>23</b></p>
+        <p>
+          <i>SITE VISIT: Ionic</i><br/>
+          121 S. Pinckney
+        </p>
       </td>
     </tr>
     <tr>
       <td>
-        <b>27</b>
+        <p><b>27</b></p>
+        <p><i>Mock Interviews</i></p>
         <p>TCS: N/A</p>
       </td>
       <td>
-        <b>28</b>
+        <p><b>28</b></p>
+        <p><i>Mock Interviews</i></p>
+      </td>
+      <td>
+        <p><b>29</b></p>
         <p>N/A</p>
       </td>
       <td>
-        <b>29</b>
-        <p>N/A</p>
-      </td>
-      <td>
-        <b>30</b>
-        <p>N/A</p>
+        <p><b>30</b></p>
+        <p>Mock Interviews</p>
       </td>
     </tr>
   </tbody>
