@@ -204,7 +204,6 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
     <tr>
       <td>
         <p><b>5</b></p>
-        <p>N/A</p>
       </td>
       <td>
         <p><b>6</b></p>
@@ -350,8 +349,8 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
         <p>Workshop: Mock Interviews with Zachery</p>
         <p>
           Zachery Moneypenny<br/>
-          Nathan Stier</p>
-        <p>TCS: N/A</p>
+          Nathan Stier
+        </p>
       </td>
       <td>
         <p><b>17</b></p>
@@ -451,7 +450,6 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
     <tr>
       <td>
         <p><b>9</b></p>
-        <p>N/A</p>
         <p>
           Ryland Herrick<br />
           Nathan Stier
@@ -479,16 +477,13 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       <td>
         <p><b>16</b></p>
         <p><del><i>Speaker: Danielle Lee &ndash; Advanced Engineering and Environmental Services</i></del></p>
-        <p>TCS: N/A</p>
         <p>Gage Trader</p>
       </td>
       <td>
         <p><b>17</b></p>
-        <p>N/A</p>
       </td>
       <td>
         <p><b>18</b></p>
-        <p>TCS: N/A</p>
       </td>
       <td>
         <p><b>19</b></p>
@@ -499,7 +494,6 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
     <tr>
       <td>
         <p><b>23</b></p>
-        <p>N/A</p>
       </td>
       <td>
         <p><b>24</b></p>
@@ -507,7 +501,6 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       </td>
       <td>
         <p><b>25</b></p>
-        <p><del>TCS: Ambrea</del></p>
       </td>
       <td>
         <p><b>26</b></p>
@@ -551,7 +544,6 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       <td></td>
       <td>
         <p><b>1</b></p>
-        <p>N/A</p>
       </td>
       <td>
         <p><b>2</b></p>
@@ -565,7 +557,6 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       </td>
       <td>
         <p><b>7</b></p>
-        <p>N/A</p>
       </td>
       <td>
         <p><b>8</b></p>
@@ -606,7 +597,6 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
     <tr>
       <td>
         <p><b>20</b></p>
-        <p>N/A</p>
       </td>
       <td>
         <p><b>21</b></p>
@@ -679,7 +669,7 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
     <tr>
       <td>
         <b>11</b>
-        <p>TCS: NA</p>
+        <p>TCS: N/A</p>
       </td>
       <td>
         <b>12</b>
