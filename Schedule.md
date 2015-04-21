@@ -39,11 +39,11 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       </td>
       <td>
         <p><b>29</b></p>
-        <p>Jen Remsik - <a href="src=http://www.adorable.io">Adorable IO</a></p>
+        <p>Jen Remsik &ndash; <a href="src=http://www.adorable.io">Adorable IO</a></p>
       </td>
       <td>
         <p><b>30</b></p>
-        <p>Jim Remsik - <a href="src=http://www.adorable.io">Adorable IO</a></p>
+        <p>Jim Remsik &ndash; <a href="src=http://www.adorable.io">Adorable IO</a></p>
       </td>
     </tr>
   </tbody>
@@ -97,7 +97,7 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       </td>
       <td>
         <p><b>18</b></p>
-        <p>Ryland Herrick - <a href="http://adorable.io">Adorable IO</a></p>
+        <p>Ryland Herrick &ndash; <a href="http://adorable.io">Adorable IO</a></p>
       </td>
       <td>
         <p><b>19</b></p>
@@ -139,20 +139,20 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       <td>
         <p><b>4</b></p>
         <p>Soft Skills Activity: Communication</p>
-        <p>Zachery Moneypenny - <a href="http://adorable.io">Adorable IO</a></p>
+        <p>Zachery Moneypenny &ndash; <a href="http://adorable.io">Adorable IO</a></p>
       </td>
     </tr>
     <tr>
       <td>
         <p><b>8</b></p>
         <p>
-            Kevin Altman - <a href="http://www.adorable.io">Adorable IO</a><br />
+            Kevin Altman &ndash; <a href="http://www.adorable.io">Adorable IO</a><br />
             Jim Remsik
         </p>
       </td>
       <td>
         <p><b>9</b></p>
-        <p><i>Speaker: <a href="www.linkedin.com/pub/david-leclair/91/4b/454">David Le Claire</a> - <a href="https://www.madison.k12.wi.us/">Madison Public Schools</a></i></p>
+        <p><i>Speaker: <a href="www.linkedin.com/pub/david-leclair/91/4b/454">David Le Claire</a> &ndash; <a href="https://www.madison.k12.wi.us/">Madison Public Schools</a></i></p>
         <p>
             Kevin Altman<br />
             Ryland Herrick
@@ -169,21 +169,21 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
     <tr>
       <td>
         <p><b>15</b></p>
-        <p><i>Speaker: Kelly Rauwerdink - Bendyworks</i></p>
+        <p><i>Speaker: Kelly Rauwerdink &ndash; Bendyworks</i></p>
       </td>
       <td>
         <p><b>16</b></p>
-        <p><i>Speaker: Megan Orear - <a href="http://100state.com/">100state</a></i></p>
+        <p><i>Speaker: Megan Orear &ndash; <a href="http://100state.com/">100state</a></i></p>
         <p>Ryland Herrick</p>
       </td>
       <td>
         <p><b>17</b></p>
-        <p><i>Speaker: Annette Jensen - <a href="http://www.widen.com/">Widen Enterprises</a></i></p>
+        <p><i>Speaker: Annette Jensen &ndash; <a href="http://www.widen.com/">Widen Enterprises</a></i></p>
       </td>
       <td>
         <p><b>18</b></p>
         <p><i>POTLUCK</i></p>
-        <p>Mark McEahern - <a href="http://www.adorable.io">Adorable IO</a><br/>
+        <p>Mark McEahern &ndash; <a href="http://www.adorable.io">Adorable IO</a><br/>
       </td>
     </tr>
   </tbody>
@@ -223,7 +223,7 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       </td>
       <td>
         <p><b>13</b></p>
-        <p>Scott Hasse - <a href="http://flexion.us">Flexion</a></p>
+        <p>Scott Hasse &ndash; <a href="http://flexion.us">Flexion</a></p>
       </td>
       <td>
         <p><b>14</b></p>
@@ -231,7 +231,7 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       </td>
       <td>
         <p><b>15</b></p>
-        <p><i>Speaker: Kristen Brock-Petroshius - <a href="http://www.gsafewi.org/">GSafe</a></i></p>
+        <p><i>Speaker: Kristen Brock-Petroshius &ndash; <a href="http://www.gsafewi.org/">GSafe</a></i></p>
       </td>
     </tr>
     <tr>
@@ -252,7 +252,7 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       </td>
       <td>
         <p><b>22</b></p>
-        <p><i>Speaker: Gregory St. Fort - <a href="http://www.letskeepbuilding.com">Let's Keep Building</a></i></p>
+        <p><i>Speaker: Gregory St. Fort &ndash; <a href="http://www.letskeepbuilding.com">Let's Keep Building</a></i></p>
         <p>Zachery Moneypenny</p>
       </td>
     </tr>
@@ -601,6 +601,7 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       <td>
         <p><b>21</b></p>
         <p>TCS: Annalise</p>
+        <p>Ryland Herrick</p>
       </td>
       <td>
         <p><b>22</b></p>
