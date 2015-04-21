@@ -6,11 +6,39 @@ This is our portal to everything there is to know about our class!
 
 ## Announcements and Reminders
 
-There are a couple cool things going on in the community that you might be interested to know:
+1. Mock interviews on Monday, Tuesday, and Thursday of next week. That is the
+   27th 28th, and 30th of April. You will have one solo interview and one panel
+   interview. Bring your resumes. Both interviews are mandatory.
 
-1. [CodeChix Madison](http://groupspaces.com/CodeChixMadison/), a chapter of women developers interested in furthering the career and learning opportunities of women in STEM industries. Men are welcome to attend most of the public events.
+2. We are arranging a site visit at Madison College. Details TBD.
 
-2. [Meetup: Madison Group Projects for Aspiring Software Professionals](http://www.meetup.com/Madison-Group-Projects-for-Aspiring-Software-Professionals), a Meetup.com group organized for helping aspiring developers to build out their portfolios through group projects.
+3. Monday 4 May: Capstone project team captain elections and team draft.
+
+4. Thursday 7 May: Resumes are due to Annalise for prettification.
+
+5. Mid-May: YWeb Career Fair. May be held at the YEC or off-site. Our company
+   partners will each give a short talk on what their company is like. Each
+   company will receive a packet of all your resumes. Pick your top three
+   companies. We will arrange roughly three interviews for each student. It will
+   be up to the companies and the students to set interview dates.
+
+6. Friday 29 May: Graduation ceremony at the Dream Bank (1 N. Pinkney).
+    * Mixer &ndash; 2pm, Dream Bank
+    * Ceremony &ndash; TBD, Dream Bank
+    * Reception &ndash; TBD, Dream Bank
+    * Dinner &ndash; TBD
+    * After-party &ndash; TBD
+
+### Community Activities
+
+1. [CodeChix Madison](http://groupspaces.com/CodeChixMadison/), a chapter of
+   women developers interested in furthering the career and learning
+   opportunities of women in STEM industries. Men are welcome to attend most of
+   the public events.
+
+2. [Meetup: Madison Group Projects for Aspiring Software Professionals](http://www.meetup.com/Madison-Group-Projects-for-Aspiring-Software-Professionals), a Meetup.com group organized for
+   helping aspiring developers to build out their portfolios through group
+   projects.
 
 <br />
 
@@ -20,8 +48,9 @@ There are a couple cool things going on in the community that you might be inter
 
 ## This Week in YWeb (Week 23: 20&ndash;26 April 2015)
 
+* Tuesday: Annalise teaches the class soemthing about making games with JQuery
 * Wednesday: Clayton teaches the class something about your Macbooks
-* Thursday: Annalise teaches the class soemthing about making games with JQuery
+* Thursday: Site visit at Ionic (5pm, 121 S. Pinckney)
 
 ### Monday's Content
 
