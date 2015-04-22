@@ -49,7 +49,9 @@ This is our portal to everything there is to know about our class!
 ## This Week in YWeb (Week 23: 20&ndash;26 April 2015)
 
 * Tuesday: Annalise teaches the class soemthing about making games with JQuery
-* Wednesday: Clayton teaches the class something about your Macbooks
+* Wednesday:
+    * Speaker: David Elderbrock &ndash; Wellbe Inc.
+    * Clayton teaches the class something about your Macbooks
 * Thursday: Site visit at Ionic (5pm, 121 S. Pinckney)
 
 ### Monday's Content

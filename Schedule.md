@@ -605,6 +605,7 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       </td>
       <td>
         <p><b>22</b></p>
+        <p><i>Speaker: David Elderbrock &ndash; Wellbe Inc.</i></p>
         <p>TCS: Clayton</p>
       </td>
       <td>

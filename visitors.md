@@ -166,3 +166,24 @@ My job really is delving deep into our product--Mediasite--and figuring out vari
 Sonic Foundry is best known for its product Acid Soundforge in the 90s and early 2000s, but today we focus entirely on a product called Mediasite. Mediasite is a enterprise video platform - we capture video and provide various methods of consuming it. You can think of it as kind of a private Youtube that universities and businesses can house their own video content and share it themselves.
 
 As far as a bit of flair - I'm a former academic that's turned to computers. I studied ethics - and primarily how we make ethical decisions from both a philosophical and a psychological perspective. I also make my own beer, and I'm starting to do woodworking as a way to escape from computers after work. :)
+
+-----
+
+## David Elderbrock
+
+![David Elderbrock](images/elderbrock.jpg)
+
+* Title: Chief Technology Officer
+* Company: Wellbe Inc.
+
+Wellbe is an early stage healthcare company, founded in 2008, currently with 20 employees. Wellbe’s mission is to foster the partnership between health care providers and their patients. We work with health care providers, using our web-based SaaS platform, to help them build and deliver what we call "Guided CarePaths" to their patients who are undergoing some kind of treatment. A Guided CarePath gives patients a bird’s eye view of the experience they are going through and what to expect, and helps them focus on what they need to know and do every step of the way. Making for more engaged, more prepared patients and leading to better outcomes.
+
+My role at Wellbe encompasses technology vision and leadership, as well as fostering technology partnerships and integration opportunities. Day to day, my primary role consists of overseeing product development and managing the 8 person development team responsible for enhancing and maintaining our software platform.
+
+Flavor? Hmm…
+
+Well, I am an avid road bicyclist - and in the summer try to commute to work as often as possible. Which may not sound like a big deal, except that my commute is 25 (hilly) miles. Each way. :-)
+
+I live west of Madison on a rural property, and among other duties, I am responsible for delivering fresh organic eggs to interested Wellbe employees every week - from my 30 chickens. :-)
+
+I have been working in web technologies since, well, since there were web technologies. A career path I prepared for by completing a graduate degree in English Literature at Berkeley. :-)
