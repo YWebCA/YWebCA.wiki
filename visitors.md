@@ -125,7 +125,7 @@ I'm a huge geek into movies, sci-fi, comics and board games. I love photography 
 
 ## Alnisa Allgood
 
-![Alnisa Allgood](images/allgood.jpg)
+![Alnisa Allgood headshot](images/allgood.jpg)
 
 * Title: Executive Director
 * Company Nonprofit Tech
@@ -138,7 +138,7 @@ She is the Founder and Executive Director of Nonprofit Tech— a nonprofit techn
 
 ## Brian Samson
 
-![Brian Samson](images/samson.jpg)
+![Brian Samson headshot](images/samson.jpg)
 
 * Title: President
 * Company: Ten Forward Consulting
@@ -154,7 +154,7 @@ During the 5 minutes per week Brian isn't working, he loves spending time with h
 
 ## Bret Buchanan
 
-![Bret Buchanan](images/buchanan.jpg)
+![Bret Buchanan headshot](images/buchanan.jpg)
 
 * Title: Software Development Engineer in Test
 * Company: Sonic Foundry
@@ -171,10 +171,11 @@ As far as a bit of flair - I'm a former academic that's turned to computers. I s
 
 ## David Elderbrock
 
-![David Elderbrock](images/elderbrock.jpg)
+![David Elderbrock headshot](images/elderbrock.jpg)
 
 * Title: Chief Technology Officer
 * Company: Wellbe Inc.
+* [Presentation slides](resources/elderbrock_slides.pdf)
 
 Wellbe is an early stage healthcare company, founded in 2008, currently with 20 employees. Wellbe’s mission is to foster the partnership between health care providers and their patients. We work with health care providers, using our web-based SaaS platform, to help them build and deliver what we call "Guided CarePaths" to their patients who are undergoing some kind of treatment. A Guided CarePath gives patients a bird’s eye view of the experience they are going through and what to expect, and helps them focus on what they need to know and do every step of the way. Making for more engaged, more prepared patients and leading to better outcomes.
 
