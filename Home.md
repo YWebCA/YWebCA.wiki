@@ -46,31 +46,27 @@ This is our portal to everything there is to know about our class!
 
 <br />
 
-## This Week in YWeb (Week 23: 20&ndash;26 April 2015)
+## This Week in YWeb (Week 24: 27&ndash;30 April 2015)
 
-* Tuesday: Annalise teaches the class soemthing about making games with JQuery
-* Wednesday:
-    * Speaker: David Elderbrock &ndash; Wellbe Inc.
-    * Clayton teaches the class something about your Macbooks
-* Thursday: Site visit at Ionic (5pm, 121 S. Pinckney)
+* Monday: 1-on-1 mock interviews
+* Tuesday: Panel mock interviews, day 1
+* Thursday: Panel mock interviews, day 2
 
 ### Monday's Content
 
 Visitors:
 
-* N/A
+* Zachery Moneypenny
 
 Schedule:
 
-* 5:00 &ndash; Solo work time
-* 5:50 &ndash; mini break
-* 6:00
-    * Standup
-    * Pair work
-* 7:00 &ndash; break
-* 7:15 &ndash; Pair work
-* 8:00 &ndash; mini break
-* 8:10 &ndash; Pair work
+* 5:00 &ndash; Solo work time (interviewer orientation)
+* 5:20 &ndash; Student orientation
+* 5:35 &ndash; Interviews begin
+
+Interviews are 30 minutes apiece with (at least) 15 minutes of feedback. Have
+three copies of your resume (each day) and dress appropriately (one step up from
+business casual).
 
 <br />
 

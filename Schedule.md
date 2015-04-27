@@ -619,12 +619,12 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
     <tr>
       <td>
         <p><b>27</b></p>
-        <p><i>Mock Interviews</i></p>
+        <p><i>Mock Interviews &ndash; 1-on-1</i></p>
         <p>TCS: N/A</p>
       </td>
       <td>
         <p><b>28</b></p>
-        <p><i>Mock Interviews</i></p>
+        <p><i>Mock Interviews &ndash; Panel</i></p>
       </td>
       <td>
         <p><b>29</b></p>
@@ -632,7 +632,7 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       </td>
       <td>
         <p><b>30</b></p>
-        <p>Mock Interviews</p>
+        <p>Mock Interviews &ndash; Panel</p>
       </td>
     </tr>
   </tbody>
