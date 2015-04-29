@@ -52,7 +52,7 @@ This is our portal to everything there is to know about our class!
 * Tuesday: Panel mock interviews, day 1
 * Thursday: Panel mock interviews, day 2
 
-### Monday's Content
+### Tuesday's Content
 
 Visitors:
 
@@ -60,12 +60,11 @@ Visitors:
 
 Schedule:
 
-* 5:00 &ndash; Solo work time (interviewer orientation)
-* 5:20 &ndash; Student orientation
-* 5:35 &ndash; Interviews begin
+* 5:00 &ndash; Standup (interviewer orientation)
+* 5:30 &ndash; Interviews begin
 
-Interviews are 30 minutes apiece with (at least) 15 minutes of feedback. Have
-three copies of your resume (each day) and dress appropriately (one step up from
+Panel interviews are 30 minutes apiece with (at least) 15 minutes of feedback. Have
+two copies of your resume (each day) and dress appropriately (one step up from
 business casual).
 
 <br />
