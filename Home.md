@@ -52,7 +52,7 @@ This is our portal to everything there is to know about our class!
 * Tuesday: Panel mock interviews, day 1
 * Thursday: Panel mock interviews, day 2
 
-### Tuesday's Content
+### Thursday's Content
 
 Visitors:
 
@@ -60,7 +60,7 @@ Visitors:
 
 Schedule:
 
-* 5:00 &ndash; Standup (interviewer orientation)
+* 5:15 &ndash; Standup (interviewer orientation)
 * 5:30 &ndash; Interviews begin
 
 Panel interviews are 30 minutes apiece with (at least) 15 minutes of feedback. Have

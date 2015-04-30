@@ -658,7 +658,8 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
     <tr>
       <td>
         <b>4</b>
-        <p>TCS: N/A</p>
+        <p><i>Team Draft Day</i></p>
+        <p>TCS: Victoria</p>
       </td>
       <td>
         <b>5</b>
