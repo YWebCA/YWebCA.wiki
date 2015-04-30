@@ -620,7 +620,6 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       <td>
         <p><b>27</b></p>
         <p><i>Mock Interviews &ndash; 1-on-1</i></p>
-        <p>TCS: N/A</p>
       </td>
       <td>
         <p><b>28</b></p>
@@ -628,7 +627,13 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       </td>
       <td>
         <p><b>29</b></p>
-        <p>N/A</p>
+        <p>
+          <i>Workshop: Writing Center at the University of Wisconsin</i><br>
+          Nancy Linh Karls<br>
+          Chris Roger<br>
+          Elisabeth Miller
+        </p>
+        <p>Chris Coyier</p>
       </td>
       <td>
         <p><b>30</b></p>
