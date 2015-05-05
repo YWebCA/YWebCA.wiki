@@ -663,7 +663,11 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       </td>
       <td>
         <b>5</b>
-        <p>N/A</p>
+        <p>
+          UW Writing Center<br/>
+          Ryland Herrick<br/>
+          Jim Remsik
+        </p>
       </td>
       <td>
         <b>6</b>
@@ -689,7 +693,7 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       </td>
       <td>
         <b>14</b>
-        <p>N/A</p>
+        <p><i>YWeb Job Fair</i></p>
       </td>
     </tr>
     <tr>
