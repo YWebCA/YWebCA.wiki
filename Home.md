@@ -46,26 +46,24 @@ This is our portal to everything there is to know about our class!
 
 <br />
 
-## This Week in YWeb (Week 24: 27&ndash;30 April 2015)
+## This Week in YWeb (Week 25: 4&ndash;7 May 2015)
 
-* Monday: 1-on-1 mock interviews
-* Tuesday: Panel mock interviews, day 1
-* Thursday: Panel mock interviews, day 2
+* Monday: Team Draft Day
 
-### Thursday's Content
+### Wednesday's Content
 
 Visitors:
 
-* Zachery Moneypenny
+* N/A
 
 Schedule:
 
-* 5:15 &ndash; Standup (interviewer orientation)
-* 5:30 &ndash; Interviews begin
-
-Panel interviews are 30 minutes apiece with (at least) 15 minutes of feedback. Have
-two copies of your resume (each day) and dress appropriately (one step up from
-business casual).
+* 5:00 &ndash; Solo work time
+* 6:00 &ndash; Standup
+* 6:15 &ndash; Team Standup
+* 6:30 &ndash; Team work time
+* 7:00 &ndash; Break
+* 7:15 &ndash; Team work time, small break at 8
 
 <br />
 
