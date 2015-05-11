@@ -657,12 +657,12 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
   <tbody>
     <tr>
       <td>
-        <b>4</b>
+        <p><b>4</b></p>
         <p><i>Team Draft Day</i></p>
         <p>TCS: Victoria</p>
       </td>
       <td>
-        <b>5</b>
+        <p><b>5</b></p>
         <p>
           UW Writing Center<br/>
           Ryland Herrick<br/>
@@ -670,12 +670,15 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
         </p>
       </td>
       <td>
-        <b>6</b>
-        <p>N/A</p>
+        <p><b>6</b></p>
       </td>
       <td>
-        <b>7</b>
-        <p>N/A</p>
+        <p><b>7</b></p>
+        <p>
+          <i>Annalise out</i><br />
+          Jim Remsik<br/>
+          Gage Trader
+        </p>
       </td>
     </tr>
     <tr>

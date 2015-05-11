@@ -6,21 +6,17 @@ This is our portal to everything there is to know about our class!
 
 ## Announcements and Reminders
 
-1. Mock interviews on Monday, Tuesday, and Thursday of next week. That is the
-   27th 28th, and 30th of April. You will have one solo interview and one panel
-   interview. Bring your resumes. Both interviews are mandatory.
-
 2. We are arranging a site visit at Madison College. Details TBD.
-
-3. Monday 4 May: Capstone project team captain elections and team draft.
 
 4. Thursday 7 May: Resumes are due to Annalise for prettification.
 
-5. Mid-May: YWeb Career Fair. May be held at the YEC or off-site. Our company
-   partners will each give a short talk on what their company is like. Each
-   company will receive a packet of all your resumes. Pick your top three
-   companies. We will arrange roughly three interviews for each student. It will
-   be up to the companies and the students to set interview dates.
+5. Thursday 14 May: YWeb Career Fair. May be held at the YEC. Our company
+   partners will each give a short talk on what their company is like, and then
+   you will all have a "speed dating"-like round-robin chat with each of them.
+   Each company will have received a packet of all your resumes. After the speed
+   date, you will pick your top three companies. We will arrange roughly three
+   interviews for each student. It will be up to the companies and the students
+   to set interview dates. Dress to impress.
 
 6. Friday 29 May: Graduation ceremony at the Dream Bank (1 N. Pinkney).
     * Mixer &ndash; 2pm, Dream Bank
@@ -46,9 +42,9 @@ This is our portal to everything there is to know about our class!
 
 <br />
 
-## This Week in YWeb (Week 25: 4&ndash;7 May 2015)
+## This Week in YWeb (Week 26: 11&ndash;14 May 2015)
 
-* Monday: Team Draft Day
+* Thursday: YWeb Job Fair
 
 ### Wednesday's Content
 
