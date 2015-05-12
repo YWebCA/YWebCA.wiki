@@ -421,7 +421,6 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
     <tr>
       <td>
         <p><b>2</b></p>
-        <p><del>TCS: Francisco</del></p>
         <p>Nathan Stier</p>
       </td>
       <td>
@@ -665,6 +664,7 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
         <p><b>5</b></p>
         <p>
           UW Writing Center<br/>
+          <i>Nathan out</i><br/>
           Ryland Herrick<br/>
           Jim Remsik
         </p>
@@ -683,12 +683,14 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
     </tr>
     <tr>
       <td>
-        <b>11</b>
-        <p>TCS: N/A</p>
+        <p><b>11</b></p>
       </td>
       <td>
         <b>12</b>
-        <p>N/A</p>
+        <p>
+          <i>Nathan out</i><br/>
+          Ryland Herrick
+        </p>
       </td>
       <td>
         <b>13</b>
