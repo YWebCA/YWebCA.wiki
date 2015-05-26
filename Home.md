@@ -34,11 +34,13 @@ This is our portal to everything there is to know about our class!
 
 * Monday: Memorial Day, no class
 * Tueaday:
-  * Cram Day 9am&ndash;5pm
-  * Steve Faulkner &ndash; Murfie: internship pitch
-  * Demo Day: group projects
-  * Internship matches released
-* Wednesday: Cram Day 9am&ndash;5pm
+    * Cram Day 9am&ndash;5pm
+    * Steve Faulkner &ndash; Murfie: internship pitch
+    * Demo Day: group projects
+    * Internship matches released
+* Wednesday:
+    * Cram Day 9am&ndash;5pm
+    * Brandi Grayson &ndash; YWCA
 * Thursday: Cram Day 9am&ndash;5pm
 * Friday: Graduation
 
@@ -47,6 +49,7 @@ This is our portal to everything there is to know about our class!
 Visitors:
 
 * Steve Faulkner &ndash; Murfie
+* Ryland Herrick
 
 Schedule:
 
@@ -84,6 +87,9 @@ The Wi-Fi password is "6082571436".
             2. Selectors Project
             3. Teach the Class Something
         2. Extra credit
+            1. GitHub Pages + GitHub repo
+            2. CodePen / JSFiddle
+            3. Heroku + GitHub
     4. Up-to-date contact information
         1. Gmail address
         2. LinkedIn

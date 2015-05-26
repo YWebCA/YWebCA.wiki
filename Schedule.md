@@ -722,12 +722,14 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
       <td>
         <b>26</b>
         <p><i>Cram Day 9am&ndash;5pm</i></p>
-        <p>Steve Faulkner &ndash; Murfie</p>
+        <p><i>Job Connection: Steve Faulkner &ndash; Murfie</i></p>
         <p><b><i>DEMO DAY</i></b></p>
+        <p>Ryland Herrick</p>
       </td>
       <td>
         <b>27</b>
         <p><i>Cram Day 9am&ndash;5pm</i></p>
+        <p><i>Speaker: Brandi Grayson &ndash; YWCA</i></p>
       </td>
       <td>
         <b>28</b>
