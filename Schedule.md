@@ -686,55 +686,52 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
         <p><b>11</b></p>
       </td>
       <td>
-        <b>12</b>
+        <p><b>12</b></p>
         <p>
           <i>Nathan out</i><br/>
           Ryland Herrick
         </p>
       </td>
       <td>
-        <b>13</b>
-        <p>N/A</p>
+        <p><b>13</b></p>
       </td>
       <td>
-        <b>14</b>
-        <p><i>YWeb Job Fair</i></p>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>18</b>
-        <p>TCS: NA</p>
-      </td>
-      <td>
-        <b>19</b>
-        <p>N/A</p>
-      </td>
-      <td>
-        <b>20</b>
-        <p>N/A</p>
-      </td>
-      <td>
-        <b>21</b>
-        <p>N/A</p>
+        <p><b>14</b></p>
+        <p><i>YWeb Job Connection</i></p>
       </td>
     </tr>
     <tr>
       <td>
-        <b>25</b>
-        <p>TCS: NA</p>
+        <p><b>18</b></p>
+      </td>
+      <td>
+        <p><b>19</b></p>
+      </td>
+      <td>
+        <p><b>20</b></p>
+      </td>
+      <td>
+        <p><b>21</b></p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <p><b>25</b></p>
+        <p><b><i>MEMORIAL DAY &ndash; NO CLASS</i></b></p>
       </td>
       <td>
         <b>26</b>
-        <p>N/A</p>
+        <p><i>Cram Day 9am&ndash;5pm</i></p>
+        <p>Steve Faulkner &ndash; Murfie</p>
+        <p><b><i>DEMO DAY</i></b></p>
       </td>
       <td>
         <b>27</b>
-        <p>N/A</p>
+        <p><i>Cram Day 9am&ndash;5pm</i></p>
       </td>
       <td>
         <b>28</b>
-        <p>N/A</p>
+        <p><i>Cram Day 9am&ndash;5pm</i></p>
       </td>
       <td>
         <p>
