@@ -724,7 +724,11 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
         <p><i>Cram Day 9am&ndash;5pm</i></p>
         <p><i>Job Connection: Steve Faulkner &ndash; Murfie</i></p>
         <p><b><i>DEMO DAY</i></b></p>
-        <p>Ryland Herrick</p>
+        <p>
+          Ryland Herrick<br/>
+          Jim Remsik<br/>
+          Jen Remsik
+        </p>
       </td>
       <td>
         <b>27</b>

@@ -59,8 +59,7 @@ Schedule:
 * 6:15 &ndash; Steve Faulkner pitches Murfie
 * 6:20 &ndash; Q&A with Murfie
 * 6:45 &ndash; Demo Day
-* 7:15 &ndash; Group project retrospective
-* 7:45 &ndash; Miscellaneous and wrap up
+* 7:15 &ndash; Octopress and GitHub Pages tutorial
 
 <br />
 
