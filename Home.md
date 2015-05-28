@@ -53,7 +53,6 @@ Schedule:
         * Friend's band site
         * Brother's site
     * Victoria &ndash; Marrie's math game
-    * Erica & Francisco &ndash; Ogre Toast Redesign
     * Francisco
         * ?
         * ?
