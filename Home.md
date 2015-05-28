@@ -30,42 +30,34 @@ This is our portal to everything there is to know about our class!
 
 <br />
 
-## LAST Week of YWeb (Week 28: 26&ndash;28 May 2015)
-
-* Monday: Memorial Day, no class
-* Tueaday:
-    * Cram Day 9am&ndash;5pm
-    * Steve Faulkner &ndash; Murfie: internship pitch
-    * Demo Day: group projects
-    * Internship matches released
-* Wednesday:
-    * Cram Day 9am&ndash;5pm
-    * Brandi Grayson &ndash; YWCA
-* Thursday: Cram Day 9am&ndash;5pm
-* Friday: Graduation
-
-### Tuesday's Content
+## LAST DAY OF YWEB (Week 28: 26&ndash;28 May 2015)
 
 Visitors:
 
-* Steve Faulkner &ndash; Murfie
-* Ryland Herrick
+* N/A
 
 Schedule:
 
-* 9:00 &ndash; Cram Day
-* 5:00 &ndash; Solo work time / Group project work time
-* 6:00 &ndash; Standup
-* 6:15 &ndash; Steve Faulkner pitches Murfie
-* 6:20 &ndash; Q&A with Murfie
-* 6:45 &ndash; Demo Day
-* 7:15 &ndash; Octopress and GitHub Pages tutorial
-
-<br />
-
-#### Nice to Know
-
-The Wi-Fi password is "6082571436".
+* 9:00
+    * Cram Day
+    * MacBook offboarding
+* 5:00 &ndash; Mental health and tech
+* 5:30 &ndash; Standup and class retropsective
+* 6:30 &ndash; Break
+* 6:45 &ndash; Extra credit project demos (5 minutes each)
+    * Elizabeth
+        * Gardening info app
+        * Class betterment article
+    * Byron
+        * Match up game
+        * Friend's band site
+        * Brother's site
+    * Victoria &ndash; Marrie's math game
+    * Erica & Francisco &ndash; Ogre Toast Redesign
+    * Francisco
+        * ?
+        * ?
+        * ?
 
 <br />
 
@@ -106,6 +98,107 @@ The Wi-Fi password is "6082571436".
 
 <br />
 
+## After YWeb
+
+Watch Slack for all information. But here are some things to expect:
+
+### Exit Survey
+
+There will be one. Pay attention to Slack for more information.
+
+### Internships
+
+#### Report Cards
+
+Please fill out the [group project retrospective form](http://goo.gl/forms/WUIuntQaHP)
+as soon as possible. I cannot mark your group projects until everyone has done
+this. I cannot give your matches your report cards until your projects are
+marked.
+
+#### Interviews
+
+The onus is on you and the companies you've been matched with to set up your
+interviews and conduct them in a timely manner. We can't make matches (which
+means you can't start working) until everyone has done their interviews and
+turned in their rankings, so do that as soon as possible. Once you've had all
+your interviews, email or Slack Annalise your rankings and feelings about how
+things went. We can have a longer conversation over Hangouts if you'd like.
+
+### Things will go away
+
+#### Flowdock
+
+Use Slack. You will be deleted from Flowdock.
+
+#### Code School
+
+Your Code School seat will be given to the next cohort. You're more than welcome
+to continue learning on Code School, and your account will not be deleted, but
+you will have to pay for it yourself.
+
+### Things will change
+
+#### The YWebCA organization on GitHub
+
+We may or may not rename the org or invite you to a different one. Watch Slack
+for more information.
+
+#### The Google Drive folder
+
+It may move or get renamed. Watch Slack for more information.
+
+#### This Wiki
+
+All information pertaining specifically to the Winter 2014 cohort will be moved
+to [its own page](Winter-2014). This includes the roster, visitor list, retired
+curricula, and the information in this section.
+
+### Personnel
+
+#### Brandi
+
+Brandi is now YWeb's primary point of contact. If you're networking and want to
+send interested parties somewhere, send them to [ywebca.org](http://www.ywebca.org)
+and/or to Brandi.
+
+#### Tory & Tonia
+
+Tory will be replacing Tonia as your case manager. He will be keeping up with
+you as you move into and out of your internships and into your next job. Please
+reach out to him if you need any support in your lifestyle and career. Tonia
+will forever be a cornerstone of the Winter 2014 cohort. Keep up with her on
+Slack.
+
+#### Nate
+
+Fearlest assistant instructor Nate will be returning to civilian life. He will
+be returning as a volunteer, and he will always be a part of the Winter 2014
+family, but there are currently no plans to retain a full-time assistant
+instructor at this time. Keep in touch with him on Slack or at
+nathan.stier@gmail.com.
+
+#### Annalise
+
+In October Annalise will be moving to Portland, so the Summer 2015 cohort will
+be her last YWeb class in Madison. She will be available in the flesh up to that
+point and available online thereafter. Please stop in this summer and say hi.
+Keep in touch with her on Slack or at annalise@adorable.io.
+
+### Your Career
+
+It's up to you to manage your resume, online portfolio, GitHub, LinkedIn, and
+general web presence, and to keep everything up to date, even after YWeb is
+over. And **keep blogging**!
+
+Annalise is happy to spruce up your resumes for you as your experience grows.
+Just drop her a line.
+
+<br />
+
+-----
+
+<br />
+
 ## Everything Else
 
 ### General Information and Policies
@@ -135,3 +228,7 @@ The Wi-Fi password is "6082571436".
 * [Instructor Corner](Instructor-Corner)
 * [External Opportunities](External-Opportunities)
 * [Just for Fun](just-for-fun)
+
+#### Nice to Know
+
+The Wi-Fi password is "6082571436".

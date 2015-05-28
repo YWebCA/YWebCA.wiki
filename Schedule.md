@@ -726,6 +726,7 @@ TCS = "[Teach the Class Something](teach-the-class-something)"
         <p><b><i>DEMO DAY</i></b></p>
         <p>
           Ryland Herrick<br/>
+          Zachery Moneypenny<br/>
           Jim Remsik<br/>
           Jen Remsik
         </p>
