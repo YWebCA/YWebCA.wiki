@@ -4,92 +4,31 @@ This is our portal to everything there is to know about our class!
 
 <br />
 
-## Announcements and Reminders
+## Community Activities
 
-1. Friday 29 May: Graduation ceremony at the Dream Bank (1 N. Pinkney).
-    * Mixer &ndash; 2pm, Dream Bank
-    * Ceremony &ndash; TBD, Dream Bank
-    * Reception &ndash; TBD, Dream Bank
-    * Dinner &ndash; TBD
-    * After-party &ndash; TBD
+1.  [CodeChix Madison](http://groupspaces.com/CodeChixMadison/), a chapter of
+    women developers interested in furthering the career and learning
+    opportunities of women in STEM industries. Men are welcome to attend most of
+    the public events.
 
-### Community Activities
+2.  [Meetup: Madison Group Projects for Aspiring Software Professionals](http://www.meetup.com/Madison-Group-Projects-for-Aspiring-Software-Professionals),
+    a Meetup.com group organized for helping aspiring developers to build out
+    their portfolios through group projects.
 
-1. [CodeChix Madison](http://groupspaces.com/CodeChixMadison/), a chapter of
-   women developers interested in furthering the career and learning
-   opportunities of women in STEM industries. Men are welcome to attend most of
-   the public events.
+3.  [Madison Web Design & Development Meetup](http://www.meetup.com/madisonwebmeetup/)
+    is exactly what it sounds like. Go to it!
 
-2. [Meetup: Madison Group Projects for Aspiring Software Professionals](http://www.meetup.com/Madison-Group-Projects-for-Aspiring-Software-Professionals), a Meetup.com group organized for
-   helping aspiring developers to build out their portfolios through group
-   projects.
+4.  Madison+ UX in July and Madison+ Ruby in August. You get free tickets. Don't
+    miss this great opportunity to attend your first conference for free and
+    with all your friends!
 
-<br />
+5.  [Madison CocoaHeads](http://www.meetup.com/CocoaHeads-Madison/) is a great
+    way to get into iOS development or just check out all the WWDC keynote
+    addresses live and with a bunch of nerds.
 
------
-
-<br />
-
-## LAST DAY OF YWEB (Week 28: 26&ndash;28 May 2015)
-
-Visitors:
-
-* N/A
-
-Schedule:
-
-* 9:00
-    * Cram Day
-    * MacBook offboarding
-* 5:00 &ndash; Mental health and tech
-* 5:30 &ndash; Standup and class retropsective
-* 6:30 &ndash; Break
-* 6:45 &ndash; Extra credit project demos (5 minutes each)
-    * Elizabeth
-        * Gardening info app
-        * Class betterment article
-    * Byron
-        * Match up game
-        * Friend's band site
-        * Brother's site
-    * Victoria &ndash; Marrie's math game
-    * Francisco
-        * ?
-        * ?
-        * ?
-
-<br />
-
-### What you should be working on
-
-1. Everything considered required on Trello
-2. Portfolio page
-    1. Beautiful code
-        1. GitHub repo
-        2. GitHub pages setup
-    2. Blog
-        1. Content
-        2. Styled to match portfolio
-        3. Octopress integration
-    3. Projects
-        1. Required
-            1. HTML Project
-            2. Selectors Project
-            3. Teach the Class Something
-        2. Extra credit
-            1. GitHub Pages + GitHub repo
-            2. CodePen / JSFiddle
-            3. Heroku + GitHub
-    4. Up-to-date contact information
-        1. Gmail address
-        2. LinkedIn
-            1. Code School badge integration
-        3. Twitter
-        4. GitHub
-    5. Resume PDF
-    6. Code School badges (optional)
-3. Missed work
-4. Extra credit projects
+6. [Madison Women in Tech](http://www.meetup.com/Madison-Women-in-Tech/) is a
+   part technical, part social group for ladies in or entering the tech sphere,
+   whether a developer or working for a company situated in the industry.
 
 <br />
 
@@ -100,6 +39,57 @@ Schedule:
 ## After YWeb
 
 Watch Slack for all information. But here are some things to expect:
+
+### You're not done yet!
+
+#### Certificates of Completion
+
+You may or may not have noticed a misspelling on your certificate, and for that
+Annalise is deeply sorry and promises never to design in the middle of the night
+unless someone else can proof it. Slack her your mailing address and you will be
+sent a new one.
+
+#### Your Portfolio Page
+
+Push your portfolio to your GitHub pages root (`http://yourusername.github.io`)
+like we demonstrated in class. I will be marking your work based on what's up
+there.
+
+#### Blog
+
+You blog should be full of all your entries from the alst 28 weeks. It'd be
+really cool if you added a big wrap-up post and also chronicled your interview
+and internship experiences!
+
+Also do your best to style your blog to match your portfolio. Google up the
+documentation! Spoiler: it suggests you add to the `/sass/custom/styles.scss`
+file. Remember that valid CSS is valid Sass, so you don't have to know Sass to
+style your blog.
+
+#### Projects
+
+Make sure all your projects are linked on your portfolio. I can't mark your
+projects unless they're linked on your portfolio. Actually host them on GitHub
+Pages, Heroku, or CodePen/JSFiddle&mdash;don't just link to a GitHub repo.
+
+Your required projects include the semantic HTML page, the selectors exercise,
+and your written version of your Teach the Class Something. Also link all your
+extra credit projects!
+
+#### Contact Information
+
+Is it up to date? Link to your LinkedIn and make sure that's up to date, too.
+Have a Twitter? Link it! And definitely link to your GitHub.
+
+#### Miscellaneous
+
+Link to your resume PDF. If you want to display it on your site, export the PDF
+to a JPEG that you can embed.
+
+Did you know Code School badges integrate with LinkedIn?
+
+I'll be sending out PDF copies of your Certificates of Completion. Feel free to
+post those, too.
 
 ### Exit Survey
 
@@ -127,7 +117,7 @@ things went. We can have a longer conversation over Hangouts if you'd like.
 
 #### Flowdock
 
-Use Slack. You will be deleted from Flowdock.
+Use Slack. You will be deleted from Flowdock. Archive anything you want to keep.
 
 #### Code School
 
