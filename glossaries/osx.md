@@ -22,4 +22,3 @@
 
 #### Three Finger Pinch
 
-###

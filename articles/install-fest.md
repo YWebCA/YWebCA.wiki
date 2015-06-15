@@ -1,3 +1,5 @@
+# Install Fest
+
 ## Open your computer
 1. On the welcome screen, select United States
 2. On Select your keyboard, select US
