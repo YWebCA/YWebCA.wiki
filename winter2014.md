@@ -143,3 +143,11 @@ over. And **keep blogging**!
 
 Annalise is happy to spruce up your resumes for you as your experience grows.
 Just drop her a line.
+
+## Past Information
+
+* [Schedule](c1_schedule)
+* [Code of Conduct](c1_conduct)
+* [Team list and contact information](c1_teams)
+* [Industry Visitors' Biographical Information](c1_visitors)
+* [Mentorship List](c1_mentors)
