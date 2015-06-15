@@ -1,9 +1,9 @@
 ## Open your computer
-1. One the welcome screen select United States
-2. On Select your keyboard select US
-3. On Select your wifi select any visible network and use the password `6082571436`
-4. For transfer information to this mac select **Don't transfer any information now**
-5. For sign in with Apple ID choose to not sign in
+1. On the welcome screen, select United States
+2. On Select your keyboard, select US
+3. On Select your wifi, select any visible network and use the password `6082571436`
+4. For transfer information to this mac, select **Don't transfer any information now**
+5. For sign in with Apple ID, choose to not sign in
 6. Accept the term and conditions
 7. Create your user for this computer
 
