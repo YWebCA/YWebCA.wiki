@@ -118,15 +118,27 @@
 9. If there is a **Launch at Login** option on the menu that pops up, assure it has a check mark near it
 10. If it does not, click the option **Launch at Login**
 
+### Setup Sublime Text
+
+#### Install Package Control
+
+#### Install Markdown Preview 
+
 ## Setup Chrome and the Internet
+
+### Create a new GMail Account
+
+### Log In to Your GMail Account on Chrome
+
+### Get Chrome Extensions
+
+### Create A GitHib Account
+
+### Join Slack
+
+### Join Trello
+
+### Join Harvest
 
 ## Setup Google Drive
 
-
-#### Following notes are intended for instructors
-Gmail account
-GitHub and GitHub wikis
-Training:
-Slack
-Trello
-Sublime Text 2 (Package manager and Markdown worksheets)
