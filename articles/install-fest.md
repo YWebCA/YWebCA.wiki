@@ -3,11 +3,13 @@
 ## Open your computer
 1. On the welcome screen, select United States
 2. On Select your keyboard, select US
-3. On Select your wifi, select any visible network and use the password `6082571436`
+3. On Select your wifi, select any visible network starting with **EC** and use the password `6082571436`
 4. For transfer information to this mac, select **Don't transfer any information now**
 5. For sign in with Apple ID, choose to not sign in
-6. Accept the term and conditions
-7. Create your user for this computer
+6. Prompt Skip
+7. Accept the term and conditions
+8. Create your user for this computer
+9. Skip registering
 
 ## Create another Admin for this computer
 1. On the left side of the menu bar click the (apple) icon
@@ -35,15 +37,19 @@
         * Click the "magnifying glass" on the right side of the menu bar and type `launchpad` and hit the &#9166; [Return] key
     * Type `terminal`
     * Hit the &#9166; [Return] key
+    * Hit the **install** button on the dialog
 2. Copy and paste the following into the terminal: `curl -L http://install.ohmyz.sh | sh`
-3. Copy and paste the following into the terminal: `ruby -e “(curl -fsSL https://raw.githubusercontent.com/HomeBrew/install/master/install)”`
-4. Copy and paste the following into the terminal: `brew install caskroom/cask/brew-cask`
-5. Type the following command into the terminal: `brew cask install iterm2`
-8. Install Node
+3. When prompted, click **Install**
+4. When the install completes, click **Done** and return to the terminal
+5. Copy and paste the following into the terminal: `ruby -e “$(curl -fsSL https://raw.githubusercontent.com/HomeBrew/install/master/install)”`
+6. When prompted hit &#9166; [Return] to confirm, then enter your password (Note: on the commandline, when entering your password no characters will be shown. Your password will be invisible)
+7. Copy and paste the following into the terminal: `brew install caskroom/cask/brew-cask`
+8. Type the following command into the terminal: `brew cask install iterm2`
+9. Install Node
     * Copy and paste the following line to the terminal: `brew install node --without-npm`
-9. Install NPM
+10. Install NPM
     * Copy and paste the following line to the terminal: `curl -L https://www.npmjs.com/install.sh | sh`
-10. Close the terminal by holding &#8984; [Command] and pressing the [q] key
+11. Close the terminal by holding &#8984; [Command] and pressing the [q] key
 
 ## Install Other Software
 1. Find and open iTerm2:
@@ -52,7 +58,6 @@
         * Clicking launchpad's "rocket ship" icon in the dock
         * Click the "magnifying glass" on the right side of the menu bar and type `launchpad` and hit the &#9166; [Return] key
     * Type `iTerm2` and hit the &#9166; [Return] key
-
 2. Install the listed software with the following `brew` commands:
     * Postgres: `brew install postgresql`
     * wget: `brew install wget`
@@ -123,24 +128,53 @@
 ### Setup Sublime Text
 
 #### Install Package Control
-
+∏
 #### Install Markdown Preview 
 
 ## Setup Chrome and the Internet
 
 ### Create a new GMail Account
+1. Go to [accounts.google.com/signup](http://accounts.google.com/signup)
+2. Filling the details, making sure to use a username of [your first name].[your last name]
 
-### Log In to Your GMail Account on Chrome
+### Setup Chrome
 
 ### Get Chrome Extensions
+1. Get the [Google Cast Extension](https://chrome.google.com/webstore/detail/google-cast/boadgeojelhgndaghljhdicfkmllpafd?hl=en)
+2. Get the [Harvest Time Tracker](https://chrome.google.com/webstore/detail/harvest-time-tracker/fbpiglieekigmkeebmeohkelfpjjlaia)
+
+### Show Your Bookmark Bar and Add Bookmarks
+1. In the top-right corner of the browser window, click the &#9776; [Chrome menu].
+2. Select Bookmarks > Show Bookmarks Bar.
+3. Add the following shortcuts by right clicking the bookmarks bar and selecting **Add Page...** then add  the listed information:
+    * **Name**: `GMail` **URL**: `https://mail.google.com`
+    * **Name**: `Calendar` **URL**: `https://calendar.google.com`
+    * **Name**: `YWCA Wiki` **URL**: `https://github.com/YWebCA/YWebCA/wiki/`
+    * **Name**: `MDN JavaScript Docs ` **URL**: `https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference`
+    * **Name**: `MDN HTML Docs` **URL**: `https://developer.mozilla.org/en-US/docs/Web/HTML/Element`
+    * **Name**: `MDN CSS Docs` **URL**: `https://developer.mozilla.org/en-US/docs/Web/CSS/Reference`
 
 ### Create A GitHib Account
+1. Go to [GitHub](https://github.com)
+2. Click the **Sign up**
+3. Enter your information including the GMail account you made for this class and click the green button to continue
+4. Assure the free plan is chosen and click the next green button
+5. Add the following shortcuts by right clicking the bookmarks bar and selecting **Add Page...** then add  the listed information:
+    * **Name**: `GitHub` **URL**: `https://github.com`
+    * **Name**: `GitHub Profile` **URL**: `https://gitHub.com/[You Github User Name Here]`
+6. Go to GMail. Find the email **[GitHub] Please verify your email [Your Email]**, and click the link inside
+
+### Create a Gravatar Account
 
 ### Join Slack
 
 ### Join Trello
+1. Add the following shortcuts by right clicking the bookmarks bar and selecting **Add Page...** then add  the listed information:
+    * **Name**: `Trello` **URL**: `https://trello.com/`
 
 ### Join Harvest
+1. Add the following shortcuts by right clicking the bookmarks bar and selecting **Add Page...** then add  the listed information:
+    * **Name**: `Harvest` **URL**: `https://ywebca.harvestapp.com/`
 
 ## Setup Google Drive
 
