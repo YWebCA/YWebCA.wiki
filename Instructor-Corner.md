@@ -4,11 +4,9 @@ This page is more or less a bucket for the random, small questions and bits of a
 
 Any references to the first person are the voice of Annalise.
 
-## October
+## Piloto Cohort
 
-### Week 1
-
-#### Guinea Pigs and the Open Source Mindset
+### Week 1 - Guinea Pigs and the Open Source Mindset
 
 I don't think I could have asked for a better cohort for the inaugural YWeb class. You guys are diverse and strong and super patient, especially in the face of the frustrations we've had in the first week. You have the honor and challenge of being our guinea pigs. I have to apologize for the fact that we can't have everything perfectly prepared&mdash;we're discovering what we need to have already done as we go along. But this also creates an interesting opportunity&mdash;one you probably haven't had in school or other careers.
 
@@ -33,11 +31,7 @@ This might seem daunting. It's a lot of responsibility! But I practice what I pr
 
 -----
 
-## January
-
-### Week 9
-
-#### On Unicorns
+### Week 9 - On Unicorns
 
 The other day we were talking about the difference between a "web developer" and a "web designer" and the subject of UI/UX and unicorns came up.
 
