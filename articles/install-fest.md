@@ -27,16 +27,15 @@
 ## Install Package Managers and A new Terminal
 1. Copy and paste the following command `xcode-select --install`
 2. Copy and paste the following into the terminal: `curl -L http://install.ohmyz.sh | sh`
-3. When the install completes, click **Done** and return to the terminal
-4. Copy and paste the following into the terminal: `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/HomeBrew/install/master/install)"`
-5. When prompted hit &#9166; [Return] to confirm, then enter your password (Note: on the commandline, when entering your password no characters will be shown. Your password will be invisible)
-6. Copy and paste the following into the terminal: `brew install caskroom/cask/brew-cask`
-7. Type the following command into the terminal: `brew cask install iterm2`
-8. Install Node
+3. Copy and paste the following into the terminal: `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/HomeBrew/install/master/install)"`
+4. When prompted hit &#9166; [Return] to confirm, then enter your password (Note: on the commandline, when entering your password no characters will be shown. Your password will be invisible)
+5. Copy and paste the following into the terminal: `brew install caskroom/cask/brew-cask`
+6. Type the following command into the terminal: `brew cask install iterm2`
+7. Install Node
     * Copy and paste the following line to the terminal: `brew install node --without-npm`
-9. Install NPM
+8. Install NPM
     * Copy and paste the following line to the terminal: `curl -L https://www.npmjs.com/install.sh | sh`
-10. Close the terminal by holding &#8984; [Command] and pressing the [q] key
+9. Close the terminal by holding &#8984; [Command] and pressing the [q] key
 
 ## Install Other Software
 1. Find and open iTerm2:
