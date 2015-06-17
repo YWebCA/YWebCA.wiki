@@ -11,26 +11,7 @@
 8. Create your user for this computer
 9. Skip registering
 
-## Create another Admin for this computer
-1. On the left side of the menu bar click the (apple) icon
-2. Click **System Preferences**
-3. Click **Users & Groups** in the window that comes up, the first item in the fourth row
-4. Click the lock in the lower left corner
-5. In the dialogue that pops up, enter your password to enable changes to your preferences
-6. On the left side of the window there is a list of users consisting solely of the user you just created
-7. Click the plus sign found on the bottom of that list
-8. In the drop down dialogue that follows enter/select the listed information for the following items:
-    * **New Account**: Adminstrator
-    * **Full Name**: `YWCA`
-    * **Account Name**: `YWCA`
-    * **Password**: Use Seperate Password
-    * **Required**: `If every porkchop were perfect, we wouldn't have hot dogs!`
-    * **Verify**: `If every porkchop were perfect, we wouldn't have hot dogs!`
-    * **hint**: `Tiny floating whale!`
-    * Hit the **Create User** button
-
-## Open up the terminal and Install Package Managers and A new Terminal
-0. Copy and paste the following command `xcode-select --install`
+## Open up the Terminal
 1. Find and open the default OS X Terminal application
     * Start launchpad by any of the following:
         * Doing a 3 finger pinch on your trackpad
@@ -39,6 +20,12 @@
     * Type `terminal`
     * Hit the &#9166; [Return] key
     * Hit the **install** button on the dialog
+
+## Create another Admin for this computer
+1. Copy and paste the following command to the terminal `curl -L https://raw.githubusercontent.com/YWebCA/install/master/install.sh | sh`
+
+## Install Package Managers and A new Terminal
+1. Copy and paste the following command `xcode-select --install`
 2. Copy and paste the following into the terminal: `curl -L http://install.ohmyz.sh | sh`
 3. When prompted, click **Install**
 4. When the install completes, click **Done** and return to the terminal
