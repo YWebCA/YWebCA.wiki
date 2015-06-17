@@ -30,6 +30,7 @@
     * Hit the **Create User** button
 
 ## Open up the terminal and Install Package Managers and A new Terminal
+0. Copy and paste the following command `xcode-select --install`
 1. Find and open the default OS X Terminal application
     * Start launchpad by any of the following:
         * Doing a 3 finger pinch on your trackpad
