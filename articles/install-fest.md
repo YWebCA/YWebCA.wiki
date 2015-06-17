@@ -28,7 +28,7 @@
 1. Copy and paste the following command `xcode-select --install`
 2. Copy and paste the following into the terminal: `curl -L http://install.ohmyz.sh | sh`
 3. When the install completes, click **Done** and return to the terminal
-4. Copy and paste the following into the terminal: `ruby -e “$(curl -fsSL https://raw.githubusercontent.com/HomeBrew/install/master/install)”`
+4. Copy and paste the following into the terminal: `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/HomeBrew/install/master/install)"`
 5. When prompted hit &#9166; [Return] to confirm, then enter your password (Note: on the commandline, when entering your password no characters will be shown. Your password will be invisible)
 6. Copy and paste the following into the terminal: `brew install caskroom/cask/brew-cask`
 7. Type the following command into the terminal: `brew cask install iterm2`
