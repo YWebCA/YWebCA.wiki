@@ -82,7 +82,7 @@
 1. Hit hold &#x21E7; and &#x2318; then hit the [Space] key
 2. Type `Dash` into Alfred and hit the &#9166; [Return] key
 3. Hold the &#8984; [Command] and hit the [,] key
-4. When prompted click **Okay** to download docsets
+4. When prompted click **Okay** or **Download** to download docsets
 5. Type `javascript` into the search box and click the **Download** button next to the **JavaScript** item below
 6. Type `html` into the search box and click the **Download** button next to the **HTML** item below
 7. Type `css` into the search box and click the **Download** button next to the **CSS** item below
