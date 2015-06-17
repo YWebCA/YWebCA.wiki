@@ -82,20 +82,16 @@
 1. Hit hold &#x21E7; and &#x2318; then hit the [Space] key
 2. Type `Dash` into Alfred and hit the &#9166; [Return] key
 3. Hold the &#8984; [Command] and hit the [,] key
-4. For **Startup** check the **Launch Dash at Login** box
-5. For **Global search shortcut** click the **Click to record shortcut** box and then hold &#x2325 [alt/option] and hit the [space] key
-6. For **Search using selected text** click the **Click to record shortcut**
-7. Click **okay** on the dialog that comes up
-8. Click the **add shortcut** button located next to the selected **Look Up in Dash** item in the list
-9. Hold the &#x21E7; [Shift] and &#x2325 [alt/option] keys and hit the [space] key to record that hotkey
-10. Click back to the Dash preferences window
-11. Select the **Downloads** tab
-12. Type `javascript` into the search box and click the **Download** button next to the **JavaScript** item below
-13. Type `html` into the search box and click the **Download** button next to the **HTML** item below
-14. Type `css` into the search box and click the **Download** button next to the **CSS** item below
-15. Type `jquery` into the search box and click the **Download** button next to the **JQuery** item below
-16. Type `git` into the search box and click the **Download** button next to the **GIT** item below
-16. Type `bootstrap` into the search box and click the **Download** button next to the **Bootstrap 3** item below
+4. When prompted click **Okay** to download docsets
+5. Type `javascript` into the search box and click the **Download** button next to the **JavaScript** item below
+6. Type `html` into the search box and click the **Download** button next to the **HTML** item below
+7. Type `css` into the search box and click the **Download** button next to the **CSS** item below
+8. Type `jquery` into the search box and click the **Download** button next to the **JQuery** item below
+9. Type `git` into the search box and click the **Download** button next to the **GIT** item below
+10. Type `bootstrap` into the search box and click the **Download** button next to the **Bootstrap 3** item below
+11. Select the **General** tab
+12. For **Startup** check the **Launch Dash at Login** box
+13. For **Global search shortcut** click the **Click to record shortcut** box and then hold &#x2325 [alt/option] and hit the [space] key
 
 ### Setup Cheatsheet
 1. Type `cheatsheet` into Alfred and hit the &#9166; [Return] key
@@ -169,4 +165,3 @@ import urllib2,os,hashlib; h = 'eb2297e1a458f27d836c04bb0cbaf282' + 'd0e7a309809
     * **Name**: `Harvest` **URL**: `https://ywebca.harvestapp.com/`
 
 ## Setup Google Drive
-
