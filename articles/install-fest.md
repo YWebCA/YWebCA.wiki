@@ -87,7 +87,7 @@
 6. Type `html` into the search box and click the **Download** button next to the **HTML** item below
 7. Type `css` into the search box and click the **Download** button next to the **CSS** item below
 8. Type `jquery` into the search box and click the **Download** button next to the **JQuery** item below
-9. Type `git` into the search box and click the **Download** button next to the **GIT** item below
+9. Type `git` into the search box and click the **Download** button next to the **Man Pages** item below
 10. Type `bootstrap` into the search box and click the **Download** button next to the **Bootstrap 3** item below
 11. Select the **General** tab
 12. For **Startup** check the **Launch Dash at Login** box
