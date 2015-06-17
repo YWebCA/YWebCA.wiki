@@ -4,6 +4,25 @@ This is our portal to everything there is to know about our class!
 
 <br />
 
+## Week 1 &ndash; What we did
+
+* [InstallFest](install-fest)
+* [MacBook Gestures](http://support.applec.com/en-us/HT204895)
+* [OS X Hotkeys](http://support.apple.com/en-us/HT201236)
+* Worksheets for Markdown and command line
+    * [Markdown](https://github.com/YWebCA/worksheets/blob/master/markdown.md)
+    * [pwd](https://github.com/YWebCA/worksheets/blob/master/pwd.md)
+    * [hostname](https://github.com/YWebCA/worksheets/blob/master/hostname.md)
+    * [mkdir](https://github.com/YWebCA/worksheets/blob/master/mkdir.md)
+    * [cd](https://github.com/YWebCA/worksheets/blob/master/cd.md)
+    * [ls](https://github.com/YWebCA/worksheets/blob/master/ls.md)
+    * [rmdir](https://github.com/YWebCA/worksheets/blob/master/rmdir.md)
+    * [touch](https://github.com/YWebCA/worksheets/blob/master/touch.md)
+
+-----
+
+<br />
+
 ## Community Activities
 
 1.  [CodeChix Madison](http://groupspaces.com/CodeChixMadison/), a chapter of
@@ -26,9 +45,9 @@ This is our portal to everything there is to know about our class!
     way to get into iOS development or just check out all the WWDC keynote
     addresses live and with a bunch of nerds.
 
-6. [Madison Women in Tech](http://www.meetup.com/Madison-Women-in-Tech/) is a
-   part technical, part social group for ladies in or entering the tech sphere,
-   whether a developer or working for a company situated in the industry.
+6.  [Madison Women in Tech](http://www.meetup.com/Madison-Women-in-Tech/) is a
+    part technical, part social group for ladies in or entering the tech sphere,
+    whether a developer or working for a company situated in the industry.
 
 <br />
 
