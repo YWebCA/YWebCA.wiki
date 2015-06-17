@@ -119,6 +119,8 @@ import urllib2,os,hashlib; h = 'eb2297e1a458f27d836c04bb0cbaf282' + 'd0e7a309809
 
 #### Install Markdown Preview 
 
+# **STOP HERE** #
+
 ## Setup Chrome and the Internet
 
 ### Create a new GMail Account
