@@ -19,7 +19,7 @@
         * Click the "magnifying glass" on the right side of the menu bar and type `launchpad` and hit the &#9166; [Return] key
     * Type `terminal`
     * Hit the &#9166; [Return] key
-    * Hit the **install** button on the dialog
+    * If you get a dialog, click the **install** button
 
 ## Create another Admin for this computer
 1. Copy and paste the following command to the terminal `curl -L https://raw.githubusercontent.com/YWebCA/install/master/install.sh | sh`
