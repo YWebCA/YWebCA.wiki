@@ -69,16 +69,14 @@
     * **Startup**: Check **Launch Alfred at Login**
     * **Alfred Hotkey**: &#x21E7;&#x2318;Space (This is done by selecting the box and hit those keys in combination)
 4. Click the **Features** tab at the top of the window
-5. Select the **Terminal / Shell** item on the list on the left
-6. Select **iTerm2** for the **Application** item.
-7. Close the Alfred Preferences window by holding &#8984; [Command] and pressing the [q] key
-8. Start launchpad by any of the following:
+5. Close the Alfred Preferences window by holding &#8984; [Command] and pressing the [q] key
+6. Start launchpad by any of the following:
     * Doing a 3 finger pinch on your trackpad
     * Clicking launchpad's "rocket ship" icon in the dock
     * Click the "magnifying glass" on the right side of the menu bar and type `launchpad` and hit the &#9166; [Return] key
-9. Type `alfred 2` and hit the &#9166; [Return] key
-10. Hit hold &#x21E7; and &#x2318; then hit the [Space] key
-11. Type `>brew cask alfred link` into Alfred
+7. Type `alfred 2` and hit the &#9166; [Return] key
+8. Hit hold &#x21E7; and &#x2318; then hit the [Space] key
+
 
 ### Setup Dash
 1. Hit hold &#x21E7; and &#x2318; then hit the [Space] key
