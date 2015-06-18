@@ -144,7 +144,7 @@ import urllib2,os,hashlib; h = 'eb2297e1a458f27d836c04bb0cbaf282' + 'd0e7a309809
     * **Name**: `MDN HTML Docs` **URL**: `https://developer.mozilla.org/en-US/docs/Web/HTML/Element`
     * **Name**: `MDN CSS Docs` **URL**: `https://developer.mozilla.org/en-US/docs/Web/CSS/Reference`
 
-### Create A GitHib Account
+### Create A GitHub Account
 1. Go to [GitHub](https://github.com)
 2. Click the **Sign up**
 3. Enter your information including the GMail account you made for this class and click the green button to continue
