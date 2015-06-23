@@ -11,25 +11,7 @@
 8. Create your user for this computer
 9. Skip registering
 
-## Create another Admin for this computer
-1. On the left side of the menu bar click the (apple) icon
-2. Click **System Preferences**
-3. Click **Users & Groups** in the window that comes up, the first item in the fourth row
-4. Click the lock in the lower left corner
-5. In the dialogue that pops up, enter your password to enable changes to your preferences
-6. On the left side of the window there is a list of users consisting solely of the user you just created
-7. Click the plus sign found on the bottom of that list
-8. In the drop down dialogue that follows enter/select the listed information for the following items:
-    * **New Account**: Adminstrator
-    * **Full Name**: `YWCA`
-    * **Account Name**: `YWCA`
-    * **Password**: Use Seperate Password
-    * **Required**: `If every porkchop were perfect, we wouldn't have hot dogs!`
-    * **Verify**: `If every porkchop were perfect, we wouldn't have hot dogs!`
-    * **hint**: `Tiny floating whale!`
-    * Hit the **Create User** button
-
-## Open up the terminal and Install Package Managers and A new Terminal
+## Open up the Terminal
 1. Find and open the default OS X Terminal application
     * Start launchpad by any of the following:
         * Doing a 3 finger pinch on your trackpad
@@ -37,19 +19,23 @@
         * Click the "magnifying glass" on the right side of the menu bar and type `launchpad` and hit the &#9166; [Return] key
     * Type `terminal`
     * Hit the &#9166; [Return] key
-    * Hit the **install** button on the dialog
+    * If you get a dialog, click the **install** button
+
+## Create another Admin for this computer
+1. Copy and paste the following command to the terminal `curl -L https://raw.githubusercontent.com/YWebCA/install/master/install.sh | sh`
+
+## Install Package Managers and A new Terminal
+1. Copy and paste the following command `xcode-select --install`
 2. Copy and paste the following into the terminal: `curl -L http://install.ohmyz.sh | sh`
-3. When prompted, click **Install**
-4. When the install completes, click **Done** and return to the terminal
-5. Copy and paste the following into the terminal: `ruby -e “$(curl -fsSL https://raw.githubusercontent.com/HomeBrew/install/master/install)”`
-6. When prompted hit &#9166; [Return] to confirm, then enter your password (Note: on the commandline, when entering your password no characters will be shown. Your password will be invisible)
-7. Copy and paste the following into the terminal: `brew install caskroom/cask/brew-cask`
-8. Type the following command into the terminal: `brew cask install iterm2`
-9. Install Node
+3. Copy and paste the following into the terminal: `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/HomeBrew/install/master/install)"`
+4. When prompted hit &#9166; [Return] to confirm, then enter your password (Note: on the commandline, when entering your password no characters will be shown. Your password will be invisible)
+5. Copy and paste the following into the terminal: `brew install caskroom/cask/brew-cask`
+6. Type the following command into the terminal: `brew cask install iterm2`
+7. Install Node
     * Copy and paste the following line to the terminal: `brew install node --without-npm`
-10. Install NPM
+8. Install NPM
     * Copy and paste the following line to the terminal: `curl -L https://www.npmjs.com/install.sh | sh`
-11. Close the terminal by holding &#8984; [Command] and pressing the [q] key
+9. Close the terminal by holding &#8984; [Command] and pressing the [q] key
 
 ## Install Other Software
 1. Find and open iTerm2:
@@ -83,35 +69,29 @@
     * **Startup**: Check **Launch Alfred at Login**
     * **Alfred Hotkey**: &#x21E7;&#x2318;Space (This is done by selecting the box and hit those keys in combination)
 4. Click the **Features** tab at the top of the window
-5. Select the **Terminal / Shell** item on the list on the left
-6. Select **iTerm2** for the **Application** item.
-7. Close the Alfred Preferences window by holding &#8984; [Command] and pressing the [q] key
-8. Start launchpad by any of the following:
+5. Close the Alfred Preferences window by holding &#8984; [Command] and pressing the [q] key
+6. Start launchpad by any of the following:
     * Doing a 3 finger pinch on your trackpad
     * Clicking launchpad's "rocket ship" icon in the dock
     * Click the "magnifying glass" on the right side of the menu bar and type `launchpad` and hit the &#9166; [Return] key
-9. Type `alfred 2` and hit the &#9166; [Return] key
-10. Hit hold &#x21E7; and &#x2318; then hit the [Space] key
-11. Type `>brew cask alfred link` into Alfred
+7. Type `alfred 2` and hit the &#9166; [Return] key
+8. Hit hold &#x21E7; and &#x2318; then hit the [Space] key
+
 
 ### Setup Dash
 1. Hit hold &#x21E7; and &#x2318; then hit the [Space] key
 2. Type `Dash` into Alfred and hit the &#9166; [Return] key
 3. Hold the &#8984; [Command] and hit the [,] key
-4. For **Startup** check the **Launch Dash at Login** box
-5. For **Global search shortcut** click the **Click to record shortcut** box and then hold &#x2325 [alt/option] and hit the [space] key
-6. For **Search using selected text** click the **Click to record shortcut**
-7. Click **okay** on the dialog that comes up
-8. Click the **add shortcut** button located next to the selected **Look Up in Dash** item in the list
-9. Hold the &#x21E7; [Shift] and &#x2325 [alt/option] keys and hit the [space] key to record that hotkey
-10. Click back to the Dash preferences window
-11. Select the **Downloads** tab
-12. Type `javascript` into the search box and click the **Download** button next to the **JavaScript** item below
-13. Type `html` into the search box and click the **Download** button next to the **HTML** item below
-14. Type `css` into the search box and click the **Download** button next to the **CSS** item below
-15. Type `jquery` into the search box and click the **Download** button next to the **JQuery** item below
-16. Type `git` into the search box and click the **Download** button next to the **GIT** item below
-16. Type `bootstrap` into the search box and click the **Download** button next to the **Bootstrap 3** item below
+4. When prompted click **Okay** or **Download** to download docsets
+5. Type `javascript` into the search box and click the **Download** button next to the **JavaScript** item below
+6. Type `html` into the search box and click the **Download** button next to the **HTML** item below
+7. Type `css` into the search box and click the **Download** button next to the **CSS** item below
+8. Type `jquery` into the search box and click the **Download** button next to the **JQuery** item below
+9. Type `git` into the search box and click the **Download** button next to the **Man Pages** item below
+10. Type `bootstrap` into the search box and click the **Download** button next to the **Bootstrap 3** item below
+11. Select the **General** tab
+12. For **Startup** check the **Launch Dash at Login** box
+13. For **Global search shortcut** click the **Click to record shortcut** box and then hold &#x2325 [alt/option] and hit the [space] key
 
 ### Setup Cheatsheet
 1. Type `cheatsheet` into Alfred and hit the &#9166; [Return] key
@@ -139,6 +119,8 @@ import urllib2,os,hashlib; h = 'eb2297e1a458f27d836c04bb0cbaf282' + 'd0e7a309809
 
 #### Install Markdown Preview 
 
+# **STOP HERE** #
+
 ## Setup Chrome and the Internet
 
 ### Create a new GMail Account
@@ -162,7 +144,7 @@ import urllib2,os,hashlib; h = 'eb2297e1a458f27d836c04bb0cbaf282' + 'd0e7a309809
     * **Name**: `MDN HTML Docs` **URL**: `https://developer.mozilla.org/en-US/docs/Web/HTML/Element`
     * **Name**: `MDN CSS Docs` **URL**: `https://developer.mozilla.org/en-US/docs/Web/CSS/Reference`
 
-### Create A GitHib Account
+### Create A GitHub Account
 1. Go to [GitHub](https://github.com)
 2. Click the **Sign up**
 3. Enter your information including the GMail account you made for this class and click the green button to continue
@@ -185,4 +167,3 @@ import urllib2,os,hashlib; h = 'eb2297e1a458f27d836c04bb0cbaf282' + 'd0e7a309809
     * **Name**: `Harvest` **URL**: `https://ywebca.harvestapp.com/`
 
 ## Setup Google Drive
-
