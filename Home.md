@@ -27,12 +27,18 @@ This is our portal to everything there is to know about our class!
     * Sandboxes
         * [CodePen](http://codepen.io)
         * [JSFiddle](http://jsfiddle.net)
+* [Logic Puzzles](puzzles)
+* User Experience
 
 ### Web Development Track
 
 * [Eloquent JavaScript](http://eloquentjavascript.net)
     * [Introduction](http://eloquentjavascript.net/00_intro.html)
     * [Chapter 1](http://eloquentjavascript.net/01_values.html)
+* What JavaScript has to do with web development (and why we have to know all
+  this stuff and be good at it)
+* [Git Bits](https://github.com/YWebCA/git-bits): git checkout, git reset
+* JavaScript expressions exercises
 
 ## Week 1 &ndash; What we did
 
@@ -47,6 +53,7 @@ This is our portal to everything there is to know about our class!
 
 ### Web Development Track
 
+* [Programming Languages are for People](programming-languages-are-for-people)
 * [Worksheets for Markdown and command line](https://github.com/YWebCA/worksheets)
     * [Markdown](https://github.com/YWebCA/worksheets/blob/master/markdown.md)
     * [pwd](https://github.com/YWebCA/worksheets/blob/master/pwd.md)
