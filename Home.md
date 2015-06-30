@@ -4,6 +4,17 @@ This is our portal to everything there is to know about our class!
 
 <br />
 
+## Week 3 &ndahs; What we did
+
+### Software Engineering Track
+
+* Gathering Requirements
+
+### Web Development Track
+
+* Eloquent JavaScript &ndash; Chapter 2
+* [Git Bits](https://github.com/YWebCA/git-bits): `git mv`, aliases
+
 ## Week 2 &ndash; What we did
 
 ### Software Engineering Track
@@ -29,6 +40,8 @@ This is our portal to everything there is to know about our class!
         * [JSFiddle](http://jsfiddle.net)
 * [Logic Puzzles](puzzles)
 * User Experience
+* Portfolio &ndash; Mood Boards
+* "Colorblindness" in the tech industry
 
 ### Web Development Track
 
@@ -37,7 +50,7 @@ This is our portal to everything there is to know about our class!
     * [Chapter 1](http://eloquentjavascript.net/01_values.html)
 * What JavaScript has to do with web development (and why we have to know all
   this stuff and be good at it)
-* [Git Bits](https://github.com/YWebCA/git-bits): git checkout, git reset
+* [Git Bits](https://github.com/YWebCA/git-bits): `git checkout`, `git reset`
 * JavaScript expressions exercises
 
 ## Week 1 &ndash; What we did
