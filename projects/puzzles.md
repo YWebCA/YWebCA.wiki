@@ -90,6 +90,10 @@ Go to [Logicly](http://logic.ly/demo/) and build your solution to the previous p
 
 <br />
 
+### STOP HERE! Complete the above exercises before reading on.
+
+<br />
+
 ### Integrated Circuits
 
 An integrated circuit is an abstraction that helps us build more complicated components. For example, if we want to use our exclusive-or operation as a piece of a bigger puzzle, we can abstract it into an integrated circuit:
