@@ -4,16 +4,17 @@ This is our portal to everything there is to know about our class!
 
 <br />
 
-## Week 3 &ndahs; What we did
+## Week 3 &ndash; What we did
 
 ### Software Engineering Track
 
 * Gathering Requirements
+* [Logic Puzzles](puzzles) &ndash; Unloop the Loop, theoretical hardware
 
 ### Web Development Track
 
 * Eloquent JavaScript &ndash; Chapter 2
-* [Git Bits](https://github.com/YWebCA/git-bits): `git mv`, aliases
+* [Git Bits](https://github.com/YWebCA/git-bits): `git mv`, aliases, `git rm`, `git branch`
 
 ## Week 2 &ndash; What we did
 
@@ -38,7 +39,7 @@ This is our portal to everything there is to know about our class!
     * Sandboxes
         * [CodePen](http://codepen.io)
         * [JSFiddle](http://jsfiddle.net)
-* [Logic Puzzles](puzzles)
+* [Logic Puzzles](puzzles) &ndash; The Farmer and the River, Cut the Cake, the Knight and the Knave
 * User Experience
 * Portfolio &ndash; Mood Boards
 * "Colorblindness" in the tech industry
