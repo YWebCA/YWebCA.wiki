@@ -4,17 +4,33 @@ This is our portal to everything there is to know about our class!
 
 <br />
 
+## Week 4 &ndash; What we did
+
+### Software Engineering Track
+
+* Project Management Workshop
+
+### Web Development Track
+
+* Eloquent JavaScript &ndash; Chapter 2
+
 ## Week 3 &ndash; What we did
 
 ### Software Engineering Track
 
 * Gathering Requirements
+* User Testing
 * [Logic Puzzles](puzzles) &ndash; Unloop the Loop, theoretical hardware
+* Project Management Workshop
 
 ### Web Development Track
 
 * Eloquent JavaScript &ndash; Chapter 2
 * [Git Bits](https://github.com/YWebCA/git-bits): `git mv`, aliases, `git rm`, `git branch`
+* [Worksheets for Markdown and command line](https://github.com/YWebCA/worksheets) 
+    * [rm](https://github.com/YWebCA/worksheets/blob/master/rm.md)
+    * [Pipe and Redirect](https://github.com/YWebCA/worksheets/blob/master/pipes-redirection.md)
+    * [Wildcard](https://github.com/YWebCA/worksheets/blob/master/wildcard.md)
 
 ## Week 2 &ndash; What we did
 
@@ -53,36 +69,18 @@ This is our portal to everything there is to know about our class!
   this stuff and be good at it)
 * [Git Bits](https://github.com/YWebCA/git-bits): `git checkout`, `git reset`
 * JavaScript expressions exercises
-
-## Week 1 &ndash; What we did
-
-### Sofware Engineering Track
-
-* [InstallFest](install-fest)
-* [MacBook Gestures](http://support.applec.com/en-us/HT204895)
-* [OS X Hotkeys](http://support.apple.com/en-us/HT201236)
-* [Slack](http://ywebca.slack.com)
-* [Trello](http://www.trello.com)
-* [Our Harvest account](http://ywebca.harvestapp.com)
-
-### Web Development Track
-
-* [Programming Languages are for People](programming-languages-are-for-people)
 * [Worksheets for Markdown and command line](https://github.com/YWebCA/worksheets)
-    * [Markdown](https://github.com/YWebCA/worksheets/blob/master/markdown.md)
-    * [pwd](https://github.com/YWebCA/worksheets/blob/master/pwd.md)
-    * [hostname](https://github.com/YWebCA/worksheets/blob/master/hostname.md)
-    * [mkdir](https://github.com/YWebCA/worksheets/blob/master/mkdir.md)
-    * [cd](https://github.com/YWebCA/worksheets/blob/master/cd.md)
-    * [ls](https://github.com/YWebCA/worksheets/blob/master/ls.md)
     * [rmdir](https://github.com/YWebCA/worksheets/blob/master/rmdir.md)
     * [touch](https://github.com/YWebCA/worksheets/blob/master/touch.md)
     * [cp](https://github.com/YWebCA/worksheets/blob/master/cp.md)
     * [less / more / cat](https://github.com/YWebCA/worksheets/blob/master/less-more-cat.md)
-    * [rm](https://github.com/YWebCA/worksheets/blob/master/rm.md)
-    * [Pipe and Redirect](https://github.com/YWebCA/worksheets/blob/master/pipes-redirection.md)
-    * [Wildcard](https://github.com/YWebCA/worksheets/blob/master/wildcard.md)
-* [Introduction to Git and GitHub](https://github.com/YWebCA/git-bits)
+
+## Previous Weeks
+
+* [Software Engineering Track](software-engineering)
+* [Web Development Track](web-development)
+
+<br />
 
 -----
 
