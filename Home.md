@@ -4,76 +4,44 @@ This is our portal to everything there is to know about our class!
 
 <br />
 
+## Week 6 &ndash; What we did
+
+### Software Engineering Track
+
+### Web Development Track
+
+<br />
+
+## Week 5 &ndash; What we did
+
+### Software Engineering Track
+
+* Code Review (Eloquent JavaScript chapter 2)
+* Field trip to Ionic
+* Portfolio paper prototypes
+
+## Web Development Track
+
+* Code School
+    * Front-End Foundations
+        * Level 1
+    * Front-End Formations
+        * Level 1
+        * Level 2
+* Semantic HTML Project
+
 ## Week 4 &ndash; What we did
 
+* Madison+ UX
+
 ### Software Engineering Track
 
-* Project Management Workshop
+* Project Management Workshop (continued)
+* [The Elements and Principles of Design](http://flyeschool.com/content/elements-artdesign-and-principles-designorganization)
 
 ### Web Development Track
 
 * Eloquent JavaScript &ndash; Chapter 2
-
-## Week 3 &ndash; What we did
-
-### Software Engineering Track
-
-* Gathering Requirements
-* User Testing
-* [Logic Puzzles](puzzles) &ndash; Unloop the Loop, theoretical hardware
-* Project Management Workshop
-
-### Web Development Track
-
-* Eloquent JavaScript &ndash; Chapter 2
-* [Git Bits](https://github.com/YWebCA/git-bits): `git mv`, aliases, `git rm`, `git branch`
-* [Worksheets for Markdown and command line](https://github.com/YWebCA/worksheets) 
-    * [rm](https://github.com/YWebCA/worksheets/blob/master/rm.md)
-    * [Pipe and Redirect](https://github.com/YWebCA/worksheets/blob/master/pipes-redirection.md)
-    * [Wildcard](https://github.com/YWebCA/worksheets/blob/master/wildcard.md)
-
-## Week 2 &ndash; What we did
-
-### Software Engineering Track
-
-* Your Developer Environment
-    * A text editor
-    * Some way to test
-    * Code and tool management interface
-* Optional tools
-    * Learn new things:
-        * Code School / Pluralsight
-        * Treehouse
-        * Codecademy
-        * Kahn Academy
-        * Lynda
-        * Skill Share
-        * iOS apps (Learn JavaScript, etc.)
-    * Koans
-        * [Exercism.io](http://exercism.io)
-        * Project Euler
-    * Sandboxes
-        * [CodePen](http://codepen.io)
-        * [JSFiddle](http://jsfiddle.net)
-* [Logic Puzzles](puzzles) &ndash; The Farmer and the River, Cut the Cake, the Knight and the Knave
-* User Experience
-* Portfolio &ndash; Mood Boards
-* "Colorblindness" in the tech industry
-
-### Web Development Track
-
-* [Eloquent JavaScript](http://eloquentjavascript.net)
-    * [Introduction](http://eloquentjavascript.net/00_intro.html)
-    * [Chapter 1](http://eloquentjavascript.net/01_values.html)
-* What JavaScript has to do with web development (and why we have to know all
-  this stuff and be good at it)
-* [Git Bits](https://github.com/YWebCA/git-bits): `git checkout`, `git reset`
-* JavaScript expressions exercises
-* [Worksheets for Markdown and command line](https://github.com/YWebCA/worksheets)
-    * [rmdir](https://github.com/YWebCA/worksheets/blob/master/rmdir.md)
-    * [touch](https://github.com/YWebCA/worksheets/blob/master/touch.md)
-    * [cp](https://github.com/YWebCA/worksheets/blob/master/cp.md)
-    * [less / more / cat](https://github.com/YWebCA/worksheets/blob/master/less-more-cat.md)
 
 ## Previous Weeks
 
