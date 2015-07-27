@@ -35,3 +35,9 @@
     * [rm](https://github.com/YWebCA/worksheets/blob/master/rm.md)
     * [Pipe and Redirect](https://github.com/YWebCA/worksheets/blob/master/pipes-redirection.md)
     * [Wildcard](https://github.com/YWebCA/worksheets/blob/master/wildcard.md)
+
+## Week 4
+
+* Madison+ UX
+
+* Eloquent JavaScript &ndash; Chapter 2

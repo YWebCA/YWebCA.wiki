@@ -41,3 +41,10 @@
 * User Testing
 * [Logic Puzzles](puzzles) &ndash; Unloop the Loop, theoretical hardware
 * Project Management Workshop
+
+## Week 4
+
+* Madison+ UX
+
+* Project Management Workshop (continued)
+* [The Elements and Principles of Design](http://flyeschool.com/content/elements-artdesign-and-principles-designorganization)

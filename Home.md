@@ -4,11 +4,34 @@ This is our portal to everything there is to know about our class!
 
 <br />
 
-## Week 6 &ndash; What we did
+## Week 7 &ndash; What we did
 
 ### Software Engineering Track
 
 ### Web Development Track
+
+<br />
+
+## Week 6 &ndash; What we did
+
+### Software Engineering Track
+
+* Git Bits: `git fetch`, `git pull`
+
+### Web Development Track
+
+* Demo: Your portfolio so far
+* Code School
+    * Front-End Foundations
+    * Front-End Formations
+* The box model
+* Typography basics
+* Intro to color theory
+* How to use web fonts
+    * The Google way
+    * FontSquirrel webfont kit generator
+* CSS Zen Garden
+
 
 <br />
 
@@ -29,19 +52,6 @@ This is our portal to everything there is to know about our class!
         * Level 1
         * Level 2
 * Semantic HTML Project
-
-## Week 4 &ndash; What we did
-
-* Madison+ UX
-
-### Software Engineering Track
-
-* Project Management Workshop (continued)
-* [The Elements and Principles of Design](http://flyeschool.com/content/elements-artdesign-and-principles-designorganization)
-
-### Web Development Track
-
-* Eloquent JavaScript &ndash; Chapter 2
 
 ## Previous Weeks
 
