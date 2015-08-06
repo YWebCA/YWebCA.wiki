@@ -4,11 +4,38 @@ This is our portal to everything there is to know about our class!
 
 <br />
 
+## Week 8 &ndash; What we did
+
+### Software Engineering Track
+
+* Learn Git Branching &ndash; Main
+* Copyright, Creative Commons, and Open Source
+* Field trip: Zendesk
+
+### Web Development Track
+
+* CSS Selectors Exercise demo
+* Code School &ndash; Try JQuery
+* Writing a JQuery plug-in, part 1
+* Eloquent JavaScript &ndash; Chapter 4 (continued)
+
+<br />
+
 ## Week 7 &ndash; What we did
 
 ### Software Engineering Track
 
+* Mental Health in Tech and Self-Care
+* Teach the Class Something &ndash; Kathy on Critical Thinking
+* Learn Git Branching
+    * Main - Introduction Sequence
+    * Main - Ramping Up
+
 ### Web Development Track
+
+* Eloquent JavaScript &ndash; Chapter 4
+* CSS Zen Garden
+* Code School &ndash; CSS Cross-Country
 
 <br />
 
