@@ -4,6 +4,10 @@ This is our portal to everything there is to know about our class!
 
 <br />
 
+## Teach the Class Something
+
+* [Rafael: Protein Folding](tcs-rafael)
+
 ## Week 8 &ndash; What we did
 
 ### Software Engineering Track
